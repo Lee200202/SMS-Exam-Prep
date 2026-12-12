@@ -2,9 +2,9 @@
   "version": "2026.10",
   "updatedAt": "2026-10-04",
   "stats": {
-    "total": 324,
-    "true_false": 181,
-    "multiple_choice": 143
+    "total": 267,
+    "true_false": 144,
+    "multiple_choice": 123
   },
   "questions": [
     {
@@ -228,50 +228,6 @@
       }
     },
     {
-      "id": "TF-012",
-      "type": "true_false",
-      "category": "regulations",
-      "question": "常備役體位(甲乙等)因家庭因素服替代役役期為一年10個月。",
-      "answer": "X",
-      "explanation": "《替代役實施條例》第7條：替代役體位或以家庭因素申請服一般替代役之役期，與常備兵役同；以常備役體位申請服一般替代役之役期，較常備兵役長六個月以內。",
-      "exam_tag": "【219T考】",
-      "source": "替代役實施條例 第7條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040017&flno=7",
-      "source_kind": "law",
-      "reviewed_at": "2026-10-04",
-      "review": "law",
-      "confidence": "中",
-      "provenance": {
-        "class": "compiled_verbatim",
-        "label": "彙編逐字收錄",
-        "source_id": "R01",
-        "source_item": "是非 12",
-        "tags": ""
-      }
-    },
-    {
-      "id": "TF-014",
-      "type": "true_false",
-      "category": "regulations",
-      "question": "替代役役男經診斷確定罹患足以危害團體健康及安全之病者，停服替代役，稱為停役。",
-      "answer": "O",
-      "explanation": "《替代役實施條例》第10條：替代役役男有下列情形之一者，停服替代役，稱為停役：一、經診斷確定罹患足以危害團體健康及安全之疾病者。",
-      "exam_tag": "【215T考】【219T考】［227T考］",
-      "source": "替代役實施條例 第10條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040017&flno=10",
-      "source_kind": "law",
-      "reviewed_at": "2026-10-04",
-      "review": "law",
-      "confidence": "高",
-      "provenance": {
-        "class": "compiled_verbatim",
-        "label": "彙編逐字收錄",
-        "source_id": "R01",
-        "source_item": "是非 14",
-        "tags": ""
-      }
-    },
-    {
       "id": "TF-015",
       "type": "true_false",
       "category": "regulations",
@@ -291,31 +247,6 @@
         "source_id": "R01",
         "source_item": "是非 15",
         "tags": ""
-      }
-    },
-    {
-      "id": "TF-016",
-      "type": "true_false",
-      "category": "regulations",
-      "question": "替代役役男因家庭發生重大變故，須負擔家庭生計主要責任或因其他特殊事故，經內政部核定者，得辦理停役。",
-      "answer": "X",
-      "explanation": "《替代役實施條例》第12條：替代役役男於服役期間，有下列情形之一者，得提前退役：二、役男家庭發生重大變故，須負擔家庭生計主要責任或因其他特殊事故，經主管機關核定者。",
-      "exam_tag": "【215T考】【219T考】［227T考］",
-      "source": "替代役實施條例 第12條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040017&flno=12",
-      "source_kind": "law",
-      "reviewed_at": "2026-10-04",
-      "review": "law",
-      "confidence": "高",
-      "provenance": {
-        "class": "compiled_verbatim",
-        "label": "彙編逐字收錄",
-        "source_id": "R01",
-        "source_item": "是非 16",
-        "tags": "【215T考】【219T考】［227T考］",
-        "upstream": [
-          "154T"
-        ]
       }
     },
     {
@@ -341,28 +272,6 @@
       }
     },
     {
-      "id": "TF-022",
-      "type": "true_false",
-      "category": "regulations",
-      "question": "替代役役男服役期間不得從事兼職、兼差及其他相關營利行為。",
-      "answer": "O",
-      "explanation": "《替代役實施條例》第24條：替代役役男應履行下列義務：五、服役期間不得從事兼職、兼差及其他營利行為。",
-      "exam_tag": "【205T考】【215T考】【219T考】",
-      "source": "替代役實施條例 第24條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040017&flno=24",
-      "source_kind": "law",
-      "reviewed_at": "2026-10-04",
-      "review": "law",
-      "confidence": "高",
-      "provenance": {
-        "class": "compiled_verbatim",
-        "label": "彙編逐字收錄",
-        "source_id": "R01",
-        "source_item": "是非 22",
-        "tags": ""
-      }
-    },
-    {
       "id": "TF-023",
       "type": "true_false",
       "category": "rights",
@@ -382,72 +291,6 @@
         "source_id": "R01",
         "source_item": "是非 23",
         "tags": ""
-      }
-    },
-    {
-      "id": "TF-024",
-      "type": "true_false",
-      "category": "rights",
-      "question": "替代役役男之各類保險費，由內政部編列預算支付。",
-      "answer": "O",
-      "explanation": "《替代役實施條例》第50條：替代役役男之各類保險費、國民年金保險費，由主管機關編列預算支付。但駐外醫療保險及兵災險，由需用機關編列預算支付。",
-      "exam_tag": "【205T考】【215T考】【219T考】",
-      "source": "替代役實施條例 第50條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040017&flno=50",
-      "source_kind": "law",
-      "reviewed_at": "2026-10-04",
-      "review": "law",
-      "confidence": "高",
-      "provenance": {
-        "class": "compiled_verbatim",
-        "label": "彙編逐字收錄",
-        "source_id": "R01",
-        "source_item": "是非 24",
-        "tags": "【205T考】【215T考】【219T考】［227T考］【247T考】"
-      }
-    },
-    {
-      "id": "TF-025",
-      "type": "true_false",
-      "category": "management",
-      "question": "替代役役男違抗長官之勤務命令者，處一年以下有期徒刑，拘役或科或併科新台幣10萬元以下罰金。",
-      "answer": "O",
-      "explanation": "《替代役實施條例》第53條：一般替代役役男與第一階段研發替代役或產業訓儲替代役役男違抗監督長官之勤務命令者，處一年以下有期徒刑、拘役或科或併科新臺幣十萬元以下罰金。",
-      "exam_tag": "【219T考】【247T考】",
-      "source": "替代役實施條例 第53條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040017&flno=53",
-      "source_kind": "law",
-      "reviewed_at": "2026-10-04",
-      "review": "law",
-      "confidence": "高",
-      "provenance": {
-        "class": "compiled_verbatim",
-        "label": "彙編逐字收錄",
-        "source_id": "R01",
-        "source_item": "是非 25",
-        "tags": ""
-      }
-    },
-    {
-      "id": "TF-026",
-      "type": "true_false",
-      "category": "management",
-      "question": "替代役役男違反生活及勤務管理者，視情結輕重，予以罰勤、申誡、記過、罰薪或輔導教育。",
-      "answer": "O",
-      "explanation": "《替代役實施條例》第55條：一般替代役役男與第一階段研發替代役或產業訓儲替代役役男違反生活、訓練及勤務管理規定者，視情節輕重，予以罰站、罰勤、禁足、申誡、記過、罰薪或輔導教育。題幹只列出部分懲處種類。",
-      "exam_tag": "【219T考】【247T考】【215T考】",
-      "source": "替代役實施條例 第55條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040017&flno=55",
-      "source_kind": "law",
-      "reviewed_at": "2026-10-04",
-      "review": "law",
-      "confidence": "中",
-      "provenance": {
-        "class": "compiled_minor",
-        "label": "彙編收錄（用字微調）",
-        "source_id": "R01",
-        "source_item": "是非 26",
-        "tags": "【219T考】【247T考】"
       }
     },
     {
@@ -514,28 +357,6 @@
         "source_id": "R01",
         "source_item": "是非 30",
         "tags": ""
-      }
-    },
-    {
-      "id": "TF-031",
-      "type": "true_false",
-      "category": "regulations",
-      "question": "一般替代役役男無故離去職役已超過五日者，其訓練或服勤單位應發出離役通報，並請警察機關協尋，累計超過七日者，函請司法機關究辦，並副知需用機關。",
-      "answer": "X",
-      "explanation": "《一般替代役役男訓練服勤管理辦法》第20條：一般替代役役男無故離去職役已逾三日者，其訓練或服勤單位應發出離役通報，並請警察機關協尋，累計逾七日者，函請司法機關究辦，並副知需用機關。",
-      "exam_tag": "【219T考】【247T考】【257T考】",
-      "source": "一般替代役役男訓練服勤管理辦法 第20條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040020&flno=20",
-      "source_kind": "law",
-      "reviewed_at": "2026-10-04",
-      "review": "law",
-      "confidence": "高",
-      "provenance": {
-        "class": "compiled_verbatim",
-        "label": "彙編逐字收錄",
-        "source_id": "R01",
-        "source_item": "是非 31",
-        "tags": "【219T考】【247T考】【257T考】"
       }
     },
     {
@@ -646,28 +467,6 @@
         "label": "彙編逐字收錄",
         "source_id": "R01",
         "source_item": "是非 39",
-        "tags": ""
-      }
-    },
-    {
-      "id": "TF-040",
-      "type": "true_false",
-      "category": "rights",
-      "question": "替代役男結婚，得核給結婚假十四日，不可分次申請，但應於一個月內請畢。",
-      "answer": "X",
-      "explanation": "《替代役役男請假規則》第5條：前項婚假可分次申請。但應於結婚之日起三個月內請畢。",
-      "exam_tag": "【219T考】",
-      "source": "替代役役男請假規則 第5條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040021&flno=5",
-      "source_kind": "law",
-      "reviewed_at": "2026-10-04",
-      "review": "law",
-      "confidence": "高",
-      "provenance": {
-        "class": "compiled_minor",
-        "label": "彙編收錄（用字微調）",
-        "source_id": "R01",
-        "source_item": "是非 40",
         "tags": ""
       }
     },
@@ -907,28 +706,6 @@
       }
     },
     {
-      "id": "TF-052",
-      "type": "true_false",
-      "category": "regulations",
-      "question": "所謂一般替代役，係指役齡男子於需用機關擔任輔助性工作，履行政府公共事務或其他社會服務。",
-      "answer": "O",
-      "explanation": "《替代役實施條例》第3條：本條例所稱替代役，指役齡男子於需用機關擔任輔助性工作，履行政府公共事務或其他社會服務；或於經主管機關認可之政府機關、公立研究機關（構）、大學校院、行政法人或財團法人研究機構及民間產業機構（以下簡稱用人單位）從事科技、產業研究發展或技術工作。",
-      "exam_tag": "【247T考】【257T考】【219T考】",
-      "source": "替代役實施條例 第3條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040017&flno=3",
-      "source_kind": "law",
-      "reviewed_at": "2026-10-04",
-      "review": "law",
-      "confidence": "高",
-      "provenance": {
-        "class": "compiled_verbatim",
-        "label": "彙編逐字收錄",
-        "source_id": "R01",
-        "source_item": "是非 52",
-        "tags": "【219T考】"
-      }
-    },
-    {
       "id": "TF-053",
       "type": "true_false",
       "category": "rights",
@@ -1018,94 +795,6 @@
       }
     },
     {
-      "id": "TF-058",
-      "type": "true_false",
-      "category": "regulations",
-      "question": "替代役役男經核定傷病停役，其傷病經治療後，均應予以回役，補服未服完之役期。",
-      "answer": "X",
-      "explanation": "《替代役實施條例》第11條：依前條第一項第一款至第四款或第六款規定停役，得經主管機關審查實際情形，核定免予回役；免予回役之要件，由主管機關定之。",
-      "exam_tag": "【257T考】【205T考】［227T考］",
-      "source": "替代役實施條例 第11條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040017&flno=11",
-      "source_kind": "law",
-      "reviewed_at": "2026-10-04",
-      "review": "law",
-      "confidence": "高",
-      "provenance": {
-        "class": "compiled_verbatim",
-        "label": "彙編逐字收錄",
-        "source_id": "R01",
-        "source_item": "是非 58",
-        "tags": ""
-      }
-    },
-    {
-      "id": "TF-061",
-      "type": "true_false",
-      "category": "rights",
-      "question": "服替代役如申請保留學籍或入學資格者，於退役後半年內，憑退役證明書係原學校申請復學或入學；並應依學校通知之報到期間向學校報到，無故逾期1個月未報到者，視為自行放棄。",
-      "answer": "X",
-      "explanation": "《替代役役男權利實施辦法》第4條：經保留學籍或保留入學資格之替代役役男，應於退役後一年內，憑退役證明書向原學校申請復學或入學，並應依學校通知之報到期間向原學校報到；無故逾期一個月未報到者，視為自行放棄。",
-      "exam_tag": "【219T考】［227T考］【215T考】",
-      "source": "替代役役男權利實施辦法 第4條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040024&flno=4",
-      "source_kind": "law",
-      "reviewed_at": "2026-10-04",
-      "review": "law",
-      "confidence": "高",
-      "provenance": {
-        "class": "compiled_verbatim",
-        "label": "彙編逐字收錄",
-        "source_id": "R01",
-        "source_item": "是非 62",
-        "tags": "［227T考］【215T考】【219T考】"
-      }
-    },
-    {
-      "id": "TF-063",
-      "type": "true_false",
-      "category": "rights",
-      "question": "替代役役男傷病於全民健康保險醫事服務機構就醫時，役男不需自行支付掛號費。",
-      "answer": "X",
-      "explanation": "《替代役役男保險及醫療實施辦法》第12條：替代役役男傷病赴國軍醫療院所以外之全民健康保險醫事服務機構就醫，主管機關應編列預算負擔下列費用：",
-      "exam_tag": "【219T考】［227T考］【205T考】",
-      "source": "替代役役男保險及醫療實施辦法 第12條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040027&flno=12",
-      "source_kind": "law",
-      "reviewed_at": "2026-10-04",
-      "review": "law",
-      "confidence": "中",
-      "provenance": {
-        "class": "compiled_verbatim",
-        "label": "彙編逐字收錄",
-        "source_id": "R01",
-        "source_item": "是非 64",
-        "tags": ""
-      }
-    },
-    {
-      "id": "TF-064",
-      "type": "true_false",
-      "category": "regulations",
-      "question": "役男接受軍事基礎訓練期間，身體狀況不適服替代役時應向替代役訓練班提出申請驗退複檢。",
-      "answer": "O",
-      "explanation": "收錄的現行法規中查無對應條文，這題的答案來自歷屆考古題，請以當梯次教材為準。",
-      "exam_tag": "［227T考］【205T考】【215T考】",
-      "source": "歷屆考古題（未能以法規查核）",
-      "source_url": "",
-      "source_kind": "past",
-      "reviewed_at": "2026-10-04",
-      "review": "unverified",
-      "confidence": "低",
-      "provenance": {
-        "class": "compiled_verbatim",
-        "label": "彙編逐字收錄",
-        "source_id": "R01",
-        "source_item": "是非 65",
-        "tags": "［227T考］【205T考】【215T考】【247T考】"
-      }
-    },
-    {
       "id": "TF-071",
       "type": "true_false",
       "category": "rights",
@@ -1152,28 +841,6 @@
           "153T",
           "154T"
         ]
-      }
-    },
-    {
-      "id": "TF-073",
-      "type": "true_false",
-      "category": "rights",
-      "question": "替代役役男受輔導教育期間，停止一切例假及請假，但婚假及陪產假例外。",
-      "answer": "X",
-      "explanation": "《替代役役男輔導教育辦法》第8條：受輔導教育者於輔導教育期間一律停止放假及請假。但喪假、病假，不在此限。例外是喪假與病假，不是婚假與陪產假。",
-      "exam_tag": "【219T考】【205T考】",
-      "source": "替代役役男輔導教育辦法 第8條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040019&flno=8",
-      "source_kind": "law",
-      "reviewed_at": "2026-10-04",
-      "review": "law",
-      "confidence": "高",
-      "provenance": {
-        "class": "compiled_verbatim",
-        "label": "彙編逐字收錄",
-        "source_id": "R01",
-        "source_item": "是非 74",
-        "tags": ""
       }
     },
     {
@@ -1247,53 +914,6 @@
       }
     },
     {
-      "id": "TF-082",
-      "type": "true_false",
-      "category": "regulations",
-      "question": "替代役役男入營逾21天，體格不適服替代役者，可申辦傷病停役。",
-      "answer": "X",
-      "explanation": "收錄的現行法規中查無對應條文，這題的答案來自歷屆考古題，請以當梯次教材為準。",
-      "exam_tag": "［227T考］【203T考】【205T考】",
-      "source": "歷屆考古題（未能以法規查核）",
-      "source_url": "",
-      "source_kind": "past",
-      "reviewed_at": "2026-10-04",
-      "review": "unverified",
-      "confidence": "低",
-      "provenance": {
-        "class": "compiled_verbatim",
-        "label": "彙編逐字收錄",
-        "source_id": "R01",
-        "source_item": "是非 82",
-        "tags": ""
-      }
-    },
-    {
-      "id": "TF-085",
-      "type": "true_false",
-      "category": "regulations",
-      "question": "役男若因故至未參加期末檢測者，其成績評比核算未參加學科測驗者以40分計，未參加術科測驗者每項以0分採計。",
-      "answer": "X",
-      "explanation": "收錄的現行法規中查無對應條文，這題的答案來自歷屆考古題，請以當梯次教材為準。",
-      "exam_tag": "【205T考】【215T考】【219T考】",
-      "source": "歷屆考古題（未能以法規查核）",
-      "source_url": "",
-      "source_kind": "past",
-      "reviewed_at": "2026-10-04",
-      "review": "unverified",
-      "confidence": "低",
-      "provenance": {
-        "class": "compiled_verbatim",
-        "label": "彙編逐字收錄",
-        "source_id": "R01",
-        "source_item": "是非 86",
-        "tags": "",
-        "upstream": [
-          "153T"
-        ]
-      }
-    },
-    {
       "id": "TF-086",
       "type": "true_false",
       "category": "rights",
@@ -1335,31 +955,6 @@
         "source_id": "R01",
         "source_item": "是非 88",
         "tags": ""
-      }
-    },
-    {
-      "id": "TF-088",
-      "type": "true_false",
-      "category": "regulations",
-      "question": "常備役體位之役男因家庭因素服替代役之役期與常備役相同。",
-      "answer": "O",
-      "explanation": "《替代役實施條例》第7條：替代役體位或以家庭因素申請服一般替代役之役期，與常備兵役同；以常備役體位申請服一般替代役之役期，較常備兵役長六個月以內。",
-      "exam_tag": "【215T考】［227T考］【257T考】",
-      "source": "替代役實施條例 第7條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040017&flno=7",
-      "source_kind": "law",
-      "reviewed_at": "2026-10-04",
-      "review": "law",
-      "confidence": "高",
-      "provenance": {
-        "class": "compiled_verbatim",
-        "label": "彙編逐字收錄",
-        "source_id": "R01",
-        "source_item": "是非 89",
-        "tags": "【215T考】［227T考］【257T考】",
-        "upstream": [
-          "153T"
-        ]
       }
     },
     {
@@ -1429,31 +1024,6 @@
         "source_id": "R01",
         "source_item": "是非 92",
         "tags": "【247T考】【257T考】"
-      }
-    },
-    {
-      "id": "TF-094",
-      "type": "true_false",
-      "category": "rights",
-      "question": "基礎訓練體能測驗佔成績22.5%，以3000公尺徒手跑步測驗為原則，若患有痼疾無法受測3000公尺徒手跑步者，經檢附相關醫療證明或體檢資料驗證確認後，得依役男意願自主選擇「仰臥起坐」、「伏地挺身」或「單槓引體向上」其中一個檢測項目替代。",
-      "answer": "X",
-      "explanation": "成績配分屬訓練單位規定，各梯次可能不同，本題為歷屆答案。",
-      "exam_tag": "【205T考】",
-      "source": "替代役實施條例（權利義務、撫卹、保險）",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0040017",
-      "source_kind": "law",
-      "reviewed_at": "2026-10-04",
-      "review": "unverified",
-      "confidence": "低",
-      "provenance": {
-        "class": "compiled_verbatim",
-        "label": "彙編逐字收錄",
-        "source_id": "R01",
-        "source_item": "是非 95",
-        "tags": "",
-        "upstream": [
-          "153T"
-        ]
       }
     },
     {
@@ -1694,28 +1264,6 @@
       }
     },
     {
-      "id": "TF-122",
-      "type": "true_false",
-      "category": "rights",
-      "question": "替代役役男因疾病必須治療或休養，核给病假，一次以30日為限。",
-      "answer": "O",
-      "explanation": "《替代役役男請假規則》第3條：替代役役男因疾病必須治療或休養，經檢具醫療機構診斷證明書者，酌予核給病假，一次不得超過三十日。服勤單位於必要時，得將其送至指定之醫院複診，再核予指定處所內適當之休養方式及天數。",
-      "exam_tag": "【219T考】",
-      "source": "替代役役男請假規則 第3條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040021&flno=3",
-      "source_kind": "law",
-      "reviewed_at": "2026-10-04",
-      "review": "law",
-      "confidence": "高",
-      "provenance": {
-        "class": "compiled_verbatim",
-        "label": "彙編逐字收錄",
-        "source_id": "R01",
-        "source_item": "是非 124",
-        "tags": "【219T考】"
-      }
-    },
-    {
       "id": "TF-145",
       "type": "true_false",
       "category": "management",
@@ -1823,28 +1371,6 @@
         "source_id": "R01",
         "source_item": "選擇 96",
         "tags": "【219T考】［227T考］"
-      }
-    },
-    {
-      "id": "TF-DOC2-05",
-      "type": "true_false",
-      "category": "regulations",
-      "exam_tag": "【202T考】",
-      "question": "替代役役男經診斷確定罹患危害健康安全之疾病或傷病不堪服役而核定停役者，其傷病於停役期間經治療痊癒後，均應強制回役補服未服完之役期。",
-      "answer": "X",
-      "explanation": "《替代役實施條例》第11條：依前條第一項第一款至第四款或第六款規定停役，得經主管機關審查實際情形，核定免予回役；免予回役之要件，由主管機關定之。",
-      "source": "替代役實施條例 第11條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040017&flno=11",
-      "source_kind": "law",
-      "reviewed_at": "2026-10-04",
-      "review": "law",
-      "confidence": "高",
-      "provenance": {
-        "class": "compiled_adapted",
-        "label": "彙編收錄，依現行法規改寫",
-        "source_id": "R01",
-        "source_item": "是非 59",
-        "tags": "【205T考】［227T考］"
       }
     },
     {
@@ -2757,27 +2283,6 @@
       ]
     },
     {
-      "id": "TF-013",
-      "type": "true_false",
-      "category": "regulations",
-      "question": "常備役體位因宗教因素服替代役者役期為兩年兩個月。",
-      "answer": "X",
-      "explanation": "《替代役實施條例》第7條未就宗教因素另定役期，實際役期由行政院核定。",
-      "source": "替代役實施條例",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0040017",
-      "source_kind": "law",
-      "reviewed_at": "2026-10-04",
-      "review": "unverified",
-      "confidence": "低",
-      "provenance": {
-        "class": "compiled_verbatim",
-        "label": "彙編逐字收錄",
-        "source_id": "R01",
-        "source_item": "是非 13",
-        "tags": ""
-      }
-    },
-    {
       "id": "TF-018",
       "type": "true_false",
       "category": "regulations",
@@ -2796,27 +2301,6 @@
         "label": "彙編收錄，依現行法規改寫",
         "source_id": "R01",
         "source_item": "是非 18",
-        "tags": ""
-      }
-    },
-    {
-      "id": "TF-019",
-      "type": "true_false",
-      "category": "regulations",
-      "question": "替代役役男服役期間，不具有現役軍人身分。",
-      "answer": "O",
-      "explanation": "收錄的現行法規中沒有「不具現役軍人身分」的明文，本題為歷屆答案。",
-      "source": "替代役實施條例",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0040017",
-      "source_kind": "law",
-      "reviewed_at": "2026-10-04",
-      "review": "unverified",
-      "confidence": "低",
-      "provenance": {
-        "class": "compiled_verbatim",
-        "label": "彙編逐字收錄",
-        "source_id": "R01",
-        "source_item": "是非 19",
         "tags": ""
       }
     },
@@ -2880,27 +2364,6 @@
         "label": "彙編收錄（用字微調）",
         "source_id": "R01",
         "source_item": "是非 66",
-        "tags": ""
-      }
-    },
-    {
-      "id": "TF-066",
-      "type": "true_false",
-      "category": "rights",
-      "question": "替代役役男因配偶分娩，得核予陪產假3日。",
-      "answer": "X",
-      "explanation": "《替代役役男請假規則》第4條：替代役役男因配偶妊娠產檢或分娩，核給陪產檢及陪產假七日，得分次申請。除陪產檢於配偶妊娠期間請假外，陪產之請假應於配偶分娩之當日及其前後合計十五日期間內為之。",
-      "source": "替代役役男請假規則 第4條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040021&flno=4",
-      "source_kind": "law",
-      "reviewed_at": "2026-10-04",
-      "review": "law",
-      "confidence": "高",
-      "provenance": {
-        "class": "compiled_verbatim",
-        "label": "彙編逐字收錄",
-        "source_id": "R01",
-        "source_item": "是非 67",
         "tags": ""
       }
     },
@@ -3031,27 +2494,6 @@
         "upstream": [
           "153T"
         ]
-      }
-    },
-    {
-      "id": "TF-100",
-      "type": "true_false",
-      "category": "management",
-      "question": "未經請假擅離服勤、訓練或指定場所4小時以上，未達一日，施以記過，並得罰勤。",
-      "answer": "O",
-      "explanation": "《替代役役男獎懲辦法》第11條：替代役役男有下列情形之一者，得予記過；必要時，得併予罰勤或禁足：十三、未經准假，擅離服勤、訓練或指定住宿場所四小時以上，未達一日。",
-      "source": "替代役役男獎懲辦法 第11條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040028&flno=11",
-      "source_kind": "law",
-      "reviewed_at": "2026-10-04",
-      "review": "law",
-      "confidence": "高",
-      "provenance": {
-        "class": "compiled_minor",
-        "label": "彙編收錄（用字微調）",
-        "source_id": "R01",
-        "source_item": "是非 51",
-        "tags": "【215T考】【219T考】【247T考】【257T考】"
       }
     },
     {
@@ -3413,28 +2855,6 @@
       }
     },
     {
-      "id": "TF-OL-06",
-      "type": "true_false",
-      "category": "management",
-      "question": "替代役役男懲處種類包含罰勤、禁足、罰站、申誡、記過、罰薪或輔導教育。",
-      "answer": "O",
-      "explanation": "《替代役役男獎懲辦法》第4條：替代役役男懲處種類如下：一、罰站。二、罰勤。三、禁足。四、申誡。五、記過。六、罰薪。七、輔導教育。",
-      "exam_tag": "",
-      "source": "替代役役男獎懲辦法 第4條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040028&flno=4",
-      "reviewed_at": "2026-10-28",
-      "confidence": "高",
-      "source_kind": "law",
-      "review": "law",
-      "provenance": {
-        "class": "online_bank",
-        "label": "替代役線上考試系統題庫",
-        "source_id": "E06",
-        "source_item": "",
-        "fetched_at": "2026-10-28"
-      }
-    },
-    {
       "id": "TF-OL-07",
       "type": "true_false",
       "category": "management",
@@ -3479,28 +2899,6 @@
       }
     },
     {
-      "id": "TF-OL-09",
-      "type": "true_false",
-      "category": "regulations",
-      "question": "替代役役男無故離去職役逾3日者，由訓練單位或服勤單位發出離役通報。",
-      "answer": "O",
-      "explanation": "《一般替代役役男訓練服勤管理辦法》第20條：一般替代役役男無故離去職役已逾三日者，其訓練或服勤單位應發出離役通報，並請警察機關協尋，累計逾七日者，函請司法機關究辦，並副知需用機關。",
-      "exam_tag": "",
-      "source": "一般替代役役男訓練服勤管理辦法 第20條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040020&flno=20",
-      "reviewed_at": "2026-10-28",
-      "confidence": "高",
-      "source_kind": "law",
-      "review": "law",
-      "provenance": {
-        "class": "online_bank",
-        "label": "替代役線上考試系統題庫",
-        "source_id": "E06",
-        "source_item": "",
-        "fetched_at": "2026-10-28"
-      }
-    },
-    {
       "id": "TF-OL-10",
       "type": "true_false",
       "category": "volunteer",
@@ -3523,72 +2921,6 @@
       }
     },
     {
-      "id": "TF-OL-13",
-      "type": "true_false",
-      "category": "management",
-      "question": "輔導教育，由主管機關會同相關機關實施；其辦法，由主管機關定之。罰站、罰勤、禁足、申誡及記過由服勤單位提出，報請需用機關核定，並於一週內送請主管機關備查。",
-      "answer": "X",
-      "explanation": "《替代役實施條例》第55條：罰站、罰勤、禁足、申誡及記過，由服勤、訓練單位核處；罰薪、輔導教育，由服勤單位提出，報請需用機關核定，並於一週內送請主管機關備查。題幹把兩種程序混在一起：要報請需用機關核定的是罰薪與輔導教育，不是罰站至記過。",
-      "exam_tag": "",
-      "source": "替代役實施條例 第55條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040017&flno=55",
-      "reviewed_at": "2026-10-28",
-      "confidence": "高",
-      "source_kind": "law",
-      "review": "law",
-      "provenance": {
-        "class": "online_bank",
-        "label": "替代役線上考試系統題庫",
-        "source_id": "E06",
-        "source_item": "",
-        "fetched_at": "2026-10-28"
-      }
-    },
-    {
-      "id": "TF-OL-15",
-      "type": "true_false",
-      "category": "regulations",
-      "question": "替代役役男無故離去職役累計逾7日者，函送司法機關偵辦。",
-      "answer": "O",
-      "explanation": "《一般替代役役男訓練服勤管理辦法》第20條：一般替代役役男無故離去職役已逾三日者，其訓練或服勤單位應發出離役通報，並請警察機關協尋，累計逾七日者，函請司法機關究辦，並副知需用機關。條文用語是「函請司法機關究辦」。",
-      "exam_tag": "",
-      "source": "一般替代役役男訓練服勤管理辦法 第20條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040020&flno=20",
-      "reviewed_at": "2026-10-28",
-      "confidence": "中",
-      "source_kind": "law",
-      "review": "law",
-      "provenance": {
-        "class": "online_bank",
-        "label": "替代役線上考試系統題庫",
-        "source_id": "E06",
-        "source_item": "",
-        "fetched_at": "2026-10-28"
-      }
-    },
-    {
-      "id": "TF-OL-16",
-      "type": "true_false",
-      "category": "management",
-      "question": "假日罰勤以8小時為限。",
-      "answer": "O",
-      "explanation": "《替代役實施條例》第55條：罰勤，平日以二小時為限，例假日以八小時為限。",
-      "exam_tag": "",
-      "source": "替代役實施條例 第55條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040017&flno=55",
-      "reviewed_at": "2026-10-28",
-      "confidence": "高",
-      "source_kind": "law",
-      "review": "law",
-      "provenance": {
-        "class": "online_bank",
-        "label": "替代役線上考試系統題庫",
-        "source_id": "E06",
-        "source_item": "",
-        "fetched_at": "2026-10-28"
-      }
-    },
-    {
       "id": "TF-OL-17",
       "type": "true_false",
       "category": "regulations",
@@ -3602,162 +2934,6 @@
       "confidence": "低",
       "source_kind": "past",
       "review": "unverified",
-      "provenance": {
-        "class": "online_bank",
-        "label": "替代役線上考試系統題庫",
-        "source_id": "E06",
-        "source_item": "",
-        "fetched_at": "2026-10-28"
-      }
-    },
-    {
-      "id": "TF-OL-18",
-      "type": "true_false",
-      "category": "rights",
-      "question": "凡應徵服替代役役男應憑徵集令影本，於入營前向原投保單位辦理全民健保轉出手續，原健保卡IC卡不必繳回。",
-      "answer": "O",
-      "explanation": "健保轉出與健保卡的處理屬全民健康保險作業規定，收錄的法規中查無對應條文。答案照來源，請以當梯次教材為準。",
-      "exam_tag": "",
-      "source": "歷屆考古題（未能以法規查核）",
-      "source_url": "",
-      "reviewed_at": "2026-10-28",
-      "confidence": "低",
-      "source_kind": "past",
-      "review": "unverified",
-      "provenance": {
-        "class": "online_bank",
-        "label": "替代役線上考試系統題庫",
-        "source_id": "E06",
-        "source_item": "",
-        "fetched_at": "2026-10-28"
-      }
-    },
-    {
-      "id": "TF-OL-21",
-      "type": "true_false",
-      "category": "management",
-      "question": "替代役役男未經請假擅離服勤、訓練或指定住宿場所未達4小時，施以記過，並得罰勤。",
-      "answer": "X",
-      "explanation": "《替代役役男獎懲辦法》第10條：替代役役男有下列情形之一者，得予以罰勤、禁足或申誡；必要時，得併予懲處：十五、未經准假，擅離服勤、訓練或指定住宿場所，未達四小時。未經准假擅離未達四小時者，得予罰勤、禁足或申誡；四小時以上未達一日才予記過（第11條）。",
-      "exam_tag": "",
-      "source": "替代役役男獎懲辦法 第10條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040028&flno=10",
-      "reviewed_at": "2026-10-28",
-      "confidence": "高",
-      "source_kind": "law",
-      "review": "law",
-      "provenance": {
-        "class": "online_bank",
-        "label": "替代役線上考試系統題庫",
-        "source_id": "E06",
-        "source_item": "",
-        "fetched_at": "2026-10-28"
-      },
-      "revised": "原線上題庫誤標答案為「正確」；依現行《替代役役男獎懲辦法》第10、11條，未達四小時處罰勤、禁足或申誡，四小時以上才記過，已更正為「錯誤」。"
-    },
-    {
-      "id": "TF-OL-22",
-      "type": "true_false",
-      "category": "regulations",
-      "question": "消防役之勤務內容為擔任救災及傷病患救助等輔助勤務。",
-      "answer": "O",
-      "explanation": "《替代役實施條例施行細則》第3條：本條例第四條第一項第一款所定一般替代役，其勤務如下：二、消防役：擔任防災、救災及傷病患救助等相關輔助勤務。消防役擔任防災、救災及傷病患救助等相關輔助勤務，題幹敘述與現行條文相符。",
-      "exam_tag": "",
-      "source": "替代役實施條例施行細則 第3條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040018&flno=3",
-      "reviewed_at": "2026-10-28",
-      "confidence": "高",
-      "source_kind": "law",
-      "review": "law",
-      "provenance": {
-        "class": "online_bank",
-        "label": "替代役線上考試系統題庫",
-        "source_id": "E06",
-        "source_item": "",
-        "fetched_at": "2026-10-28"
-      },
-      "revised": "原線上題庫誤標答案為「錯誤」；依現行《替代役實施條例施行細則》第3條，消防役擔任防災、救災及傷病患救助等相關輔助勤務，已更正為「正確」。"
-    },
-    {
-      "id": "TF-OL-23",
-      "type": "true_false",
-      "category": "regulations",
-      "question": "依據替代役實施條例第53條，一般替代役役男與第一階段研發替代役役男違抗監督長官之勤務命令者，處一年以下有期徒刑、拘役或科或併科新臺幣十萬元以下罰金。",
-      "answer": "O",
-      "explanation": "《替代役實施條例》第53條：一般替代役役男與第一階段研發替代役或產業訓儲替代役役男違抗監督長官之勤務命令者，處一年以下有期徒刑、拘役或科或併科新臺幣十萬元以下罰金。",
-      "exam_tag": "",
-      "source": "替代役實施條例 第53條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040017&flno=53",
-      "reviewed_at": "2026-10-28",
-      "confidence": "高",
-      "source_kind": "law",
-      "review": "law",
-      "provenance": {
-        "class": "online_bank",
-        "label": "替代役線上考試系統題庫",
-        "source_id": "E06",
-        "source_item": "",
-        "fetched_at": "2026-10-28"
-      }
-    },
-    {
-      "id": "TF-OL-24",
-      "type": "true_false",
-      "category": "regulations",
-      "question": "替代役役男入營逾30天，體格不適服替代役者，可申辦傷病停役。",
-      "answer": "O",
-      "explanation": "收錄的現行法規中查無對應條文，這題的答案來自歷屆考古題，請以當梯次教材為準。",
-      "exam_tag": "",
-      "source": "歷屆考古題（未能以法規查核）",
-      "source_url": "",
-      "reviewed_at": "2026-10-28",
-      "confidence": "低",
-      "source_kind": "past",
-      "review": "unverified",
-      "provenance": {
-        "class": "online_bank",
-        "label": "替代役線上考試系統題庫",
-        "source_id": "E06",
-        "source_item": "",
-        "fetched_at": "2026-10-28"
-      }
-    },
-    {
-      "id": "TF-OL-25",
-      "type": "true_false",
-      "category": "management",
-      "question": "未經請假擅離服勤、訓練或指定住宿場所四小時以下，施以記過，並得罰勤。",
-      "answer": "X",
-      "explanation": "《替代役役男獎懲辦法》第10條：替代役役男有下列情形之一者，得予以罰勤、禁足或申誡；必要時，得併予懲處：十五、未經准假，擅離服勤、訓練或指定住宿場所，未達四小時。四小時以上未達一日才予記過（第11條）。",
-      "exam_tag": "",
-      "source": "替代役役男獎懲辦法 第10條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040028&flno=10",
-      "reviewed_at": "2026-10-28",
-      "confidence": "高",
-      "source_kind": "law",
-      "review": "law",
-      "provenance": {
-        "class": "online_bank",
-        "label": "替代役線上考試系統題庫",
-        "source_id": "E06",
-        "source_item": "",
-        "fetched_at": "2026-10-28"
-      }
-    },
-    {
-      "id": "TF-OL-27",
-      "type": "true_false",
-      "category": "rights",
-      "question": "服替代役如申請保留學籍或入學資格者，於退役後一年內，憑退役證明書向原學校申請復學或入學；並應依學校通知之報到期間向學校報到，無故逾期一個月未報到者，視為自行放棄。",
-      "answer": "O",
-      "explanation": "《替代役役男權利實施辦法》第4條：經保留學籍或保留入學資格之替代役役男，應於退役後一年內，憑退役證明書向原學校申請復學或入學，並應依學校通知之報到期間向原學校報到；無故逾期一個月未報到者，視為自行放棄。",
-      "exam_tag": "",
-      "source": "替代役役男權利實施辦法 第4條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040024&flno=4",
-      "reviewed_at": "2026-10-28",
-      "confidence": "高",
-      "source_kind": "law",
-      "review": "law",
       "provenance": {
         "class": "online_bank",
         "label": "替代役線上考試系統題庫",
@@ -3792,60 +2968,6 @@
         "label": "彙編收錄，依現行法規改寫",
         "source_id": "R01",
         "source_item": "選擇 7",
-        "tags": ""
-      }
-    },
-    {
-      "id": "MC-009",
-      "type": "multiple_choice",
-      "category": "rights",
-      "question": "替代役役男入營後，其替代役役男一般保險及團體意外險受益人指定書應由誰填寫？",
-      "options": [
-        "役男本人填寫",
-        "寄給親屬填寫",
-        "請訓練單位代填"
-      ],
-      "answer": 0,
-      "explanation": "《替代役役男保險及醫療實施辦法》第3條：替代役役男應親自指定法定繼承人為一般保險死亡給付受益人。無法定繼承人時，得指定其他親友為受益人；未指定受益人者，依民法有關繼承規定辦理。條文只就一般保險規定，團體意外保險不在本條範圍。",
-      "exam_tag": "［227T考］【205T】【219T考】",
-      "source": "替代役役男保險及醫療實施辦法 第3條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040027&flno=3",
-      "source_kind": "law",
-      "reviewed_at": "2026-10-04",
-      "review": "law",
-      "confidence": "中",
-      "provenance": {
-        "class": "compiled_verbatim",
-        "label": "彙編逐字收錄",
-        "source_id": "R01",
-        "source_item": "選擇 9",
-        "tags": "［227T考］【219T考】【247T考】【257T考】"
-      }
-    },
-    {
-      "id": "MC-010",
-      "type": "multiple_choice",
-      "category": "management",
-      "question": "替代役男接受軍事基礎訓練期間申請驗退，應向何單位辦理？",
-      "options": [
-        "縣市政府",
-        "役政署替代役訓練班",
-        "國防部"
-      ],
-      "answer": 1,
-      "explanation": "內政部役政署已於民國 112 年改制，替代役訓練業務現由內政部替代役訓練及管理中心辦理。本題保留歷屆答案。",
-      "exam_tag": "［227T考］【205T】【219T考】",
-      "source": "歷屆考古題（未能以法規查核）",
-      "source_url": "",
-      "source_kind": "past",
-      "reviewed_at": "2026-10-04",
-      "review": "unverified",
-      "confidence": "低",
-      "provenance": {
-        "class": "compiled_verbatim",
-        "label": "彙編逐字收錄",
-        "source_id": "R01",
-        "source_item": "選擇 10",
         "tags": ""
       }
     },
@@ -4138,34 +3260,6 @@
       }
     },
     {
-      "id": "MC-041",
-      "type": "multiple_choice",
-      "category": "management",
-      "question": "役男接受軍事基礎訓練期間申請驗退，應向何單位辦理？",
-      "options": [
-        "縣市政府",
-        "役政署替代役訓練班",
-        "國防部",
-        "鄉鎮市區公所。"
-      ],
-      "answer": 1,
-      "explanation": "內政部役政署已於民國 112 年改制，替代役訓練業務現由內政部替代役訓練及管理中心辦理。本題保留歷屆答案。",
-      "exam_tag": "［227T考］【205T】【219T考】",
-      "source": "歷屆考古題（未能以法規查核）",
-      "source_url": "",
-      "source_kind": "past",
-      "reviewed_at": "2026-10-04",
-      "review": "unverified",
-      "confidence": "低",
-      "provenance": {
-        "class": "compiled_verbatim",
-        "label": "彙編逐字收錄",
-        "source_id": "R01",
-        "source_item": "選擇 42",
-        "tags": "【219T考】"
-      }
-    },
-    {
       "id": "MC-043",
       "type": "multiple_choice",
       "category": "regulations",
@@ -4250,34 +3344,6 @@
       }
     },
     {
-      "id": "MC-050",
-      "type": "multiple_choice",
-      "category": "regulations",
-      "question": "役男入營後，因體格不適服替代役者，應於",
-      "options": [
-        "15天",
-        "18天",
-        "30天",
-        "35天內辦理驗退。"
-      ],
-      "answer": 2,
-      "explanation": "收錄的現行法規中查無對應條文，這題的答案來自歷屆考古題，請以當梯次教材為準。",
-      "exam_tag": "【247T考】【257T考】",
-      "source": "歷屆考古題（未能以法規查核）",
-      "source_url": "",
-      "source_kind": "past",
-      "reviewed_at": "2026-10-04",
-      "review": "unverified",
-      "confidence": "低",
-      "provenance": {
-        "class": "compiled_verbatim",
-        "label": "彙編逐字收錄",
-        "source_id": "R01",
-        "source_item": "選擇 52",
-        "tags": "【247T考】【257T考】"
-      }
-    },
-    {
       "id": "MC-051",
       "type": "multiple_choice",
       "category": "management",
@@ -4303,33 +3369,6 @@
         "source_id": "R01",
         "source_item": "選擇 53",
         "tags": ""
-      }
-    },
-    {
-      "id": "MC-057",
-      "type": "multiple_choice",
-      "category": "rights",
-      "question": "替代役役男於服役期間因傷病，於全民健康保險事業服務機構就醫時，其依全民健康保險法規定，應自行負擔之醫療費用由誰負擔？",
-      "options": [
-        "內政部",
-        "役男本人",
-        "內政部與役男平均分擔"
-      ],
-      "answer": 0,
-      "explanation": "《替代役役男保險及醫療實施辦法》第12條：替代役役男傷病赴國軍醫療院所以外之全民健康保險醫事服務機構就醫，主管機關應編列預算負擔下列費用：",
-      "exam_tag": "【215T考】［227T考］",
-      "source": "替代役役男保險及醫療實施辦法 第12條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040027&flno=12",
-      "source_kind": "law",
-      "reviewed_at": "2026-10-04",
-      "review": "law",
-      "confidence": "高",
-      "provenance": {
-        "class": "compiled_verbatim",
-        "label": "彙編逐字收錄",
-        "source_id": "R01",
-        "source_item": "選擇 59",
-        "tags": "【215T考】［227T考］"
       }
     },
     {
@@ -4563,37 +3602,6 @@
       }
     },
     {
-      "id": "MC-074",
-      "type": "multiple_choice",
-      "category": "rights",
-      "question": "替代役男因疾病必須治療或休養，核給病假，一次以幾日為限",
-      "options": [
-        "28日",
-        "30日",
-        "35日",
-        "60日。"
-      ],
-      "answer": 1,
-      "explanation": "《替代役役男請假規則》第3條：替代役役男因疾病必須治療或休養，經檢具醫療機構診斷證明書者，酌予核給病假，一次不得超過三十日。服勤單位於必要時，得將其送至指定之醫院複診，再核予指定處所內適當之休養方式及天數。",
-      "exam_tag": "【215T考】［227T考］【205T考】",
-      "source": "替代役役男請假規則 第3條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040021&flno=3",
-      "source_kind": "law",
-      "reviewed_at": "2026-10-04",
-      "review": "law",
-      "confidence": "高",
-      "provenance": {
-        "class": "compiled_verbatim",
-        "label": "彙編逐字收錄",
-        "source_id": "R01",
-        "source_item": "選擇 18",
-        "tags": "【215T考】［227T考］",
-        "upstream": [
-          "153T"
-        ]
-      }
-    },
-    {
       "id": "MC-075",
       "type": "multiple_choice",
       "category": "rights",
@@ -4709,37 +3717,6 @@
         "source_id": "R01",
         "source_item": "選擇 99",
         "tags": "【219T考】［227T考］"
-      }
-    },
-    {
-      "id": "MC-DOC2-01",
-      "type": "multiple_choice",
-      "category": "rights",
-      "exam_tag": "【179T考】",
-      "question": "一般替代役役男當月退役退伍，其年終工作獎金依法應於退役當月之哪一日發放逕入郵局帳戶？",
-      "options": [
-        "1日",
-        "5日",
-        "15日",
-        "25日"
-      ],
-      "answer": 2,
-      "explanation": "收錄的現行法規中查無對應條文，這題的答案來自歷屆考古題，請以當梯次教材為準。",
-      "source": "歷屆考古題（未能以法規查核）",
-      "source_url": "",
-      "source_kind": "past",
-      "reviewed_at": "2026-10-04",
-      "review": "unverified",
-      "confidence": "低",
-      "provenance": {
-        "class": "compiled_adapted",
-        "label": "彙編收錄，依現行法規改寫",
-        "source_id": "R01",
-        "source_item": "選擇 86",
-        "tags": "",
-        "upstream": [
-          "179T"
-        ]
       }
     },
     {
@@ -4995,62 +3972,6 @@
         "source_id": "R01",
         "source_item": "257T 實考整理",
         "tags": "【257T考】"
-      }
-    },
-    {
-      "id": "MC-257-04",
-      "type": "multiple_choice",
-      "category": "management",
-      "exam_tag": "【247T/257T考】",
-      "question": "依役男獎懲規定，替代役役男違反生活及勤務規定予以「罰勤」時，例假日每日以幾小時為限？",
-      "options": [
-        "2小時",
-        "4小時",
-        "6小時",
-        "8小時"
-      ],
-      "answer": 3,
-      "explanation": "《替代役實施條例》第55條：罰勤，平日以二小時為限，例假日以八小時為限。",
-      "source": "替代役實施條例 第55條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040017&flno=55",
-      "source_kind": "law",
-      "reviewed_at": "2026-10-04",
-      "review": "law",
-      "confidence": "高",
-      "provenance": {
-        "class": "compiled_adapted",
-        "label": "彙編 247T/257T 實考整理",
-        "source_id": "R01",
-        "source_item": "257T 實考整理",
-        "tags": "【247T/257T考】"
-      }
-    },
-    {
-      "id": "MC-257-05",
-      "type": "multiple_choice",
-      "category": "regulations",
-      "exam_tag": "【247T/257T考】",
-      "question": "役男入營後，因體格不適服替代役者，應於入營幾天內辦理驗退？",
-      "options": [
-        "15天",
-        "20天",
-        "30天",
-        "45天"
-      ],
-      "answer": 2,
-      "explanation": "收錄的現行法規中查無對應條文，這題的答案來自歷屆考古題，請以當梯次教材為準。",
-      "source": "歷屆考古題（未能以法規查核）",
-      "source_url": "",
-      "source_kind": "past",
-      "reviewed_at": "2026-10-04",
-      "review": "unverified",
-      "confidence": "低",
-      "provenance": {
-        "class": "compiled_adapted",
-        "label": "彙編 247T/257T 實考整理",
-        "source_id": "R01",
-        "source_item": "257T 實考整理",
-        "tags": "【247T/257T考】"
       }
     },
     {
@@ -5904,7 +4825,7 @@
       ],
       "answer": 3,
       "explanation": "《替代役實施條例》第55條：罰勤，平日以二小時為限，例假日以八小時為限。",
-      "exam_tag": "【205T考】［227T考］【247T考】",
+      "exam_tag": "【205T考】［227T考］【247T考】【257T考】",
       "source": "替代役實施條例 第55條",
       "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040017&flno=55",
       "source_kind": "law",
@@ -6564,32 +5485,6 @@
       }
     },
     {
-      "id": "MC-024",
-      "type": "multiple_choice",
-      "category": "management",
-      "question": "役男服勤期間申請因病停役是由哪個單位核定停役？",
-      "options": [
-        "內政部",
-        "需用機關",
-        "服勤單位"
-      ],
-      "answer": 0,
-      "explanation": "收錄的現行法規中查無對應條文，這題的答案來自歷屆考古題，請以當梯次教材為準。",
-      "source": "歷屆考古題（未能以法規查核）",
-      "source_url": "",
-      "source_kind": "past",
-      "reviewed_at": "2026-10-04",
-      "review": "unverified",
-      "confidence": "低",
-      "provenance": {
-        "class": "compiled_verbatim",
-        "label": "彙編逐字收錄",
-        "source_id": "R01",
-        "source_item": "選擇 24",
-        "tags": ""
-      }
-    },
-    {
       "id": "MC-025",
       "type": "multiple_choice",
       "category": "management",
@@ -6813,7 +5708,7 @@
       "id": "MC-047",
       "type": "multiple_choice",
       "category": "regulations",
-      "question": "常被役體位因宗教因素服替代役役期為",
+      "question": "常備役體位因宗教因素服替代役役期為",
       "options": [
         "較常備兵長兩個月",
         "較常備兵長四個月",
@@ -6834,33 +5729,6 @@
         "source_id": "R01",
         "source_item": "選擇 48",
         "tags": "【215T考】"
-      }
-    },
-    {
-      "id": "MC-048",
-      "type": "multiple_choice",
-      "category": "management",
-      "question": "替代役役男違反勤務規定，予以罰薪時，扣除月薪10%至30%，以",
-      "options": [
-        "1個月",
-        "2個月",
-        "3個月",
-        "6個月為限。"
-      ],
-      "answer": 2,
-      "explanation": "《替代役實施條例》第55條：罰薪，扣除薪給百分之十至百分之三十，以三個月為限。",
-      "source": "替代役實施條例 第55條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040017&flno=55",
-      "source_kind": "law",
-      "reviewed_at": "2026-10-04",
-      "review": "law",
-      "confidence": "高",
-      "provenance": {
-        "class": "compiled_verbatim",
-        "label": "彙編逐字收錄",
-        "source_id": "R01",
-        "source_item": "選擇 50",
-        "tags": ""
       }
     },
     {
@@ -7173,254 +6041,6 @@
         "upstream": [
           "153T"
         ]
-      }
-    },
-    {
-      "id": "MC-085",
-      "type": "multiple_choice",
-      "category": "rights",
-      "question": "替代役男發生死亡，依法給予之年撫卹金年限雖然屆滿，而子女尚未成年者，得繼續给卹至成年;或子女雖已成年，學校教育未中斷者，得繼撫卹至",
-      "options": [
-        "大學畢業",
-        "研究所畢業",
-        "博士班畢業",
-        "高中畢業"
-      ],
-      "answer": 0,
-      "explanation": "《替代役實施條例》第32條：第三項所定給與年限屆滿而子女尚未成年者，得繼續給卹至成年；或子女雖已成年，學校教育未中斷者，得繼續給卹至大學畢業。",
-      "source": "替代役實施條例 第32條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040017&flno=32",
-      "source_kind": "law",
-      "reviewed_at": "2026-10-04",
-      "review": "law",
-      "confidence": "高",
-      "provenance": {
-        "class": "compiled_verbatim",
-        "label": "彙編逐字收錄",
-        "source_id": "R01",
-        "source_item": "選擇 85",
-        "tags": ""
-      }
-    },
-    {
-      "id": "MC-OL-01",
-      "type": "multiple_choice",
-      "category": "regulations",
-      "question": "現役替代役役男符合家庭因素服替代役時應向何機關提出申請？",
-      "options": [
-        "直轄市、縣（市）政府",
-        "戶籍地公所",
-        "內政部役政署",
-        "服勤單位"
-      ],
-      "answer": 1,
-      "explanation": "《役男申請服替代役辦法》第15條：鄉（鎮、市、區）公所受理家庭因素申請服替代役案件，應依下列規定辦理：一、將役男家庭因素申請服替代役調查審核表及有關資料，交由各村里幹事或役政人員實地調查。二、依前款之調查結果，役政人員得向當事人或有關機關實地複查後，簽註明確意見，於二十日內將調查審核表、有關資料及證明文件，陳報直轄市、縣（市）政府核辦。三、對顯著不合申請服替代役案件，得逕予駁回。家庭因素申請服替代役，由戶籍所在地鄉（鎮、市、區）公所受理、實地調查後，再陳報直轄市、縣（市）政府核辦，所以應向戶籍地公所提出。",
-      "exam_tag": "",
-      "source": "役男申請服替代役辦法 第15條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040016&flno=15",
-      "reviewed_at": "2026-10-28",
-      "confidence": "中",
-      "source_kind": "law",
-      "review": "law",
-      "provenance": {
-        "class": "online_bank",
-        "label": "替代役線上考試系統題庫",
-        "source_id": "E06",
-        "source_item": "",
-        "fetched_at": "2026-10-28"
-      }
-    },
-    {
-      "id": "MC-OL-02",
-      "type": "multiple_choice",
-      "category": "regulations",
-      "question": "替代役實施條例施行細則所稱需用機關，係指",
-      "options": [
-        "一般替代役役男擔任輔助勤務處所之管理單位",
-        "一般替代役役男服勤單位之中央各該主管機關",
-        "行政院"
-      ],
-      "answer": 1,
-      "explanation": "《替代役實施條例施行細則》第2條：本條例所稱需用機關，指一般替代役役男服勤單位之中央各該主管機關；所稱服勤單位，指一般替代役役男擔任輔助勤務處所之管理單位；所稱用人單位，指經主管機關認可之從事科技、產業研究發展或技術工作之政府機關、公立研究機關（構）、大學校院、行政法人或財團法人研究機構及民間產業機構。「擔任輔助勤務處所之管理單位」是服勤單位的定義，不是需用機關。",
-      "exam_tag": "",
-      "source": "替代役實施條例施行細則 第2條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040018&flno=2",
-      "reviewed_at": "2026-10-28",
-      "confidence": "高",
-      "source_kind": "law",
-      "review": "law",
-      "provenance": {
-        "class": "online_bank",
-        "label": "替代役線上考試系統題庫",
-        "source_id": "E06",
-        "source_item": "",
-        "fetched_at": "2026-10-28"
-      }
-    },
-    {
-      "id": "MC-OL-03",
-      "type": "multiple_choice",
-      "category": "regulations",
-      "question": "傷病停役經治療痊癒後是否需回役？",
-      "options": [
-        "需回役",
-        "毋須回役"
-      ],
-      "answer": 1,
-      "explanation": "《替代役實施條例》第11條：依前條第一項第一款至第四款或第六款規定停役，得經主管機關審查實際情形，核定免予回役；免予回役之要件，由主管機關定之。\n第11條的原則是停役原因消滅後應予回役；傷病停役須經主管機關審查實際情形、核定免予回役，才不必回役。題目沒有寫明是否核定免予回役，「毋須回役」只在核定後成立。本題保留來源答案，不列入模擬考。",
-      "exam_tag": "",
-      "source": "替代役實施條例 第11條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040017&flno=11",
-      "reviewed_at": "2026-10-28",
-      "confidence": "低",
-      "source_kind": "law",
-      "review": "partial",
-      "provenance": {
-        "class": "online_bank",
-        "label": "替代役線上考試系統題庫",
-        "source_id": "E06",
-        "source_item": "",
-        "fetched_at": "2026-10-28"
-      }
-    },
-    {
-      "id": "MC-OL-04",
-      "type": "multiple_choice",
-      "category": "regulations",
-      "question": "替代役之主管機關為",
-      "options": [
-        "內政部",
-        "國防部",
-        "行政院",
-        "縣市政府"
-      ],
-      "answer": 0,
-      "explanation": "《替代役實施條例》第2條：本條例之主管機關為內政部。",
-      "exam_tag": "",
-      "source": "替代役實施條例 第2條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040017&flno=2",
-      "reviewed_at": "2026-10-28",
-      "confidence": "高",
-      "source_kind": "law",
-      "review": "law",
-      "provenance": {
-        "class": "online_bank",
-        "label": "替代役線上考試系統題庫",
-        "source_id": "E06",
-        "source_item": "",
-        "fetched_at": "2026-10-28"
-      }
-    },
-    {
-      "id": "MC-OL-05",
-      "type": "multiple_choice",
-      "category": "rights",
-      "question": "替代役役男因配偶妊娠產檢或分娩，核給陪產檢及陪產假七日，得分次申請；其中陪產假應於配偶分娩之當日及其前後合計幾日期間內請畢？",
-      "options": [
-        "5日",
-        "7日",
-        "10日",
-        "15日"
-      ],
-      "answer": 3,
-      "explanation": "《替代役役男請假規則》第4條：替代役役男因配偶妊娠產檢或分娩，核給陪產檢及陪產假七日，得分次申請。除陪產檢於配偶妊娠期間請假外，陪產之請假應於配偶分娩之當日及其前後合計十五日期間內為之。陪產假須於配偶分娩之當日及其前後合計十五日期間內請畢。",
-      "exam_tag": "",
-      "source": "替代役役男請假規則 第4條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040021&flno=4",
-      "reviewed_at": "2026-10-28",
-      "confidence": "高",
-      "source_kind": "law",
-      "review": "law",
-      "provenance": {
-        "class": "online_bank",
-        "label": "替代役線上考試系統題庫",
-        "source_id": "E06",
-        "source_item": "",
-        "fetched_at": "2026-10-28"
-      },
-      "revised": "原題幹夾帶舊法「陪產假三日」寫法，已依現行《替代役役男請假規則》第4條修正為「陪產檢及陪產假七日」。"
-    },
-    {
-      "id": "MC-OL-06",
-      "type": "multiple_choice",
-      "category": "regulations",
-      "question": "役男入營後，因體格不適服替代役者，應於幾日內辦理驗退？",
-      "options": [
-        "15天",
-        "18天",
-        "30天",
-        "35天"
-      ],
-      "answer": 2,
-      "explanation": "收錄的現行法規中查無對應條文，這題的答案來自歷屆考古題，請以當梯次教材為準。",
-      "exam_tag": "",
-      "source": "歷屆考古題（未能以法規查核）",
-      "source_url": "",
-      "reviewed_at": "2026-10-28",
-      "confidence": "低",
-      "source_kind": "past",
-      "review": "unverified",
-      "provenance": {
-        "class": "online_bank",
-        "label": "替代役線上考試系統題庫",
-        "source_id": "E06",
-        "source_item": "",
-        "fetched_at": "2026-10-28"
-      }
-    },
-    {
-      "id": "MC-OL-07",
-      "type": "multiple_choice",
-      "category": "rights",
-      "question": "替代役役男之各類保險費，由何機關編列預算支付？",
-      "options": [
-        "內政部",
-        "各需用機關",
-        "各服勤單位",
-        "縣市政府"
-      ],
-      "answer": 0,
-      "explanation": "《替代役實施條例》第50條：替代役役男之各類保險費、國民年金保險費，由主管機關編列預算支付。但駐外醫療保險及兵災險，由需用機關編列預算支付。主管機關為內政部。",
-      "exam_tag": "",
-      "source": "替代役實施條例 第50條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040017&flno=50",
-      "reviewed_at": "2026-10-28",
-      "confidence": "中",
-      "source_kind": "law",
-      "review": "law",
-      "provenance": {
-        "class": "online_bank",
-        "label": "替代役線上考試系統題庫",
-        "source_id": "E06",
-        "source_item": "",
-        "fetched_at": "2026-10-28"
-      }
-    },
-    {
-      "id": "MC-OL-09",
-      "type": "multiple_choice",
-      "category": "regulations",
-      "question": "替代役男因家庭發生重大變故，須負擔家庭生計主要責任或因其他特殊事故，經內政部核定者，得辦理",
-      "options": [
-        "停役",
-        "提前退役",
-        "免役"
-      ],
-      "answer": 1,
-      "explanation": "《替代役實施條例》第12條：替代役役男於服役期間，有下列情形之一者，得提前退役：二、役男家庭發生重大變故，須負擔家庭生計主要責任或因其他特殊事故，經主管機關核定者。",
-      "exam_tag": "",
-      "source": "替代役實施條例 第12條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040017&flno=12",
-      "reviewed_at": "2026-10-28",
-      "confidence": "高",
-      "source_kind": "law",
-      "review": "law",
-      "provenance": {
-        "class": "online_bank",
-        "label": "替代役線上考試系統題庫",
-        "source_id": "E06",
-        "source_item": "",
-        "fetched_at": "2026-10-28"
       }
     },
     {

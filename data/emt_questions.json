@@ -1550,36 +1550,6 @@
       "explanation": "野外水域溺水患者常伴隨跳水撞擊或水中翻滾造成頸椎傷害之風險，依 258T／260T 課堂考點應一律視為創傷個案處理並優先考量保護頸椎。選項是站方依考點自編的。"
     },
     {
-      "id": "EMT-274-06",
-      "type": "multiple_choice",
-      "category": "emt_laws",
-      "category_name": "緊急醫療救護法規與倫理",
-      "question": "依《緊急醫療救護法》第 45 條，救護技術員未依規定施救，罰鍰是多少？",
-      "options": [
-        "新臺幣 5 千元以上 2 萬 5 千元以下",
-        "新臺幣 1 萬元以上 5 萬元以下",
-        "新臺幣 6 萬元以上 30 萬元以下",
-        "新臺幣 10 萬元以上 50 萬元以下"
-      ],
-      "answer": 1,
-      "exam_tag": "【274T考】",
-      "reviewed_at": "2026-10-04",
-      "provenance": {
-        "class": "recalled",
-        "label": "考生回憶的考點",
-        "source_id": "E05",
-        "source_item": "274T 第 6 題",
-        "round": "274T（使用者提供的整理檔）",
-        "options_by": "site"
-      },
-      "source_kind": "law",
-      "source": "緊急醫療救護法 第45條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020045&flno=45",
-      "review": "law",
-      "explanation": "《緊急醫療救護法》第45條：有下列情形之一者，處新臺幣一萬元以上五萬元以下罰鍰：一、救護技術員違反第二十六條或第二十七條第一項規定。二、救護人員違反第二十九條或第三十三條規定。三、救護技術員及其他參與緊急醫療救護業務之機關（構）所屬人員違反第三十五條規定。四、醫院違反第三十六條第二項所定轉診辦法之轉診要件、方式及應辦理之醫院聯繫與協調事項或第三十七條第二項規定。\n選項是站方補寫的。",
-      "confidence": "中"
-    },
-    {
       "id": "EMT-255-06",
       "type": "multiple_choice",
       "category": "emt_trauma",
@@ -1966,7 +1936,7 @@
       "source": "緊急醫療救護法 第45條",
       "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020045&flno=45",
       "review": "law",
-      "explanation": "《緊急醫療救護法》第45條：有下列情形之一者，處新臺幣一萬元以上五萬元以下罰鍰：一、救護技術員違反第二十六條或第二十七條第一項規定。二、救護人員違反第二十九條或第三十三條規定。三、救護技術員及其他參與緊急醫療救護業務之機關（構）所屬人員違反第三十五條規定。四、醫院違反第三十六條第二項所定轉診辦法之轉診要件、方式及應辦理之醫院聯繫與協調事項或第三十七條第二項規定。",
+      "explanation": "《緊急醫療救護法》第45條：有下列情形之一者，處新臺幣一萬元以上五萬元以下罰鍰：一、救護技術員違反第二十六條或第二十七條第一項規定。二、救護人員違反第二十九條或第三十三條規定。三、救護技術員及其他參與緊急醫療救護業務之機關（構）所屬人員違反第三十五條規定。四、醫院違反第三十六條第二項所定轉診辦法之轉診要件、方式及應辦理之醫院聯繫與協調事項或第三十七條第二項規定。（274T 筆試第 6 題亦考同條文罰鍰。）",
       "confidence": "高"
     },
     {
@@ -2240,36 +2210,6 @@
       "explanation": "題幹、選項與答案照文件轉錄，依使用者指示直接匯入，沒有核實。"
     },
     {
-      "id": "EMT-2022-13",
-      "type": "multiple_choice",
-      "category": "emt_airway",
-      "category_name": "呼吸道處置與氧氣治療",
-      "question": "一名患者意識清楚，從火場被救出，在檢查時發現患者鼻毛燒焦，試問患者氧氣治療需選擇？",
-      "options": [
-        "氧氣鼻管",
-        "氧氣面罩",
-        "非再吸入型面罩",
-        "不用給患者氧氣治療"
-      ],
-      "answer": 2,
-      "exam_tag": "",
-      "reviewed_at": "2026-10-04",
-      "provenance": {
-        "class": "uploaded",
-        "label": "2022 年考古題文件",
-        "source_id": "E01",
-        "source_item": "第 13 題",
-        "round": "2022 年（文件沒有標示考試單位或梯次）",
-        "options_by": "source"
-      },
-      "review": "imported",
-      "source_kind": "recalled",
-      "confidence": "低",
-      "source": "2022 EMT-1 筆試考古題文件（使用者提供截圖），第 13 題",
-      "source_url": "https://www.scribd.com/document/846175657/",
-      "explanation": "文件上選項 C 寫作「非在吸入型面罩」，是錯字。\n題幹、選項與答案照文件轉錄，依使用者指示直接匯入，沒有核實。"
-    },
-    {
       "id": "EMT-2022-14",
       "type": "multiple_choice",
       "category": "emt_cpr",
@@ -2296,36 +2236,6 @@
       "source_kind": "recalled",
       "confidence": "低",
       "source": "2022 EMT-1 筆試考古題文件（使用者提供截圖），第 14 題",
-      "source_url": "https://www.scribd.com/document/846175657/",
-      "explanation": "題幹、選項與答案照文件轉錄，依使用者指示直接匯入，沒有核實。"
-    },
-    {
-      "id": "EMT-2022-15",
-      "type": "multiple_choice",
-      "category": "emt_cpr",
-      "category_name": "心肺復甦術與 AED",
-      "question": "沒有施行心肺復甦術，其存活率每分鐘約減少多少？",
-      "options": [
-        "7-10%",
-        "10-15%",
-        "15-20%",
-        "20-25%"
-      ],
-      "answer": 0,
-      "exam_tag": "",
-      "reviewed_at": "2026-10-04",
-      "provenance": {
-        "class": "uploaded",
-        "label": "2022 年考古題文件",
-        "source_id": "E01",
-        "source_item": "第 15 題",
-        "round": "2022 年（文件沒有標示考試單位或梯次）",
-        "options_by": "source"
-      },
-      "review": "imported",
-      "source_kind": "recalled",
-      "confidence": "低",
-      "source": "2022 EMT-1 筆試考古題文件（使用者提供截圖），第 15 題",
       "source_url": "https://www.scribd.com/document/846175657/",
       "explanation": "題幹、選項與答案照文件轉錄，依使用者指示直接匯入，沒有核實。"
     },
@@ -2416,36 +2326,6 @@
       "source_kind": "recalled",
       "confidence": "低",
       "source": "2022 EMT-1 筆試考古題文件（使用者提供截圖），第 18 題",
-      "source_url": "https://www.scribd.com/document/846175657/",
-      "explanation": "題幹、選項與答案照文件轉錄，依使用者指示直接匯入，沒有核實。"
-    },
-    {
-      "id": "EMT-2022-19",
-      "type": "multiple_choice",
-      "category": "emt_trauma",
-      "category_name": "創傷評估止血固定搬運",
-      "question": "快速最有效的簡單止血方法有？",
-      "options": [
-        "直接加壓止血",
-        "止血帶止血法",
-        "止血點止血法",
-        "全部皆可"
-      ],
-      "answer": 0,
-      "exam_tag": "",
-      "reviewed_at": "2026-10-04",
-      "provenance": {
-        "class": "uploaded",
-        "label": "2022 年考古題文件",
-        "source_id": "E01",
-        "source_item": "第 19 題",
-        "round": "2022 年（文件沒有標示考試單位或梯次）",
-        "options_by": "source"
-      },
-      "review": "imported",
-      "source_kind": "recalled",
-      "confidence": "低",
-      "source": "2022 EMT-1 筆試考古題文件（使用者提供截圖），第 19 題",
       "source_url": "https://www.scribd.com/document/846175657/",
       "explanation": "題幹、選項與答案照文件轉錄，依使用者指示直接匯入，沒有核實。"
     },
@@ -2566,36 +2446,6 @@
       "source_kind": "recalled",
       "confidence": "低",
       "source": "2022 EMT-1 筆試考古題文件（使用者提供截圖），第 23 題",
-      "source_url": "https://www.scribd.com/document/846175657/",
-      "explanation": "題幹、選項與答案照文件轉錄，依使用者指示直接匯入，沒有核實。"
-    },
-    {
-      "id": "EMT-2022-24",
-      "type": "multiple_choice",
-      "category": "emt_anatomy",
-      "category_name": "基礎解剖與八大生命徵象",
-      "question": "患者對聲音無反應，給他疼痛刺激時眼睛會睜開，會呻吟，手腳伸展僵直，請問 GCS？",
-      "options": [
-        "E2V3M2",
-        "E2V2M3",
-        "E1V3M2",
-        "E2V2M2"
-      ],
-      "answer": 3,
-      "exam_tag": "",
-      "reviewed_at": "2026-10-04",
-      "provenance": {
-        "class": "uploaded",
-        "label": "2022 年考古題文件",
-        "source_id": "E01",
-        "source_item": "第 24 題",
-        "round": "2022 年（文件沒有標示考試單位或梯次）",
-        "options_by": "source"
-      },
-      "review": "imported",
-      "source_kind": "recalled",
-      "confidence": "低",
-      "source": "2022 EMT-1 筆試考古題文件（使用者提供截圖），第 24 題",
       "source_url": "https://www.scribd.com/document/846175657/",
       "explanation": "題幹、選項與答案照文件轉錄，依使用者指示直接匯入，沒有核實。"
     },
@@ -2746,36 +2596,6 @@
       "source_kind": "recalled",
       "confidence": "低",
       "source": "2022 EMT-1 筆試考古題文件（使用者提供截圖），第 31 題",
-      "source_url": "https://www.scribd.com/document/846175657/",
-      "explanation": "題幹、選項與答案照文件轉錄，依使用者指示直接匯入，沒有核實。"
-    },
-    {
-      "id": "EMT-2022-32",
-      "type": "multiple_choice",
-      "category": "emt_trauma",
-      "category_name": "創傷評估止血固定搬運",
-      "question": "欲用夾板固定肢體骨折，夾板長度必須至少涵蓋？",
-      "options": [
-        "整個肢體",
-        "骨斷端及其上面的關節",
-        "骨斷端及上下兩個關節",
-        "骨斷端及其下面的關節"
-      ],
-      "answer": 2,
-      "exam_tag": "",
-      "reviewed_at": "2026-10-04",
-      "provenance": {
-        "class": "uploaded",
-        "label": "2022 年考古題文件",
-        "source_id": "E01",
-        "source_item": "第 32 題",
-        "round": "2022 年（文件沒有標示考試單位或梯次）",
-        "options_by": "source"
-      },
-      "review": "imported",
-      "source_kind": "recalled",
-      "confidence": "低",
-      "source": "2022 EMT-1 筆試考古題文件（使用者提供截圖），第 32 題",
       "source_url": "https://www.scribd.com/document/846175657/",
       "explanation": "題幹、選項與答案照文件轉錄，依使用者指示直接匯入，沒有核實。"
     },
@@ -3050,36 +2870,6 @@
       "explanation": "題幹、選項與答案照文件轉錄，依使用者指示直接匯入，沒有核實。"
     },
     {
-      "id": "EMT-2022-42",
-      "type": "multiple_choice",
-      "category": "emt_trauma",
-      "category_name": "創傷評估止血固定搬運",
-      "question": "您救護一患者騎機車自摔，主訴頸部及雙手麻麻的、有刺痛感，欲為其上頸圈，此時您要如何測量頸圈大小？",
-      "options": [
-        "下巴的平行切線至鎖骨之平行切線",
-        "下頜骨轉角的平行線至肩膀",
-        "下巴的平行切線至肩膀",
-        "患者中指後兩節"
-      ],
-      "answer": 2,
-      "exam_tag": "",
-      "reviewed_at": "2026-10-04",
-      "provenance": {
-        "class": "uploaded",
-        "label": "2022 年考古題文件",
-        "source_id": "E01",
-        "source_item": "第 42 題",
-        "round": "2022 年（文件沒有標示考試單位或梯次）",
-        "options_by": "source"
-      },
-      "review": "imported",
-      "source_kind": "recalled",
-      "confidence": "低",
-      "source": "2022 EMT-1 筆試考古題文件（使用者提供截圖），第 42 題",
-      "source_url": "https://www.scribd.com/document/846175657/",
-      "explanation": "題幹、選項與答案照文件轉錄，依使用者指示直接匯入，沒有核實。"
-    },
-    {
       "id": "EMT-2022-43",
       "type": "multiple_choice",
       "category": "emt_airway",
@@ -3108,36 +2898,6 @@
       "source": "2022 EMT-1 筆試考古題文件（使用者提供截圖），第 43 題",
       "source_url": "https://www.scribd.com/document/846175657/",
       "explanation": "題幹、選項與答案照文件轉錄，依使用者指示直接匯入，沒有核實。"
-    },
-    {
-      "id": "EMT-2022-44",
-      "type": "multiple_choice",
-      "category": "emt_laws",
-      "category_name": "緊急醫療救護法規與倫理",
-      "question": "「緊急醫療救護法」，於民國幾年發布？",
-      "options": [
-        "82",
-        "84",
-        "86",
-        "88"
-      ],
-      "answer": 1,
-      "exam_tag": "",
-      "reviewed_at": "2026-10-04",
-      "provenance": {
-        "class": "uploaded",
-        "label": "2022 年考古題文件",
-        "source_id": "E01",
-        "source_item": "第 44 題",
-        "round": "2022 年（文件沒有標示考試單位或梯次）",
-        "options_by": "source"
-      },
-      "review": "textbook114",
-      "source_kind": "textbook",
-      "confidence": "高",
-      "source": "消防署《救護技術員教科書》114 年版，電子書第 11 頁",
-      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page11.html",
-      "explanation": "《緊急醫療救護法》於民國 84 年 8 月 9 日總統令公布施行（消防署 114 年版教材電子書第 11 頁）。"
     },
     {
       "id": "EMT-2022-45",
@@ -3198,36 +2958,6 @@
       "source": "2022 EMT-1 筆試考古題文件（使用者提供截圖），第 46 題",
       "source_url": "https://www.scribd.com/document/846175657/",
       "explanation": "文件上選項 A 寫作「500°C.C」，是錯字。\n題幹、選項與答案照文件轉錄，依使用者指示直接匯入，沒有核實。"
-    },
-    {
-      "id": "EMT-2022-47",
-      "type": "multiple_choice",
-      "category": "emt_anatomy",
-      "category_name": "基礎解剖與八大生命徵象",
-      "question": "下列何者非「生命徵象」檢查項目？",
-      "options": [
-        "意識",
-        "血壓",
-        "瞳孔",
-        "血糖"
-      ],
-      "answer": 3,
-      "exam_tag": "",
-      "reviewed_at": "2026-10-04",
-      "provenance": {
-        "class": "uploaded",
-        "label": "2022 年考古題文件",
-        "source_id": "E01",
-        "source_item": "第 47 題",
-        "round": "2022 年（文件沒有標示考試單位或梯次）",
-        "options_by": "source"
-      },
-      "review": "imported",
-      "source_kind": "recalled",
-      "confidence": "低",
-      "source": "2022 EMT-1 筆試考古題文件（使用者提供截圖），第 47 題",
-      "source_url": "https://www.scribd.com/document/846175657/",
-      "explanation": "題幹、選項與答案照文件轉錄，依使用者指示直接匯入，沒有核實。"
     },
     {
       "id": "EMT-2022-48",
@@ -3320,36 +3050,6 @@
       "explanation": "題幹、選項與答案照文件轉錄，依使用者指示直接匯入，沒有核實。"
     },
     {
-      "id": "EMT-P1-03",
-      "type": "multiple_choice",
-      "category": "emt_laws",
-      "category_name": "緊急醫療救護法規與倫理",
-      "question": "救護紀錄表依法至少要保存幾年？",
-      "options": [
-        "3 年",
-        "5 年",
-        "7 年",
-        "10 年"
-      ],
-      "answer": 2,
-      "exam_tag": "",
-      "reviewed_at": "2026-10-04",
-      "provenance": {
-        "class": "recalled",
-        "label": "考生回憶的考點",
-        "source_id": "E02",
-        "source_item": "Part 1 第 3 題",
-        "round": "梯次不明（講師提供的舊考古題）",
-        "options_by": "site"
-      },
-      "source_kind": "law",
-      "source": "緊急醫療救護法 第34條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020045&flno=34",
-      "review": "law",
-      "explanation": "《緊急醫療救護法》第34條：救護人員施行救護，應填具救護紀錄表，分別交由該救護車設置機關（構）及應診之醫療機構保存至少七年。",
-      "confidence": "高"
-    },
-    {
       "id": "EMT-P1-06",
       "type": "multiple_choice",
       "category": "emt_laws",
@@ -3377,36 +3077,6 @@
       "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020141&flno=10",
       "review": "law",
       "explanation": "《救護技術員管理辦法》第10條：各級救護技術員於證書效期三年內，完成下列繼續教育課程者，得申請證書效期之展延：一、初級救護技術員：完成附表一所列科目達二十四小時以上，且其中十二小時以上為模組二、四及六之科目。",
-      "confidence": "高"
-    },
-    {
-      "id": "EMT-P1-07",
-      "type": "multiple_choice",
-      "category": "emt_laws",
-      "category_name": "緊急醫療救護法規與倫理",
-      "question": "依《緊急醫療救護法》第 18 條，救護車出勤至少要有幾名救護人員？",
-      "options": [
-        "1 名",
-        "2 名",
-        "3 名",
-        "4 名"
-      ],
-      "answer": 1,
-      "exam_tag": "",
-      "reviewed_at": "2026-10-04",
-      "provenance": {
-        "class": "recalled",
-        "label": "考生回憶的考點",
-        "source_id": "E02",
-        "source_item": "Part 1 第 7 題",
-        "round": "梯次不明（講師提供的舊考古題）",
-        "options_by": "site"
-      },
-      "source_kind": "law",
-      "source": "緊急醫療救護法 第18條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020045&flno=18",
-      "review": "law",
-      "explanation": "《緊急醫療救護法》第18條：救護車於救護傷病患及運送病人時，應有救護人員二名以上出勤；加護救護車出勤之救護人員，至少應有一名為醫師、護理人員或中級以上救護技術員。",
       "confidence": "高"
     },
     {

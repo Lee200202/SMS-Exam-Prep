@@ -572,9 +572,28 @@
       return `<p class="small muted">考點來源：274T 考古題整理檔${esc(q.sourceItem)}（使用者提供）。整理檔沒有選項，選項是站方補寫的。</p>`;
     }
     if (q.provenance === 'recalled') {
-      return `<p class="small muted">考點來源：Dcard 270T 文章（${esc(q.sourceItem)}，${esc(q.sourceRound)}）。題幹為站方重寫${q.optionsBy === 'site' ? '，回憶者沒有記下選項，選項是站方自編' : ''}。${q.also.length ? `${esc(q.also.join('、'))}也有這個考點。` : ''}</p>`;
+      const emtSrcMap = {
+        R04: '替代役新訓基本知識考古題（Scribd 846175658）',
+        E08: 'Dcard 277T 心得文章',
+        E06: 'Dcard 258T 考題更新文章',
+        E03: 'Dcard 260T 重點整理文章',
+      };
+      const srcTitle = emtSrcMap[q.sourceId] || 'Dcard 270T 文章';
+      const detail = emtSrcMap[q.sourceId] ? esc(q.sourceItem) : `${esc(q.sourceItem)}，${esc(q.sourceRound)}`;
+      return `<p class="small muted">考點來源：${srcTitle}（${detail}）。題幹為站方重寫${q.optionsBy === 'site' ? '，回憶者沒有記下選項，選項是站方自編' : ''}。${q.also.length ? `${esc(q.also.join('、'))}也有這個考點。` : ''}</p>`;
     }
-    if (q.fromSource) return `<p class="small muted">考古題來源：成功嶺新訓考古題彙編（增補至 257T）${esc(q.sourceItem)} 題。${q.upstream.length ? `PTT 的 ${esc(q.upstream.join('、'))} 回憶文裡也有這一題。` : ''}</p>`;
+    if (q.fromSource) {
+      const recSrcMap = {
+        R05: '278T 期末抽考題庫',
+        R04: '替代役新訓基本知識考古題（Scribd 846175658）',
+        P07: 'PTT SMSlife 219T 回憶文',
+      };
+      if (recSrcMap[q.sourceId]) {
+        return `<p class="small muted">考古題來源：${recSrcMap[q.sourceId]}（${esc(q.sourceItem)}）。</p>`;
+      }
+      const itemLabel = q.sourceItem ? (/[題理點]$/.test(q.sourceItem) ? `（${esc(q.sourceItem)}）` : `${esc(q.sourceItem)} 題`) : '';
+      return `<p class="small muted">考古題來源：成功嶺新訓考古題彙編（增補至 257T）${itemLabel}。${q.upstream.length ? `PTT 的 ${esc(q.upstream.join('、'))} 回憶文裡也有這一題。` : ''}</p>`;
+    }
     if (q.provenance === 'site_authored') return '<p class="small muted">這一題在歷屆彙編與考生回憶裡都找不到，是站方編寫的練習題，沒有考過的證據。</p>';
     return '';
   };
@@ -653,7 +672,7 @@
         <div class="pdf-grid">
           ${pdfCard('recruit', '新訓歷屆來源題', '歷屆考古題 → 205T A 卷 → 其他網路來源')}
           ${pdfCard('recruitPractice', '新訓自編概念練習', '站方自編練習題')}
-          ${pdfCard('emt', 'EMT-1 來源題', '270T／274T 考古題 → 2022 試卷 → 其他考點')}
+          ${pdfCard('emt', 'EMT-1 來源題', '255T–277T 考古題 → 2022 試卷 → 其他考點')}
           ${pdfCard('emtPractice', 'EMT-1 自編概念練習', '教材概念練習題')}
         </div>
         <div class="row" style="margin-top:16px">${pdfLink('checklist')}</div>
