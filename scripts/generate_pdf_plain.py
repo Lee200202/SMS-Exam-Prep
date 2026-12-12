@@ -65,7 +65,7 @@ def booklet(bank, title, questions):
                         for i, opt in enumerate(q["options"])
                     ) + '</div>'
                     answer = f"({ABC[q['answer']]})"
-                uncertain = q.get("review") not in ("law", "textbook114")
+                uncertain = (q.get("review") not in ("law", "textbook114")) and not q.get("verified", False)
                 if uncertain:
                     has_uncertain = True
                 key = answer + ("†" if uncertain else "")

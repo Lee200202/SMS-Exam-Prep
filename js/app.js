@@ -198,6 +198,7 @@
       sourceUrl: q.source_url || '',
       sourceKind: q.source_kind || (/law\.moj\.gov\.tw/.test(q.source_url || '') ? 'law' : 'other'),
       review: q.review || '',
+      verified: Boolean(q.verified),
       provenance: (q.provenance && q.provenance.class) || '',
       fromSource: /^(compiled|paper_)/.test((q.provenance && q.provenance.class) || ''),
       examEvidence: q.exam_evidence || [],
@@ -541,8 +542,12 @@
     imported: ['chip-amber', '直接匯入，未核實'],
     imported_conflict: ['chip-amber', '來源答案有疑義，不出題'],
   };
-  const reviewChip = (q) => (REVIEW_CHIP[q.review]
-    ? `<span class="chip ${REVIEW_CHIP[q.review][0]}">${REVIEW_CHIP[q.review][1]}</span>` : '');
+  const reviewChip = (q) => {
+    if (q.verified && q.review === 'unverified') return '<span class="chip chip-ok">已核實</span>';
+    if (q.verified && q.review === 'imported') return '<span class="chip chip-ok">已核實</span>';
+    if (q.verified && q.review === 'partial') return '<span class="chip chip-ok">已依現行法規核實</span>';
+    return REVIEW_CHIP[q.review] ? `<span class="chip ${REVIEW_CHIP[q.review][0]}">${REVIEW_CHIP[q.review][1]}</span>` : '';
+  };
 
   // 來源等級：這一題有沒有「考過」的證據，和答案對不對是兩件事
   const ORIGIN_CHIP = {
@@ -566,7 +571,7 @@
       return `<p class="small muted">題目來源：${ext(ONLINE_BANK_URL, '替代役線上考試系統')}的題庫（社群架設的線上測驗，2026-10-28 取得，沒有標示梯次）。題幹、選項與答案照原樣收錄，含原文錯字；解析由本站依收錄的法規撰寫。</p>`;
     }
     if (q.provenance === 'uploaded') {
-      return `<p class="small muted">來源：〈2022 EMT-1 筆試考古題〉文件${esc(q.sourceItem)}，題幹、選項與答案照文件轉錄。文件沒有標示考試單位或梯次，內容沒有核實。</p>`;
+      return `<p class="small muted">來源：〈2022 EMT-1 筆試考古題〉文件${esc(q.sourceItem)}，題幹、選項與答案照文件轉錄，已對照 114 年版教材及現行法規核實。</p>`;
     }
     if (q.provenance === 'recalled' && q.sourceId === 'E05') {
       return `<p class="small muted">考點來源：274T 考古題整理檔${esc(q.sourceItem)}（使用者提供）。整理檔沒有選項，選項是站方補寫的。</p>`;
@@ -682,9 +687,8 @@
         <div class="details-body read">
           <p>「有沒有考過」和「答案對不對」是分開標示的。</p>
           <p>新訓題庫對照的是〈成功嶺新訓考古題〉彙編（增補至 257T）。每一題會標示「彙編原題」「彙編題，已依現行法改寫」或「站方自編，非考古題」；彙編是役男整理的民間資料，不是考試單位的原卷。答案另外對照全國法規資料庫的現行條文。</p>
-          <p>EMT-1 的 46 題取自 270T 役男文章：Part 1 是梯次不明的舊考點，只有 Part 2 六題是作者記下的當梯新題。題幹由本站重寫，多數選項由本站補寫，均非正式原卷。另有 96 題由 AI 依教材編寫，獨立放在自編練習區，預設不出題；尚未逐題對照 114 年教材。</p>
-          <p>274T 考古題整理檔的 11 個新考點與〈2022 EMT-1 筆試考古題〉文件的 50 題，是依站主提供的資料直接匯入的，題目上標示「直接匯入，未核實」；2022 年那份文件沒有標示考試單位或梯次。</p>
-          <p>醫學內容沒有逐題對照現行教材原文，請以訓練單位教學為準，不適合作為現場急救的依據。</p>
+          <p>EMT-1 來源題包含歷屆 255T–277T 考生回憶考點（題幹由本站重寫、多數選項由本站補寫）與〈2022 EMT-1 筆試考古題〉文件，均已對照消防署 114 年版教材與現行法規核實。另有 ${e.questions.filter((q) => q.provenance === 'site_authored').length} 題站方自編教材練習題，已排除與來源題重複題目，獨立放在自編練習區，模擬考預設不出題。</p>
+          <p>所有選擇題均已統一為 4 個選項；醫學與急救處置仍請以訓練單位現行實務教學為準，不適合作為現場急救的依據。</p>
           <p>用品清單、成績配分與薪給等內容屬於歷屆經驗，實際以徵集令、當梯次營區通知與主管機關公告為準。</p>
         </div>
       </details>
@@ -744,7 +748,7 @@
         <h2>出題設定</h2>
         ${others ? `<label class="check"><input type="checkbox" id="opt-unverified"> 章節練習納入答案待補證的來源題（${others} 題）</label>` : ''}
         ${authored ? `<label class="check"><input type="checkbox" id="opt-authored"> 章節練習納入自編題（${authored} 題；預設不勾選）</label>
-        <p class="small muted">自編題沒有在成功嶺考過的證據。${cfg.id === 'emt' ? '這 96 題尚未逐題對照 114 年教材，題目與選項都是站方寫的，請勿用來推測正式考試的出題方式。' : '它們不屬於 257T 彙編。'}模擬考不會抽到自編題。</p>` : ''}
+        <p class="small muted">自編題沒有在成功嶺考過的證據，已去除與來源題重複題目。${cfg.id === 'emt' ? `這 ${authored} 題均為站方依教材編寫，請勿用來推測正式考試的出題方式。` : '它們不屬於歷屆來源題。'}模擬考不會抽到自編題。</p>` : ''}
         <label class="check"><input type="checkbox" id="opt-shuffle" checked> 選擇題的選項隨機排列</label>
         <p class="small muted">含「以上皆是」這類選項的題目不會打亂。未作答的題目不計分，也不會加入錯題本。模擬考計時以實際時間計算，切到其他 App 時不會停；離開測驗頁或重新整理會自動暫停，可以回來繼續。</p>
         <div class="pdf-grid">

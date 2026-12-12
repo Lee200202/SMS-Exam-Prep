@@ -50,10 +50,8 @@ def check_bank(name, data, categories, law_names):
                 errors.append("%s %s 是非題答案必須是 O 或 X" % (name, qid))
         elif q["type"] == "multiple_choice":
             options = q.get("options", [])
-            # 照原樣匯入的線上題庫有一題只有兩個選項，保留原貌
-            least = 2 if q.get("provenance", {}).get("class") == "online_bank" else 3
-            if not least <= len(options) <= 5 or len(set(options)) != len(options):
-                errors.append("%s %s 選項數量或內容異常" % (name, qid))
+            if len(options) != 4 or len(set(options)) != 4:
+                errors.append("%s %s 選擇題必須恰好為 4 個不重複選項" % (name, qid))
             if any(re.match(r"^\s*[（(][A-Ea-e][）)]", option) for option in options):
                 errors.append("%s %s 選項資料含多餘標號，PDF 會重複顯示" % (name, qid))
             if not (isinstance(q["answer"], int) and 0 <= q["answer"] < len(options)):
@@ -119,8 +117,8 @@ def main():
     check_bank("新訓", recruit, {"regulations", "rights", "management", "volunteer", "shooting"}, law_names)
     check_bank("EMT", emt, None, law_names)
     check_bank("EMT 自編練習", practice, None, law_names)
-    if len(practice["questions"]) != 96:
-        errors.append("EMT 自編練習應有 96 題")
+    if len(practice["questions"]) != 67:
+        errors.append("EMT 自編練習應有 67 題")
     if set(q["id"] for q in emt["questions"]) & set(q["id"] for q in practice["questions"]):
         errors.append("EMT 回憶考點與自編練習題號重複")
     if any(q.get("provenance", {}).get("class") != "site_authored" for q in practice["questions"]):
