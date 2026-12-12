@@ -207,6 +207,11 @@ LABEL = {
 }
 
 P10_ORIGINAL_IDS = {"TF-154", "MC-102"}
+# 網路彙編 247T/257T 實考整理題（原無逐字條目對照而被列為站方自編，確認屬歷屆實考考古題）
+COMPILED_257T_IDS = {
+    "TF-257-01", "TF-257-02", "TF-257-03", "TF-257-04",
+    "MC-257-01", "MC-257-02", "MC-257-04", "MC-257-05",
+}
 
 
 def main():
@@ -236,6 +241,15 @@ def main():
             counts[cls] = counts.get(cls, 0) + 1
             rows.append(row("新訓", q, old.get(q["id"]), None, 1.0, cls))
             continue
+        if q["id"] in COMPILED_257T_IDS:
+            cls = "compiled_adapted"
+            q["provenance"] = {
+                "class": cls, "label": "彙編 247T/257T 實考整理", "source_id": SOURCE_ID,
+                "source_item": "257T 實考整理", "tags": q.get("exam_tag", "【257T考】"),
+            }
+            counts[cls] = counts.get(cls, 0) + 1
+            rows.append(row("新訓", q, old.get(q["id"]), None, 1.0, cls))
+            continue
         item, score = match(q, old.get(q["id"]), items)
         if q["id"] in MANUAL:
             item = next(i for i in items if (i["kind"], i["no"]) == MANUAL[q["id"]])
@@ -255,6 +269,8 @@ def main():
         q["provenance"] = prov
         counts[cls] = counts.get(cls, 0) + 1
         rows.append(row("新訓", q, old.get(q["id"]), item if cls != "site_authored" else None, score, cls))
+    import source_order
+    recruit["questions"].sort(key=source_order.recruit_sort_key)
     recruit["stats"]["provenance"] = counts
     save("questions.json", recruit)
     print("新訓：", counts)
@@ -295,6 +311,7 @@ def main():
                 "decision": "不列入測驗（回憶者註明已過時）" if q.get("status") == "outdated" else "回憶條件與 114 年教材矛盾：不列入模擬考" if q.get("review") == "recalled_conflict" else "有考過的證據：列入 EMT-1 模擬考",
             })
         rows.append(r)
+    emt["questions"].sort(key=source_order.emt_sort_key)
     emt["stats"]["provenance"] = emt_counts
     save("emt_questions.json", emt)
     print("EMT：", emt_counts)

@@ -231,6 +231,11 @@ FIXES = {
         "options": ["直轄市、縣（市）政府", "鄉鎮市區公所", "主管機關（內政部）", "服勤單位"], "answer": 2,
         "revised": "原選項寫「內政部（役政署）」；役政署已改制，條文用語為主管機關。",
     },
+    "MC-071": {
+        "question": "替代役役男對服勤單位所為懲處不服時，應向何機關提出申訴？",
+        "options": ["原懲處機關", "原服勤處所", "主管機關", "需用機關"], "answer": 3,
+        "revised": "原選項 B「原懲處機關之上級機關」與現行《替代役役男獎懲辦法》第20條「向需用機關提出申訴」有歧義，已依條文改寫並修正正解為「需用機關」。",
+    },
 }
 BASIS_OVERRIDE = {"MC-013": (A, 47, "逾十年")}
 
@@ -239,7 +244,6 @@ PARTIAL = {
     "TF-114": "第10條第5款只規定遺失識別證得予罰勤、禁足或申誡；題幹後段「如毀損尚能辨識，且據以繳交換新證者，免予懲處」不在條文內。",
     "TF-119": "第21條只規定服替代役之年資「依相關法令規定辦理」，沒有寫明於退休時併計。",
     "TF-DOC2-03": "第50條只規定國民年金保險費由主管機關編列預算支付；題幹關於《國民年金法》加保範圍的敘述，不在本站收錄的法規內。",
-    "MC-071": "第20條規定向需用機關提出申訴（原懲處機關為需用機關者向主管機關提出）。選項中的「需用機關」也符合條文文字，本題選項有歧義。",
 }
 
 # 判定為核實、但信心為「中」的題目（條文用語與題幹不完全相同，或需要推論）
@@ -346,33 +350,32 @@ ONLINE_REVIEW = {
     "MC-OL-02": ("law", B, 2, "", "「擔任輔助勤務處所之管理單位」是服勤單位的定義，不是需用機關。"),
     "MC-OL-03": ("partial", A, 11, "免予回役", "第11條的原則是停役原因消滅後應予回役；傷病停役須經主管機關審查實際情形、核定免予回役，才不必回役。題目沒有寫明是否核定免予回役，「毋須回役」只在核定後成立。"),
     "TF-OL-10": ("partial", VOLUNTEER, 12, "", "第12條規定運用單位應發給志工志願服務證及服務紀錄冊；「完成基礎及特殊訓練」這項核發條件出自《志願服務證及服務紀錄冊管理辦法》，本站未收錄該辦法全文。"),
-    "TF-OL-11": ("conflict", RECALL, 3, "演訓召集", "「每次1日以內，必要時得延長為3日至5日」是舊規定的寫法（TF-106 已依現行條文改寫）。"),
     "MC-OL-04": ("law", A, 2, "", ""),
-    "TF-OL-12": ("experience", "題幹的「105k2」應為 T65K2，照來源原文保留。嚴禁在草地、砂地上實施槍枝分解與結合，以避免砂石塵土進入機匣磨損零件，並防細小機件遺失（同 TF-257-03）。"),
     "TF-OL-13": ("law", A, 55, "報請需用機關核定", "題幹把兩種程序混在一起：要報請需用機關核定的是罰薪與輔導教育，不是罰站至記過。"),
-    "TF-OL-14": ("conflict", APPLY, 11, "六十五歲以上", "條文也沒有「均無收入」這項要件。"),
     "TF-OL-15": ("law", MANAGE, 20, "", "條文用語是「函請司法機關究辦」。"),
     "TF-OL-16": ("law", A, 55, "罰勤，平日", ""),
     "TF-OL-17": ("note", "unverified", "《替代役實施條例》第7條未就宗教因素另定役期，實際役期由行政院核定。本題答案照來源。"),
     "TF-OL-18": ("note", "unverified", "健保轉出與健保卡的處理屬全民健康保險作業規定，收錄的法規中查無對應條文。答案照來源，請以當梯次教材為準。"),
-    "MC-OL-05": ("law", LEAVE, 4, "", "題幹的「陪產假三日」是舊規定，現行為陪產檢及陪產假七日；陪產假須在配偶分娩當日及前後合計十五日內請畢。"),
-    "TF-OL-19": ("law", APPLY, 11, "役男育有子女", "現行條文為「役男育有子女或配偶懷孕」，已無子女年齡與懷孕月數的限制，題幹所述情形仍符合。"),
-    "TF-OL-20": ("law", A, 7, "六個月以內", "與常備兵役相同的是替代役體位或以家庭因素申請者；常備役體位申請服一般替代役，役期較常備兵役長。"),
-    "TF-OL-21": ("conflict", REWARD, 10, "未達四小時", "四小時以上未達一日才予記過（第11條）。"),
+    "MC-OL-05": ("law", LEAVE, 4, "", "陪產假須於配偶分娩之當日及其前後合計十五日期間內請畢。"),
+    "TF-OL-21": ("law", REWARD, 10, "未達四小時", "未經准假擅離未達四小時者，得予罰勤、禁足或申誡；四小時以上未達一日才予記過（第11條）。"),
     "MC-OL-06": ("note", "unverified", UNVERIFIED_NOTE),
-    "TF-OL-22": ("conflict", B, 3, "消防役", "題幹與條文內容相符，答案應為「正確」。"),
-    "TF-OL-23": ("law", A, 53, "", "題幹的「達抗」應為「違抗」，照來源原文保留。"),
+    "TF-OL-22": ("law", B, 3, "消防役", "消防役擔任防災、救災及傷病患救助等相關輔助勤務，題幹敘述與現行條文相符。"),
+    "TF-OL-23": ("law", A, 53, "", ""),
     "TF-OL-24": ("note", "unverified", UNVERIFIED_NOTE),
     "MC-OL-07": ("law", A, 50, "", "主管機關為內政部。"),
     "TF-OL-25": ("law", REWARD, 10, "未達四小時", "四小時以上未達一日才予記過（第11條）。"),
-    "MC-OL-08": ("conflict", A, 32, "大學畢業", "題幹問的是子女已成年而學校教育未中斷的情形，條文規定給卹至大學畢業。"),
-    "TF-OL-26": ("conflict_note", "成功嶺新訓考古題彙編（257T）記載：避火罩有減音、滅光、減少後座力之功用為錯誤，正確為「減光」（同 TF-257-01）。"),
     "MC-OL-09": ("law", A, 12, "家庭發生重大變故", ""),
     "TF-OL-27": ("law", RIGHTS, 4, "", ""),
-    "MC-OL-10": ("note", "unverified", "成績配分屬訓練單位規定，各梯次可能不同。歷屆（247T）役男分享的學科測驗比例為 35%，彙編編者也把同題（MC-012）的答案改註為 35%。本題答案照來源。"),
+    "MC-OL-10": ("note", "unverified", "成績配分屬訓練單位規定，各梯次可能不同。歷屆（247T）役男分享的學科測驗比例為 35%，彙編編者也把同題答案改註為 35%。本題答案照來源。"),
+}
+ONLINE_REVISED = {
+    "TF-OL-21": "原線上題庫誤標答案為「正確」；依現行《替代役役男獎懲辦法》第10、11條，未達四小時處罰勤、禁足或申誡，四小時以上才記過，已更正為「錯誤」。",
+    "TF-OL-22": "原線上題庫誤標答案為「錯誤」；依現行《替代役實施條例施行細則》第3條，消防役擔任防災、救災及傷病患救助等相關輔助勤務，已更正為「正確」。",
+    "MC-OL-05": "原題幹夾帶舊法「陪產假三日」寫法，已依現行《替代役役男請假規則》第4條修正為「陪產檢及陪產假七日」。",
 }
 # 條文用語與題幹不完全相同、需要推論的題目
-ONLINE_MEDIUM = {"TF-OL-08", "MC-OL-01", "TF-OL-19", "TF-OL-20", "TF-OL-15", "MC-OL-07"}
+ONLINE_MEDIUM = {"TF-OL-08", "MC-OL-01", "TF-OL-15", "MC-OL-07"}
+REMOVED_RECRUIT = set(OUTDATED) | {"TF-OL-11", "TF-OL-12", "TF-OL-14", "TF-OL-19", "TF-OL-20", "MC-OL-08", "TF-OL-26"}
 SHOOTING_SOURCE = "替代役線上考試系統題庫（射擊經驗題，非官方）"
 
 
@@ -422,12 +425,20 @@ def online_questions(have):
     return out
 
 
-def review_online(q, conflict):
-    """題幹、選項、答案照來源；依 ONLINE_REVIEW 寫入解析與查核狀態，寫法與其他題目相同。"""
+def review_online(q, item):
+    """依 online_bank.ITEMS 同步題文與答案，並依 ONLINE_REVIEW 寫入解析與查核狀態。"""
     import online_bank as ob
-    for key in ("status", "status_note", "caution"):
+    _, category, stem, options, answer, conflict = item
+    q["category"] = category
+    q["question"] = stem
+    if options is not None:
+        q["options"] = list(options)
+    q["answer"] = answer
+    for key in ("status", "status_note", "caution", "revised"):
         q.pop(key, None)
     q.update({"reviewed_at": ob.FETCHED_AT, "exam_tag": "", "confidence": "低"})
+    if q["id"] in ONLINE_REVISED:
+        q["revised"] = ONLINE_REVISED[q["id"]]
     rule = ONLINE_REVIEW[q["id"]]
     kind = rule[0]
     if kind in ("law", "partial", "conflict"):
@@ -457,10 +468,12 @@ def review_online(q, conflict):
 
 def review_recruit():
     import online_bank as ob
-    online = {item[0]: item[5] for item in ob.ITEMS}
+    online = {item[0]: item for item in ob.ITEMS}
     data = load("questions.json")
+    # 依使用者決議移除與現行法規衝突的舊法題與錯題重複項
+    data["questions"] = [q for q in data["questions"] if q["id"] not in REMOVED_RECRUIT]
     have = {q["id"] for q in data["questions"]}
-    data["questions"] += [dict(q) for q in NEW_QUESTIONS if q["id"] not in have]
+    data["questions"] += [dict(q) for q in NEW_QUESTIONS if q["id"] not in have and q["id"] not in REMOVED_RECRUIT]
     data["questions"] += online_questions(have)
     summary = {"law": 0, "partial": 0, "unverified": 0, "experience": 0, "outdated": 0,
                "imported_conflict": 0}
@@ -649,10 +662,9 @@ def recalled_questions():
                 })
         elif verdict == "not_found":
             q["explanation"] = (note + chr(10) if note else "") + summary + "答案照回憶者所記。" + tail
-        if retired:
-            q.update({"status": "outdated", "status_note": retired + "本題不列入測驗。", "review": "outdated", "confidence": "低"})
-        if qid == "EMT-P1-25":
-            q.update({"review": "recalled_conflict", "confidence": "低", "caution": "來源回憶與 114 年消防署教材第 125 頁的脈搏條件矛盾；本站題幹改為有脈搏，不列入模擬考。"})
+        if retired or qid == "EMT-P1-25":
+            # 依使用者決議直接移除已過時或條件矛盾的題目
+            continue
         out.append(q)
     return out + imported_questions(out, src)
 
@@ -686,6 +698,11 @@ def imported_questions(existing, src):
                 "explanation": note + chr(10) + "依使用者指示直接匯入，答案照整理檔所記，沒有核實。",
             })
         out.append(q)
+    y2022_laws = {
+        "EMT-2022-03": (EMS, 45, "一萬元以上五萬元以下"),
+        "EMT-2022-04": (EMS, 18, "救護人員二名以上"),
+        "EMT-2022-05": (EMS, 34, "保存至少七年"),
+    }
     for qid, item, category, stem, options, answer, note in imp.Y2022:
         conflict = note.startswith("CONFLICT:")
         note = note[len("CONFLICT:"):] if conflict else note
@@ -694,10 +711,23 @@ def imported_questions(existing, src):
             "question": stem, "options": options, "answer": answer, "exam_tag": "", "reviewed_at": REVIEWED_AT,
             "provenance": {"class": "uploaded", "label": "2022 年考古題文件", "source_id": "E01", "source_item": item,
                            "round": "2022 年（文件沒有標示考試單位或梯次）", "options_by": "source"},
-            "review": "imported_conflict" if conflict else "imported", "source_kind": "recalled", "confidence": "低",
-            "source": "2022 EMT-1 筆試考古題文件（使用者提供截圖），%s" % item, "source_url": imp.E01_URL,
-            "explanation": (note + chr(10) if note and not conflict else "") + "題幹、選項與答案照文件轉錄，依使用者指示直接匯入，沒有核實。",
         }
+        if qid in y2022_laws:
+            basis(q, *y2022_laws[qid])
+            q["confidence"] = "高"
+        elif qid == "EMT-2022-44":
+            q.update({
+                "review": "textbook114", "source_kind": "textbook", "confidence": "高",
+                "source": "消防署《救護技術員教科書》114 年版，電子書第 11 頁",
+                "source_url": src.TEXTBOOK_URL % 11,
+                "explanation": "《緊急醫療救護法》於民國 84 年 8 月 9 日總統令公布施行（消防署 114 年版教材電子書第 11 頁）。",
+            })
+        else:
+            q.update({
+                "review": "imported_conflict" if conflict else "imported", "source_kind": "recalled", "confidence": "低",
+                "source": "2022 EMT-1 筆試考古題文件（使用者提供截圖），%s" % item, "source_url": imp.E01_URL,
+                "explanation": (note + chr(10) if note and not conflict else "") + "題幹、選項與答案照文件轉錄，依使用者指示直接匯入，沒有核實。",
+            })
         if conflict:
             q["caution"] = note + "本題不列入模擬考。"
         out.append(q)
@@ -904,7 +934,7 @@ SUPPORT = {
     "law": "是", "partial": "部分", "unverified": "無條文可對照", "experience": "無條文可對照",
     "outdated": "否（舊法）", "textbook": "未對照教材原文",
 }
-AMBIGUOUS = {"MC-071", "MC-002"}
+AMBIGUOUS = {"MC-002"}
 
 
 def original_answers():

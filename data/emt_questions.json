@@ -2,26 +2,65 @@
   "version": "2026-10",
   "title": "EMT-1 初級救護技術員學科題庫",
   "subtitle": "依 270T 考生回憶的考點重寫；不是逐字原題",
-  "total": 107,
+  "total": 101,
   "stats": {
-    "total": 107,
+    "total": 101,
     "review": {
-      "law": 9,
+      "law": 12,
       "partial": 0,
       "textbook": 0,
-      "textbook114": 35,
+      "textbook114": 36,
       "recalled": 2,
-      "recalled_conflict": 1,
-      "imported": 57,
-      "imported_conflict": 2,
-      "outdated": 1
+      "recalled_conflict": 0,
+      "imported": 51,
+      "imported_conflict": 0,
+      "outdated": 0
     },
     "provenance": {
-      "recalled": 57,
-      "uploaded": 50
+      "recalled": 55,
+      "uploaded": 46
     }
   },
   "questions": [
+    {
+      "id": "EMT-270-01",
+      "type": "multiple_choice",
+      "category": "emt_airway",
+      "category_name": "呼吸道處置與氧氣治療",
+      "question": "從火場救出的病人意識清醒、血氧濃度 96%，應該用哪一種方式給氧？",
+      "options": [
+        "鼻導管",
+        "簡單面罩",
+        "非再吸入型面罩",
+        "袋瓣罩甦醒球"
+      ],
+      "answer": 2,
+      "exam_tag": "【270T考】【274T考】",
+      "reviewed_at": "2026-10-04",
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶的考點",
+        "source_id": "E02",
+        "source_item": "Part 2 第 1 題",
+        "round": "270T",
+        "options_by": "source",
+        "also": [
+          "274T 整理檔第 29 題"
+        ]
+      },
+      "review": "textbook114",
+      "source_kind": "textbook",
+      "confidence": "高",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 228 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page228.html",
+      "explanation": "回憶者的說明：火場救出的病人可能有吸入性灼傷，之後可能呼吸道水腫，所以給非再吸入型面罩以上的氧氣。\n消防署 114 年版教材（電子書第 228 頁）：受困火場救出的病人可給較高濃度的非再吸入型氧氣面罩。\n答案與回憶者所記相同。選項依回憶者所記。",
+      "textbook": {
+        "page": 228,
+        "verdict": "supported",
+        "summary": "受困火場救出的病人可給較高濃度的非再吸入型氧氣面罩。",
+        "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page228.html"
+      }
+    },
     {
       "id": "EMT-P1-01",
       "type": "multiple_choice",
@@ -59,6 +98,45 @@
         "verdict": "supported",
         "summary": "緊急醫療大事年表列出民國 84 年 8 月 9 日制定公布緊急醫療救護法。",
         "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page11.html"
+      }
+    },
+    {
+      "id": "EMT-270-02",
+      "type": "multiple_choice",
+      "category": "emt_medical",
+      "category_name": "急症評估處置與休克",
+      "question": "用 G-FAST 評估中風時，下列哪個做法錯誤？",
+      "options": [
+        "請病人雙手平舉、手心向下",
+        "請病人微笑，看臉部是否對稱",
+        "請病人說一句話",
+        "看兩眼是否偏向一側"
+      ],
+      "answer": 0,
+      "exam_tag": "【270T考】【274T考】",
+      "reviewed_at": "2026-10-04",
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶的考點",
+        "source_id": "E02",
+        "source_item": "Part 2 第 2 題",
+        "round": "270T",
+        "options_by": "site",
+        "also": [
+          "274T 整理檔第 37 題"
+        ]
+      },
+      "review": "textbook114",
+      "source_kind": "textbook",
+      "confidence": "中",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 188 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page188.html",
+      "explanation": "雙手平舉時手心應該向上。\n消防署 114 年版教材（電子書第 188 頁）：舉臂測試請病人閉眼、雙手平舉、手心朝上。\n答案與回憶者所記相同。選項是站方依考點自編的。",
+      "textbook": {
+        "page": 188,
+        "verdict": "supported",
+        "summary": "舉臂測試請病人閉眼、雙手平舉、手心朝上。",
+        "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page188.html"
       }
     },
     {
@@ -101,34 +179,79 @@
       }
     },
     {
-      "id": "EMT-P1-03",
+      "id": "EMT-270-03",
       "type": "multiple_choice",
-      "category": "emt_laws",
-      "category_name": "緊急醫療救護法規與倫理",
-      "question": "救護紀錄表依法至少要保存幾年？",
+      "category": "emt_cpr",
+      "category_name": "心肺復甦術與 AED",
+      "question": "病人噎到，用哈姆立克法時要壓哪裡？",
       "options": [
-        "3 年",
-        "5 年",
-        "7 年",
-        "10 年"
+        "胸骨中段",
+        "劍突",
+        "肚臍上緣",
+        "肚臍下方"
       ],
       "answer": 2,
-      "exam_tag": "",
+      "exam_tag": "【270T考】",
       "reviewed_at": "2026-10-04",
       "provenance": {
         "class": "recalled",
         "label": "考生回憶的考點",
         "source_id": "E02",
-        "source_item": "Part 1 第 3 題",
-        "round": "梯次不明（講師提供的舊考古題）",
+        "source_item": "Part 2 第 3 題",
+        "round": "270T",
         "options_by": "site"
       },
-      "source_kind": "law",
-      "source": "緊急醫療救護法 第34條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020045&flno=34",
-      "review": "law",
-      "explanation": "《緊急醫療救護法》第34條：救護人員施行救護，應填具救護紀錄表，分別交由該救護車設置機關（構）及應診之醫療機構保存至少七年。",
-      "confidence": "高"
+      "review": "textbook114",
+      "source_kind": "textbook",
+      "confidence": "中",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 127 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page127.html",
+      "explanation": "消防署 114 年版教材（電子書第 127 頁）：腹部推擠時拳頭放在肚臍上緣。\n答案與回憶者所記相同。選項是站方依考點自編的。",
+      "textbook": {
+        "page": 127,
+        "verdict": "supported",
+        "summary": "腹部推擠時拳頭放在肚臍上緣。",
+        "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page127.html"
+      }
+    },
+    {
+      "id": "EMT-270-04",
+      "type": "multiple_choice",
+      "category": "emt_trauma",
+      "category_name": "創傷評估止血固定搬運",
+      "question": "病人昏迷指數 3 分，副手可以用哪一種頸椎限制術？",
+      "options": [
+        "雙膝頸椎減移",
+        "胸骨前額頸椎減移",
+        "胸骨枕骨頸椎減移",
+        "肩部頸椎減移"
+      ],
+      "answer": 0,
+      "exam_tag": "【270T考】【274T考】",
+      "reviewed_at": "2026-10-04",
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶的考點",
+        "source_id": "E02",
+        "source_item": "Part 2 第 4 題",
+        "round": "270T",
+        "options_by": "site",
+        "also": [
+          "274T 整理檔第 33 題"
+        ]
+      },
+      "review": "textbook114",
+      "source_kind": "textbook",
+      "confidence": "中",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 153 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page153.html",
+      "explanation": "回憶者的說明：雙膝頸椎減移固定效果較差，只適用於昏迷、不會亂動的病人，好處是副手可以空出雙手。\n消防署 114 年版教材（電子書第 153 頁）：雙膝頸椎減移適用於昏迷、對痛沒有反應的病人，副手可以空出雙手。\n答案與回憶者所記相同。選項是站方依考點自編的。",
+      "textbook": {
+        "page": 153,
+        "verdict": "supported",
+        "summary": "雙膝頸椎減移適用於昏迷、對痛沒有反應的病人，副手可以空出雙手。",
+        "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page153.html"
+      }
     },
     {
       "id": "EMT-P1-04",
@@ -162,6 +285,45 @@
       "review": "law",
       "explanation": "《緊急醫療救護法》第42條：有下列情形之一者，處新臺幣六萬元以上三十萬元以下罰鍰：一、救護車設置機關（構）違反第十七條第二項、第三十四條第一項或違反依第二十條所定標準超額收費。二、醫院違反第三十六條第一項規定，未立即依其醫療能力救治緊急傷病患或未作適當處置而逕予轉診。三、醫院違反第三十八條第一項規定，未依中央衛生主管機關評定之緊急醫療處理能力分級提供緊急醫療服務。\n第 17 條第 2 項規定救護車非因情況緊急不得使用警鳴器及紅色閃光燈；違反者依第 42 條第 1 款處罰。",
       "confidence": "高"
+    },
+    {
+      "id": "EMT-270-05",
+      "type": "multiple_choice",
+      "category": "emt_cpr",
+      "category_name": "心肺復甦術與 AED",
+      "question": "關於瀕死呼吸，下列何者錯誤？",
+      "options": [
+        "淺而短",
+        "極慢",
+        "不規則",
+        "常出現在心跳停止後一分鐘內"
+      ],
+      "answer": 0,
+      "exam_tag": "【270T考】【274T考】",
+      "reviewed_at": "2026-10-04",
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶的考點",
+        "source_id": "E02",
+        "source_item": "Part 2 第 5 題",
+        "round": "270T",
+        "options_by": "source",
+        "also": [
+          "274T 整理檔第 9 題"
+        ]
+      },
+      "review": "textbook114",
+      "source_kind": "textbook",
+      "confidence": "高",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 55 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page55.html",
+      "explanation": "瀕死呼吸是極慢、不規則而且深長的呼吸。\n消防署 114 年版教材（電子書第 55 頁）：瀕死呼吸是極慢、不規則而且深長的呼吸。\n答案與回憶者所記相同。選項依回憶者所記。",
+      "textbook": {
+        "page": 55,
+        "verdict": "supported",
+        "summary": "瀕死呼吸是極慢、不規則而且深長的呼吸。",
+        "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page55.html"
+      }
     },
     {
       "id": "EMT-P1-05",
@@ -203,64 +365,40 @@
       }
     },
     {
-      "id": "EMT-P1-06",
+      "id": "EMT-270-06",
       "type": "multiple_choice",
-      "category": "emt_laws",
-      "category_name": "緊急醫療救護法規與倫理",
-      "question": "初級救護技術員在證書效期三年內，要完成多少小時的繼續教育才能申請展延？",
+      "category": "emt_mci",
+      "category_name": "大量傷病患與檢傷分類",
+      "question": "20 歲男性雙腳骨折無法行走，呼吸每分鐘 20 次，微血管充填時間 1 秒，可以正常溝通。依 START 檢傷法應分到哪一類？",
       "options": [
-        "12 小時",
-        "24 小時",
-        "36 小時",
-        "72 小時"
+        "紅色",
+        "黃色",
+        "綠色",
+        "黑色"
       ],
       "answer": 1,
-      "exam_tag": "",
+      "exam_tag": "【270T考】",
       "reviewed_at": "2026-10-04",
       "provenance": {
         "class": "recalled",
         "label": "考生回憶的考點",
         "source_id": "E02",
-        "source_item": "Part 1 第 6 題",
-        "round": "梯次不明（講師提供的舊考古題）",
-        "options_by": "site"
+        "source_item": "Part 2 第 6 題",
+        "round": "270T",
+        "options_by": "source"
       },
-      "source_kind": "law",
-      "source": "救護技術員管理辦法 第10條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020141&flno=10",
-      "review": "law",
-      "explanation": "《救護技術員管理辦法》第10條：各級救護技術員於證書效期三年內，完成下列繼續教育課程者，得申請證書效期之展延：一、初級救護技術員：完成附表一所列科目達二十四小時以上，且其中十二小時以上為模組二、四及六之科目。",
-      "confidence": "高"
-    },
-    {
-      "id": "EMT-P1-07",
-      "type": "multiple_choice",
-      "category": "emt_laws",
-      "category_name": "緊急醫療救護法規與倫理",
-      "question": "依《緊急醫療救護法》第 18 條，救護車出勤至少要有幾名救護人員？",
-      "options": [
-        "1 名",
-        "2 名",
-        "3 名",
-        "4 名"
-      ],
-      "answer": 1,
-      "exam_tag": "",
-      "reviewed_at": "2026-10-04",
-      "provenance": {
-        "class": "recalled",
-        "label": "考生回憶的考點",
-        "source_id": "E02",
-        "source_item": "Part 1 第 7 題",
-        "round": "梯次不明（講師提供的舊考古題）",
-        "options_by": "site"
-      },
-      "source_kind": "law",
-      "source": "緊急醫療救護法 第18條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020045&flno=18",
-      "review": "law",
-      "explanation": "《緊急醫療救護法》第18條：救護車於救護傷病患及運送病人時，應有救護人員二名以上出勤；加護救護車出勤之救護人員，至少應有一名為醫師、護理人員或中級以上救護技術員。",
-      "confidence": "高"
+      "review": "textbook114",
+      "source_kind": "textbook",
+      "confidence": "高",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 426 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page426.html",
+      "explanation": "消防署 114 年版教材（電子書第 426 頁）：START 檢傷依呼吸是否超過每分鐘 30 次、橈動脈或微血管充填時間、能否遵從指令來分類。\n答案與回憶者所記相同。選項依回憶者所記。",
+      "textbook": {
+        "page": 426,
+        "verdict": "supported",
+        "summary": "START 檢傷依呼吸是否超過每分鐘 30 次、橈動脈或微血管充填時間、能否遵從指令來分類。",
+        "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page426.html"
+      }
     },
     {
       "id": "EMT-P1-08",
@@ -416,42 +554,6 @@
         "verdict": "supported",
         "summary": "生命徵象八項為意識、呼吸、脈搏、血壓、瞳孔、體溫、膚色、血氧濃度，沒有血糖。",
         "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page53.html"
-      }
-    },
-    {
-      "id": "EMT-P1-12",
-      "type": "multiple_choice",
-      "category": "emt_anatomy",
-      "category_name": "基礎解剖與八大生命徵象",
-      "question": "評估昏迷指數時，病人能回答問題但答錯了，語言反應是幾分？",
-      "options": [
-        "V2",
-        "V3",
-        "V4",
-        "V5"
-      ],
-      "answer": 2,
-      "exam_tag": "",
-      "reviewed_at": "2026-10-04",
-      "provenance": {
-        "class": "recalled",
-        "label": "考生回憶的考點",
-        "source_id": "E02",
-        "source_item": "Part 1 第 12 題",
-        "round": "梯次不明（講師提供的舊考古題）",
-        "options_by": "site"
-      },
-      "review": "textbook114",
-      "source_kind": "textbook",
-      "confidence": "中",
-      "source": "消防署《救護技術員教科書》114 年版，電子書第 54 頁",
-      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page54.html",
-      "explanation": "消防署 114 年版教材（電子書第 54 頁）：昏迷指數表中，言語反應 4 分是言語混亂。\n答案與回憶者所記相同。選項是站方依考點自編的。",
-      "textbook": {
-        "page": 54,
-        "verdict": "supported",
-        "summary": "昏迷指數表中，言語反應 4 分是言語混亂。",
-        "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page54.html"
       }
     },
     {
@@ -650,114 +752,6 @@
       }
     },
     {
-      "id": "EMT-P1-18",
-      "type": "multiple_choice",
-      "category": "emt_cpr",
-      "category_name": "心肺復甦術與 AED",
-      "question": "為嬰兒做 CPR 時，壓胸的深度約幾公分？",
-      "options": [
-        "2 公分",
-        "4 公分",
-        "5 公分",
-        "6 公分"
-      ],
-      "answer": 1,
-      "exam_tag": "",
-      "reviewed_at": "2026-10-04",
-      "provenance": {
-        "class": "recalled",
-        "label": "考生回憶的考點",
-        "source_id": "E02",
-        "source_item": "Part 1 第 18 題",
-        "round": "梯次不明（講師提供的舊考古題）",
-        "options_by": "site"
-      },
-      "review": "textbook114",
-      "source_kind": "textbook",
-      "confidence": "中",
-      "source": "消防署《救護技術員教科書》114 年版，電子書第 125 頁",
-      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page125.html",
-      "explanation": "消防署 114 年版教材（電子書第 125 頁）：各年齡層 CPR 對照表：嬰兒壓胸深度約 4 公分或胸部前後徑的三分之一。\n答案與回憶者所記相同。選項是站方依考點自編的。",
-      "textbook": {
-        "page": 125,
-        "verdict": "supported",
-        "summary": "各年齡層 CPR 對照表：嬰兒壓胸深度約 4 公分或胸部前後徑的三分之一。",
-        "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page125.html"
-      }
-    },
-    {
-      "id": "EMT-P1-19",
-      "type": "multiple_choice",
-      "category": "emt_cpr",
-      "category_name": "心肺復甦術與 AED",
-      "question": "到院前心肺功能停止的病人當中，心室纖維顫動約占多少？",
-      "options": [
-        "10%",
-        "20%",
-        "40%",
-        "80%"
-      ],
-      "answer": 2,
-      "exam_tag": "",
-      "reviewed_at": "2026-10-04",
-      "provenance": {
-        "class": "recalled",
-        "label": "考生回憶的考點",
-        "source_id": "E02",
-        "source_item": "Part 1 第 19 題",
-        "round": "梯次不明（講師提供的舊考古題）",
-        "options_by": "site"
-      },
-      "review": "textbook114",
-      "source_kind": "textbook",
-      "confidence": "中",
-      "source": "消防署《救護技術員教科書》114 年版，電子書第 118 頁",
-      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page118.html",
-      "explanation": "消防署 114 年版教材（電子書第 118 頁）：成人到院前心跳停止約四成最初心律是心室纖維顫動。\n答案與回憶者所記相同。選項是站方依考點自編的。",
-      "textbook": {
-        "page": 118,
-        "verdict": "supported",
-        "summary": "成人到院前心跳停止約四成最初心律是心室纖維顫動。",
-        "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page118.html"
-      }
-    },
-    {
-      "id": "EMT-P1-20",
-      "type": "multiple_choice",
-      "category": "emt_cpr",
-      "category_name": "心肺復甦術與 AED",
-      "question": "成人嚴重異物哽塞後失去意識、倒在地上，第一步要做什麼？",
-      "options": [
-        "打開呼吸道",
-        "吹氣一次",
-        "壓胸 30 次",
-        "目視有無適當呼吸"
-      ],
-      "answer": 2,
-      "exam_tag": "",
-      "reviewed_at": "2026-10-04",
-      "provenance": {
-        "class": "recalled",
-        "label": "考生回憶的考點",
-        "source_id": "E02",
-        "source_item": "Part 1 第 20 題",
-        "round": "梯次不明（講師提供的舊考古題）",
-        "options_by": "source"
-      },
-      "review": "textbook114",
-      "source_kind": "textbook",
-      "confidence": "高",
-      "source": "消防署《救護技術員教科書》114 年版，電子書第 129 頁",
-      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page129.html",
-      "explanation": "消防署 114 年版教材（電子書第 129 頁）：異物哽塞病人失去意識後，讓病人仰躺並立即開始胸部按壓。\n答案與回憶者所記相同。選項依回憶者所記。",
-      "textbook": {
-        "page": 129,
-        "verdict": "supported",
-        "summary": "異物哽塞病人失去意識後，讓病人仰躺並立即開始胸部按壓。",
-        "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page129.html"
-      }
-    },
-    {
       "id": "EMT-P1-21",
       "type": "multiple_choice",
       "category": "emt_airway",
@@ -836,38 +830,6 @@
       }
     },
     {
-      "id": "EMT-P1-23",
-      "type": "multiple_choice",
-      "category": "emt_laws",
-      "category_name": "緊急醫療救護法規與倫理",
-      "question": "民國 110 年 4 月 29 日的單項技術規範，為 EMT-1 的輔助檢查新增了哪個項目？",
-      "options": [
-        "血壓、血氧",
-        "瞳孔、聽呼吸音",
-        "辛辛那提中風指數",
-        "測量昏迷指數"
-      ],
-      "answer": 3,
-      "exam_tag": "",
-      "reviewed_at": "2026-10-04",
-      "provenance": {
-        "class": "recalled",
-        "label": "考生回憶的考點",
-        "source_id": "E02",
-        "source_item": "Part 1 第 23 題",
-        "round": "梯次不明（講師提供的舊考古題）",
-        "options_by": "source"
-      },
-      "review": "outdated",
-      "source_kind": "recalled",
-      "confidence": "低",
-      "source": "Dcard 文章舊考點（梯次不明），Part 1 第 23 題",
-      "source_url": "https://www.dcard.tw/f/military/p/260454013",
-      "explanation": "答案照回憶者所記，沒有逐題對照現行教材原文。選項依回憶者所記。",
-      "status": "outdated",
-      "status_note": "回憶者註明這一題已經過時：規範在 110 年之後又修正過，可操作的項目有再增加。本題不列入測驗。"
-    },
-    {
       "id": "EMT-P1-24",
       "type": "multiple_choice",
       "category": "emt_cpr",
@@ -907,43 +869,6 @@
       }
     },
     {
-      "id": "EMT-P1-25",
-      "type": "multiple_choice",
-      "category": "emt_cpr",
-      "category_name": "心肺復甦術與 AED",
-      "question": "嬰兒有脈搏、但沒有正常呼吸時，人工呼吸多久給一次？",
-      "options": [
-        "2～3 秒一次",
-        "5～6 秒一次",
-        "8～10 秒一次",
-        "10～12 秒一次"
-      ],
-      "answer": 0,
-      "exam_tag": "",
-      "reviewed_at": "2026-10-04",
-      "provenance": {
-        "class": "recalled",
-        "label": "考生回憶的考點",
-        "source_id": "E02",
-        "source_item": "Part 1 第 25 題",
-        "round": "梯次不明（講師提供的舊考古題）",
-        "options_by": "site"
-      },
-      "review": "recalled_conflict",
-      "source_kind": "recalled",
-      "confidence": "低",
-      "source": "Dcard 文章舊考點（梯次不明），Part 1 第 25 題",
-      "source_url": "https://www.dcard.tw/f/military/p/260454013",
-      "explanation": "回憶者記的題幹是「嬰兒沒有脈搏」，與消防署 114 年教材第 125 頁表 5-1 的「有脈搏」條件不符。本站改寫了條件與答案關係，不能當作原題或列入模擬考。\n答案照回憶者所記，沒有逐題對照現行教材原文。選項是站方依考點自編的。",
-      "textbook": {
-        "page": 125,
-        "verdict": "conflict",
-        "summary": "每 2 到 3 秒一次是「有脈搏且需要人工呼吸」時的頻率；回憶者記的是沒有脈搏。",
-        "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page125.html"
-      },
-      "caution": "來源回憶與 114 年消防署教材第 125 頁的脈搏條件矛盾；本站題幹改為有脈搏，不列入模擬考。"
-    },
-    {
       "id": "EMT-P1-26",
       "type": "multiple_choice",
       "category": "emt_medical",
@@ -980,42 +905,6 @@
         "verdict": "supported",
         "summary": "非外傷流程的初級評估依序是意識、呼吸道、呼吸、循環，之後做輔助檢查。",
         "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page196.html"
-      }
-    },
-    {
-      "id": "EMT-P1-27",
-      "type": "multiple_choice",
-      "category": "emt_anatomy",
-      "category_name": "基礎解剖與八大生命徵象",
-      "question": "成人清醒、有呼吸，要評估脈搏時摸哪裡？",
-      "options": [
-        "頸動脈",
-        "橈動脈",
-        "肱動脈",
-        "股動脈"
-      ],
-      "answer": 1,
-      "exam_tag": "",
-      "reviewed_at": "2026-10-04",
-      "provenance": {
-        "class": "recalled",
-        "label": "考生回憶的考點",
-        "source_id": "E02",
-        "source_item": "Part 1 第 27 題",
-        "round": "梯次不明（講師提供的舊考古題）",
-        "options_by": "site"
-      },
-      "review": "textbook114",
-      "source_kind": "textbook",
-      "confidence": "中",
-      "source": "消防署《救護技術員教科書》114 年版，電子書第 199 頁",
-      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page199.html",
-      "explanation": "消防署 114 年版教材（電子書第 199 頁）：評估循環時檢查兩側橈動脈；對痛刺激沒有反應的病人才檢查頸動脈（第 208 頁）。\n答案與回憶者所記相同。選項是站方依考點自編的。",
-      "textbook": {
-        "page": 199,
-        "verdict": "supported",
-        "summary": "評估循環時檢查兩側橈動脈；對痛刺激沒有反應的病人才檢查頸動脈（第 208 頁）。",
-        "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page199.html"
       }
     },
     {
@@ -1136,78 +1025,6 @@
       }
     },
     {
-      "id": "EMT-P1-31",
-      "type": "multiple_choice",
-      "category": "emt_anatomy",
-      "category_name": "基礎解剖與八大生命徵象",
-      "question": "全身血液約占體重的多少？",
-      "options": [
-        "五分之一",
-        "十分之一",
-        "十三分之一",
-        "二十分之一"
-      ],
-      "answer": 2,
-      "exam_tag": "",
-      "reviewed_at": "2026-10-04",
-      "provenance": {
-        "class": "recalled",
-        "label": "考生回憶的考點",
-        "source_id": "E02",
-        "source_item": "Part 1 第 31 題",
-        "round": "梯次不明（講師提供的舊考古題）",
-        "options_by": "site"
-      },
-      "review": "recalled",
-      "source_kind": "recalled",
-      "confidence": "中",
-      "source": "Dcard 文章舊考點（梯次不明），Part 1 第 31 題",
-      "source_url": "https://www.dcard.tw/f/military/p/260454013",
-      "explanation": "全書文字層找不到血液約占體重十三分之一的敘述。答案照回憶者所記。選項是站方依考點自編的。",
-      "textbook": {
-        "page": 0,
-        "verdict": "not_found",
-        "summary": "全書文字層找不到血液約占體重十三分之一的敘述。",
-        "url": ""
-      }
-    },
-    {
-      "id": "EMT-P1-32",
-      "type": "multiple_choice",
-      "category": "emt_airway",
-      "category_name": "呼吸道處置與氧氣治療",
-      "question": "關於抽吸，下列何者錯誤？",
-      "options": [
-        "抽吸前先給予氧氣",
-        "抽吸管的長度量鼻尖到耳垂",
-        "抽吸管放入口腔做口咽部抽吸",
-        "抽吸時間少於 15 秒"
-      ],
-      "answer": 1,
-      "exam_tag": "",
-      "reviewed_at": "2026-10-04",
-      "provenance": {
-        "class": "recalled",
-        "label": "考生回憶的考點",
-        "source_id": "E02",
-        "source_item": "Part 1 第 32 題",
-        "round": "梯次不明（講師提供的舊考古題）",
-        "options_by": "source"
-      },
-      "review": "textbook114",
-      "source_kind": "textbook",
-      "confidence": "高",
-      "source": "消防署《救護技術員教科書》114 年版，電子書第 135 頁",
-      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page135.html",
-      "explanation": "抽吸管的長度應該量嘴角到耳垂。\n消防署 114 年版教材（電子書第 135 頁）：抽吸導管的長度量嘴角到耳垂；成人抽吸時間少於 15 秒。\n答案與回憶者所記相同。選項依回憶者所記。",
-      "textbook": {
-        "page": 135,
-        "verdict": "supported",
-        "summary": "抽吸導管的長度量嘴角到耳垂；成人抽吸時間少於 15 秒。",
-        "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page135.html"
-      }
-    },
-    {
       "id": "EMT-P1-33",
       "type": "multiple_choice",
       "category": "emt_trauma",
@@ -1286,42 +1103,6 @@
       }
     },
     {
-      "id": "EMT-P1-35",
-      "type": "multiple_choice",
-      "category": "emt_medical",
-      "category_name": "急症評估處置與休克",
-      "question": "非創傷病人的循環評估，不包含下列哪一項？",
-      "options": [
-        "脈搏",
-        "微血管充填時間",
-        "四肢膚色與溫度",
-        "血糖"
-      ],
-      "answer": 3,
-      "exam_tag": "",
-      "reviewed_at": "2026-10-04",
-      "provenance": {
-        "class": "recalled",
-        "label": "考生回憶的考點",
-        "source_id": "E02",
-        "source_item": "Part 1 第 35 題",
-        "round": "梯次不明（講師提供的舊考古題）",
-        "options_by": "site"
-      },
-      "review": "textbook114",
-      "source_kind": "textbook",
-      "confidence": "中",
-      "source": "消防署《救護技術員教科書》114 年版，電子書第 199 頁",
-      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page199.html",
-      "explanation": "回憶者不記得原本的選項，只記得循環評估包含脈搏、微血管充填時間、四肢膚色、四肢是否濕冷。\n消防署 114 年版教材（電子書第 199 頁）：循環評估看橈動脈、膚色、肢體是否濕冷、微血管充填時間，不含血糖。\n答案與回憶者所記相同。選項是站方依考點自編的。",
-      "textbook": {
-        "page": 199,
-        "verdict": "supported",
-        "summary": "循環評估看橈動脈、膚色、肢體是否濕冷、微血管充填時間，不含血糖。",
-        "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page199.html"
-      }
-    },
-    {
       "id": "EMT-P1-36",
       "type": "multiple_choice",
       "category": "emt_medical",
@@ -1358,78 +1139,6 @@
         "verdict": "supported",
         "summary": "失能評估包含昏迷指數、瞳孔、兩側上下肢的感覺與運動，不含血糖。",
         "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page208.html"
-      }
-    },
-    {
-      "id": "EMT-P1-37",
-      "type": "multiple_choice",
-      "category": "emt_medical",
-      "category_name": "急症評估處置與休克",
-      "question": "慢性阻塞性肺病的病人，血氧濃度低於多少算危急？",
-      "options": [
-        "85%",
-        "88%",
-        "90%",
-        "94%"
-      ],
-      "answer": 2,
-      "exam_tag": "",
-      "reviewed_at": "2026-10-04",
-      "provenance": {
-        "class": "recalled",
-        "label": "考生回憶的考點",
-        "source_id": "E02",
-        "source_item": "Part 1 第 37 題",
-        "round": "梯次不明（講師提供的舊考古題）",
-        "options_by": "site"
-      },
-      "review": "textbook114",
-      "source_kind": "textbook",
-      "confidence": "中",
-      "source": "消防署《救護技術員教科書》114 年版，電子書第 228 頁",
-      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page228.html",
-      "explanation": "回憶者補充：這類病人 92% 可以接受，低於 90% 為危急。\n消防署 114 年版教材（電子書第 228 頁）：給氧流程的註記：慢性阻塞性肺病病人以血氧低於 90% 為準。\n答案與回憶者所記相同。選項是站方依考點自編的。",
-      "textbook": {
-        "page": 228,
-        "verdict": "supported",
-        "summary": "給氧流程的註記：慢性阻塞性肺病病人以血氧低於 90% 為準。",
-        "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page228.html"
-      }
-    },
-    {
-      "id": "EMT-P1-38",
-      "type": "multiple_choice",
-      "category": "emt_trauma",
-      "category_name": "創傷評估止血固定搬運",
-      "question": "創傷評估 XABCDE 的 X 代表什麼？",
-      "options": [
-        "大量出血",
-        "呼吸道",
-        "頸椎",
-        "暴露檢查"
-      ],
-      "answer": 0,
-      "exam_tag": "",
-      "reviewed_at": "2026-10-04",
-      "provenance": {
-        "class": "recalled",
-        "label": "考生回憶的考點",
-        "source_id": "E02",
-        "source_item": "Part 1 第 38 題",
-        "round": "梯次不明（講師提供的舊考古題）",
-        "options_by": "site"
-      },
-      "review": "textbook114",
-      "source_kind": "textbook",
-      "confidence": "中",
-      "source": "消防署《救護技術員教科書》114 年版，電子書第 206 頁",
-      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page206.html",
-      "explanation": "消防署 114 年版教材（電子書第 206 頁）：外傷初級評估的第一項是評估有無大量出血（X）。\n答案與回憶者所記相同。選項是站方依考點自編的。",
-      "textbook": {
-        "page": 206,
-        "verdict": "supported",
-        "summary": "外傷初級評估的第一項是評估有無大量出血（X）。",
-        "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page206.html"
       }
     },
     {
@@ -1511,232 +1220,184 @@
       }
     },
     {
-      "id": "EMT-270-01",
+      "id": "EMT-277-01",
+      "type": "multiple_choice",
+      "category": "emt_anatomy",
+      "category_name": "基礎解剖與八大生命徵象",
+      "question": "使用手臂式手動血壓計測量血壓時，充氣加壓至聽不到脈搏聲後，應再向上加壓多少 mmHg？",
+      "options": [
+        "10 mmHg",
+        "20 mmHg",
+        "30 mmHg",
+        "50 mmHg"
+      ],
+      "answer": 2,
+      "exam_tag": "【258T考】【277T考】",
+      "reviewed_at": "2026-12-12",
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶的考點",
+        "source_id": "E08",
+        "source_item": "277T 第 4 點／258T 第 1 點",
+        "round": "258T／277T（Dcard 心得）",
+        "options_by": "site"
+      },
+      "review": "recalled",
+      "source_kind": "recalled",
+      "confidence": "高",
+      "source": "258T／277T Dcard 替代役 EMT-1 考題分享",
+      "source_url": "https://www.dcard.tw/f/military/p/262248803",
+      "explanation": "依 258T 與 277T 兩梯役男共同回憶之 EMT-1 筆試考題：使用手動充氣式血壓計測量時，加壓至橈動脈脈搏聲消失後，應再向上加壓 30 mmHg 再緩慢洩氣聽診。選項是站方依考點自編的。"
+    },
+    {
+      "id": "EMT-258-01",
       "type": "multiple_choice",
       "category": "emt_airway",
       "category_name": "呼吸道處置與氧氣治療",
-      "question": "從火場救出的病人意識清醒、血氧濃度 96%，應該用哪一種方式給氧？",
+      "question": "針對一氧化碳中毒患者之現場給氧處置，若患者意識清楚與意識不清應分別優先使用何種器材？",
       "options": [
-        "鼻導管",
-        "簡單面罩",
-        "非再吸入型面罩",
-        "袋瓣罩甦醒球"
+        "鼻導管與簡單面罩",
+        "簡單面罩與鼻導管",
+        "非再吸入面罩與甦醒球",
+        "簡易面罩與非再吸入罩"
       ],
       "answer": 2,
-      "exam_tag": "【270T考】【274T考】",
-      "reviewed_at": "2026-10-04",
+      "exam_tag": "【258T考】",
+      "reviewed_at": "2026-12-12",
       "provenance": {
         "class": "recalled",
         "label": "考生回憶的考點",
-        "source_id": "E02",
-        "source_item": "Part 2 第 1 題",
-        "round": "270T",
-        "options_by": "source",
-        "also": [
-          "274T 整理檔第 29 題"
-        ]
-      },
-      "review": "textbook114",
-      "source_kind": "textbook",
-      "confidence": "高",
-      "source": "消防署《救護技術員教科書》114 年版，電子書第 228 頁",
-      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page228.html",
-      "explanation": "回憶者的說明：火場救出的病人可能有吸入性灼傷，之後可能呼吸道水腫，所以給非再吸入型面罩以上的氧氣。\n消防署 114 年版教材（電子書第 228 頁）：受困火場救出的病人可給較高濃度的非再吸入型氧氣面罩。\n答案與回憶者所記相同。選項依回憶者所記。",
-      "textbook": {
-        "page": 228,
-        "verdict": "supported",
-        "summary": "受困火場救出的病人可給較高濃度的非再吸入型氧氣面罩。",
-        "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page228.html"
-      }
-    },
-    {
-      "id": "EMT-270-02",
-      "type": "multiple_choice",
-      "category": "emt_medical",
-      "category_name": "急症評估處置與休克",
-      "question": "用 G-FAST 評估中風時，下列哪個做法錯誤？",
-      "options": [
-        "請病人雙手平舉、手心向下",
-        "請病人微笑，看臉部是否對稱",
-        "請病人說一句話",
-        "看兩眼是否偏向一側"
-      ],
-      "answer": 0,
-      "exam_tag": "【270T考】【274T考】",
-      "reviewed_at": "2026-10-04",
-      "provenance": {
-        "class": "recalled",
-        "label": "考生回憶的考點",
-        "source_id": "E02",
-        "source_item": "Part 2 第 2 題",
-        "round": "270T",
-        "options_by": "site",
-        "also": [
-          "274T 整理檔第 37 題"
-        ]
-      },
-      "review": "textbook114",
-      "source_kind": "textbook",
-      "confidence": "中",
-      "source": "消防署《救護技術員教科書》114 年版，電子書第 188 頁",
-      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page188.html",
-      "explanation": "雙手平舉時手心應該向上。\n消防署 114 年版教材（電子書第 188 頁）：舉臂測試請病人閉眼、雙手平舉、手心朝上。\n答案與回憶者所記相同。選項是站方依考點自編的。",
-      "textbook": {
-        "page": 188,
-        "verdict": "supported",
-        "summary": "舉臂測試請病人閉眼、雙手平舉、手心朝上。",
-        "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page188.html"
-      }
-    },
-    {
-      "id": "EMT-270-03",
-      "type": "multiple_choice",
-      "category": "emt_cpr",
-      "category_name": "心肺復甦術與 AED",
-      "question": "病人噎到，用哈姆立克法時要壓哪裡？",
-      "options": [
-        "胸骨中段",
-        "劍突",
-        "肚臍上緣",
-        "肚臍下方"
-      ],
-      "answer": 2,
-      "exam_tag": "【270T考】",
-      "reviewed_at": "2026-10-04",
-      "provenance": {
-        "class": "recalled",
-        "label": "考生回憶的考點",
-        "source_id": "E02",
-        "source_item": "Part 2 第 3 題",
-        "round": "270T",
+        "source_id": "E06",
+        "source_item": "258T 考題整理第 2 點",
+        "round": "258T（Dcard 心得）",
         "options_by": "site"
       },
-      "review": "textbook114",
-      "source_kind": "textbook",
+      "review": "recalled",
+      "source_kind": "recalled",
       "confidence": "中",
-      "source": "消防署《救護技術員教科書》114 年版，電子書第 127 頁",
-      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page127.html",
-      "explanation": "消防署 114 年版教材（電子書第 127 頁）：腹部推擠時拳頭放在肚臍上緣。\n答案與回憶者所記相同。選項是站方依考點自編的。",
-      "textbook": {
-        "page": 127,
-        "verdict": "supported",
-        "summary": "腹部推擠時拳頭放在肚臍上緣。",
-        "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page127.html"
-      }
+      "source": "258T Dcard 替代役 EMT-1 考題分享",
+      "source_url": "https://www.dcard.tw/f/military/p/256736230",
+      "explanation": "依 258T 考題整理：一氧化碳中毒患者需給予高濃度氧氣，若意識清楚給予非再吸入型面罩（NRM），若意識不清或無適當呼吸則直接使用袋瓣罩甦醒球（BVM）協助通氣。選項是站方依考點自編的。"
     },
     {
-      "id": "EMT-270-04",
+      "id": "EMT-277-04",
       "type": "multiple_choice",
-      "category": "emt_trauma",
-      "category_name": "創傷評估止血固定搬運",
-      "question": "病人昏迷指數 3 分，副手可以用哪一種頸椎限制術？",
+      "category": "emt_laws",
+      "category_name": "緊急醫療救護法規與倫理",
+      "question": "依《緊急醫療救護法》第 17 條，下列何者不屬於救護車依法應裝設或漆繪之外觀與設備規範？",
       "options": [
-        "雙膝頸椎減移",
-        "胸骨前額頸椎減移",
-        "胸骨枕骨頸椎減移",
-        "肩部頸椎減移"
+        "車身兩側漆紅色十字與機關名稱",
+        "裝設警鳴器與車廂內外監視器",
+        "車身後部漆繪救護車許可字號",
+        "車身兩側自由加漆民間廣告字樣"
       ],
-      "answer": 0,
-      "exam_tag": "【270T考】【274T考】",
-      "reviewed_at": "2026-10-04",
+      "answer": 3,
+      "exam_tag": "【277T考】",
+      "reviewed_at": "2026-12-12",
       "provenance": {
         "class": "recalled",
         "label": "考生回憶的考點",
-        "source_id": "E02",
-        "source_item": "Part 2 第 4 題",
-        "round": "270T",
-        "options_by": "site",
-        "also": [
-          "274T 整理檔第 33 題"
-        ]
+        "source_id": "E08",
+        "source_item": "277T 第 2 點：救護車外觀規範",
+        "round": "277T（Dcard 心得）",
+        "options_by": "site"
       },
-      "review": "textbook114",
-      "source_kind": "textbook",
-      "confidence": "中",
-      "source": "消防署《救護技術員教科書》114 年版，電子書第 153 頁",
-      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page153.html",
-      "explanation": "回憶者的說明：雙膝頸椎減移固定效果較差，只適用於昏迷、不會亂動的病人，好處是副手可以空出雙手。\n消防署 114 年版教材（電子書第 153 頁）：雙膝頸椎減移適用於昏迷、對痛沒有反應的病人，副手可以空出雙手。\n答案與回憶者所記相同。選項是站方依考點自編的。",
-      "textbook": {
-        "page": 153,
-        "verdict": "supported",
-        "summary": "雙膝頸椎減移適用於昏迷、對痛沒有反應的病人，副手可以空出雙手。",
-        "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page153.html"
-      }
-    },
-    {
-      "id": "EMT-270-05",
-      "type": "multiple_choice",
-      "category": "emt_cpr",
-      "category_name": "心肺復甦術與 AED",
-      "question": "關於瀕死呼吸，下列何者錯誤？",
-      "options": [
-        "淺而短",
-        "極慢",
-        "不規則",
-        "常出現在心跳停止後一分鐘內"
-      ],
-      "answer": 0,
-      "exam_tag": "【270T考】【274T考】",
-      "reviewed_at": "2026-10-04",
-      "provenance": {
-        "class": "recalled",
-        "label": "考生回憶的考點",
-        "source_id": "E02",
-        "source_item": "Part 2 第 5 題",
-        "round": "270T",
-        "options_by": "source",
-        "also": [
-          "274T 整理檔第 9 題"
-        ]
-      },
-      "review": "textbook114",
-      "source_kind": "textbook",
+      "review": "law",
+      "source_kind": "recalled",
       "confidence": "高",
-      "source": "消防署《救護技術員教科書》114 年版，電子書第 55 頁",
-      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page55.html",
-      "explanation": "瀕死呼吸是極慢、不規則而且深長的呼吸。\n消防署 114 年版教材（電子書第 55 頁）：瀕死呼吸是極慢、不規則而且深長的呼吸。\n答案與回憶者所記相同。選項依回憶者所記。",
-      "textbook": {
-        "page": 55,
-        "verdict": "supported",
-        "summary": "瀕死呼吸是極慢、不規則而且深長的呼吸。",
-        "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page55.html"
-      }
+      "source": "緊急醫療救護法 第17條（並見 277T Dcard 考題分享）",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020045&flno=17",
+      "explanation": "《緊急醫療救護法》第 17 條規定：救護車應裝設警鳴器、車廂內外監視錄影器及紅色閃光燈，車身為白色，兩側漆紅色十字及機關（構）名稱，車身後部應漆許可字號。未經所在地衛生主管機關核准，不得為其他標識。選項是站方依考點自編的。"
     },
     {
-      "id": "EMT-270-06",
+      "id": "EMT-255-01",
       "type": "multiple_choice",
-      "category": "emt_mci",
-      "category_name": "大量傷病患與檢傷分類",
-      "question": "20 歲男性雙腳骨折無法行走，呼吸每分鐘 20 次，微血管充填時間 1 秒，可以正常溝通。依 START 檢傷法應分到哪一類？",
+      "category": "emt_anatomy",
+      "category_name": "基礎解剖與八大生命徵象",
+      "question": "人體解剖構造中，面積與容積最大的體腔是哪一個？",
       "options": [
-        "紅色",
-        "黃色",
-        "綠色",
-        "黑色"
+        "腹腔",
+        "胸腔",
+        "顱腔",
+        "骨盆腔"
+      ],
+      "answer": 0,
+      "exam_tag": "【255T考】",
+      "reviewed_at": "2026-12-12",
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶的考點",
+        "source_id": "R04",
+        "source_item": "255T CH3：最大體腔",
+        "round": "255T（Scribd 846175658）",
+        "options_by": "site"
+      },
+      "review": "recalled",
+      "source_kind": "recalled",
+      "confidence": "中",
+      "source": "替代役新訓基本知識考古題（Scribd 846175658，255T CH3）",
+      "source_url": "https://www.scribd.com/document/846175658/%E5%8D%B0A4%E9%9B%99%E9%9D%A2-%E6%9B%BF%E4%BB%A3%E5%BD%B9%E6%96%B0%E8%A8%93%E5%9F%BA%E6%9C%AC%E7%9F%A5%E8%AD%98%E8%80%83%E5%8F%A4%E9%A1%8C",
+      "explanation": "依 255T 替代役 EMT-1 考前重點整理（CH3 人體解剖）：人體最大體腔為腹腔。選項是站方依考點自編的。"
+    },
+    {
+      "id": "EMT-255-02",
+      "type": "multiple_choice",
+      "category": "emt_anatomy",
+      "category_name": "基礎解剖與八大生命徵象",
+      "question": "關於人體體循環的血液流動路徑，下列何者正確？",
+      "options": [
+        "右心室經肺動脈至左心房",
+        "左心室經大動脈至右心房",
+        "左心房經大靜脈至右心室",
+        "右心房經肺靜脈至左心室"
       ],
       "answer": 1,
-      "exam_tag": "【270T考】",
-      "reviewed_at": "2026-10-04",
+      "exam_tag": "【255T考】",
+      "reviewed_at": "2026-12-12",
       "provenance": {
         "class": "recalled",
         "label": "考生回憶的考點",
-        "source_id": "E02",
-        "source_item": "Part 2 第 6 題",
-        "round": "270T",
-        "options_by": "source"
+        "source_id": "R04",
+        "source_item": "255T CH3：體循環與肺循環",
+        "round": "255T（Scribd 846175658）",
+        "options_by": "site"
       },
-      "review": "textbook114",
-      "source_kind": "textbook",
-      "confidence": "高",
-      "source": "消防署《救護技術員教科書》114 年版，電子書第 426 頁",
-      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page426.html",
-      "explanation": "消防署 114 年版教材（電子書第 426 頁）：START 檢傷依呼吸是否超過每分鐘 30 次、橈動脈或微血管充填時間、能否遵從指令來分類。\n答案與回憶者所記相同。選項依回憶者所記。",
-      "textbook": {
-        "page": 426,
-        "verdict": "supported",
-        "summary": "START 檢傷依呼吸是否超過每分鐘 30 次、橈動脈或微血管充填時間、能否遵從指令來分類。",
-        "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page426.html"
-      }
+      "review": "recalled",
+      "source_kind": "recalled",
+      "confidence": "中",
+      "source": "替代役新訓基本知識考古題（Scribd 846175658，255T CH3）",
+      "source_url": "https://www.scribd.com/document/846175658/%E5%8D%B0A4%E9%9B%99%E9%9D%A2-%E6%9B%BF%E4%BB%A3%E5%BD%B9%E6%96%B0%E8%A8%93%E5%9F%BA%E6%9C%AC%E7%9F%A5%E8%AD%98%E8%80%83%E5%8F%A4%E9%A1%8C",
+      "explanation": "體循環路徑為左心室→主動脈（大動脈）→全身微血管→大靜脈→右心房；肺循環路徑則為右心室→肺動脈→肺部微血管→肺靜脈→左心房。選項是站方依考點自編的。"
+    },
+    {
+      "id": "EMT-255-03",
+      "type": "multiple_choice",
+      "category": "emt_anatomy",
+      "category_name": "基礎解剖與八大生命徵象",
+      "question": "人體中樞神經系統中，主要負責控制呼吸節律的中樞位於何處？",
+      "options": [
+        "大腦皮質",
+        "小腦半球",
+        "延腦部位",
+        "脊髓腰段"
+      ],
+      "answer": 2,
+      "exam_tag": "【255T考】",
+      "reviewed_at": "2026-12-12",
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶的考點",
+        "source_id": "R04",
+        "source_item": "255T CH3：呼吸中樞",
+        "round": "255T（Scribd 846175658）",
+        "options_by": "site"
+      },
+      "review": "recalled",
+      "source_kind": "recalled",
+      "confidence": "中",
+      "source": "替代役新訓基本知識考古題（Scribd 846175658，255T CH3）",
+      "source_url": "https://www.scribd.com/document/846175658/%E5%8D%B0A4%E9%9B%99%E9%9D%A2-%E6%9B%BF%E4%BB%A3%E5%BD%B9%E6%96%B0%E8%A8%93%E5%9F%BA%E6%9C%AC%E7%9F%A5%E8%AD%98%E8%80%83%E5%8F%A4%E9%A1%8C",
+      "explanation": "依 255T 替代役 EMT-1 考前重點整理（CH3）：控制呼吸節律的中樞位於腦幹的「延腦」，並驅動橫膈肌等主要呼吸肌收縮。選項是站方依考點自編的。"
     },
     {
       "id": "EMT-274-03",
@@ -1769,6 +1430,126 @@
       "confidence": "中"
     },
     {
+      "id": "EMT-277-02",
+      "type": "multiple_choice",
+      "category": "emt_anatomy",
+      "category_name": "基礎解剖與八大生命徵象",
+      "question": "人體泌尿系統中，腎臟在腹部的解剖位置位於何處？",
+      "options": [
+        "前腹腔內",
+        "後腹腔內",
+        "骨盆腔內",
+        "胸腹膈上"
+      ],
+      "answer": 1,
+      "exam_tag": "【277T考】",
+      "reviewed_at": "2026-12-12",
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶的考點",
+        "source_id": "E08",
+        "source_item": "277T 第 3 點：腎臟在後腹腔",
+        "round": "277T（Dcard 心得）",
+        "options_by": "site"
+      },
+      "review": "recalled",
+      "source_kind": "recalled",
+      "confidence": "高",
+      "source": "277T Dcard 替代役 EMT-1 考題分享",
+      "source_url": "https://www.dcard.tw/f/military/p/262248803",
+      "explanation": "腎臟為後腹腔器官（位於腹膜後方、脊椎兩側），非位於前腹腔。選項是站方依考點自編的。"
+    },
+    {
+      "id": "EMT-255-04",
+      "type": "multiple_choice",
+      "category": "emt_cpr",
+      "category_name": "心肺復甦術與 AED",
+      "question": "成人仍有脈搏但無適當呼吸，實施單純人工呼吸的頻率為何？",
+      "options": [
+        "每分鐘約 20 次",
+        "每分鐘約 30 次",
+        "每分鐘約 40 次",
+        "每分鐘約 10 次"
+      ],
+      "answer": 3,
+      "exam_tag": "【255T考】【258T考】",
+      "reviewed_at": "2026-12-12",
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶的考點",
+        "source_id": "R04",
+        "source_item": "255T CH5：有脈搏單純人工呼吸次數",
+        "round": "255T／258T（Scribd 846175658）",
+        "options_by": "site"
+      },
+      "review": "textbook114",
+      "source_kind": "recalled",
+      "confidence": "高",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 125 頁（並見 255T／258T 考點）",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/mobile/index.html#p=125",
+      "explanation": "消防署 114 年版教材（電子書第 125 頁）：成人有脈搏但無適當呼吸時，單純人工呼吸頻率為每分鐘約 10 次（每 6 秒吹氣 1 次）；兒童及嬰兒為每分鐘 20 至 30 次（每 2 至 3 秒 1 次）；新生兒為每分鐘 40 至 60 次。選項是站方依考點自編的。"
+    },
+    {
+      "id": "EMT-255-05",
+      "type": "multiple_choice",
+      "category": "emt_cpr",
+      "category_name": "心肺復甦術與 AED",
+      "question": "使用自動體外心臟電擊去顫器的基本操作口訣順序為何？",
+      "options": [
+        "貼、開、插、電",
+        "開、貼、插、電",
+        "插、開、貼、電",
+        "開、插、貼、電"
+      ],
+      "answer": 1,
+      "exam_tag": "【255T考】",
+      "reviewed_at": "2026-12-12",
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶的考點",
+        "source_id": "R04",
+        "source_item": "255T CH6：AED 操作口訣",
+        "round": "255T（Scribd 846175658）",
+        "options_by": "site"
+      },
+      "review": "recalled",
+      "source_kind": "recalled",
+      "confidence": "中",
+      "source": "替代役新訓基本知識考古題（Scribd 846175658，255T CH6）",
+      "source_url": "https://www.scribd.com/document/846175658/%E5%8D%B0A4%E9%9B%99%E9%9D%A2-%E6%9B%BF%E4%BB%A3%E5%BD%B9%E6%96%B0%E8%A8%93%E5%9F%BA%E6%9C%AC%E7%9F%A5%E8%AD%98%E8%80%83%E5%8F%A4%E9%A1%8C",
+      "explanation": "AED 基本操作步驟口訣為「開（開電源）→貼（貼電擊貼片）→插（插入貼片接頭，部分機型預接）→電（確認無人接觸後按下電擊鈕）」。選項是站方依考點自編的。"
+    },
+    {
+      "id": "EMT-258-02",
+      "type": "multiple_choice",
+      "category": "emt_trauma",
+      "category_name": "創傷評估止血固定搬運",
+      "question": "野外水域發生溺水事故時，救護技術員在現場進行初級評估應如何歸類處置？",
+      "options": [
+        "一律視為非創傷個案處理",
+        "一律視為創傷個案護頸椎",
+        "先依一般內科流程做評估",
+        "免做頸椎保護直接送急診"
+      ],
+      "answer": 1,
+      "exam_tag": "【258T考】【260T考】",
+      "reviewed_at": "2026-12-12",
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶的考點",
+        "source_id": "E03",
+        "source_item": "258T／260T CH6：野外溺水視為創傷",
+        "round": "258T／260T（Dcard 心得）",
+        "options_by": "site"
+      },
+      "review": "recalled",
+      "source_kind": "recalled",
+      "confidence": "高",
+      "source": "258T／260T Dcard 替代役 EMT-1 重點分享",
+      "source_url": "https://www.dcard.tw/f/military/p/257254833",
+      "explanation": "野外水域溺水患者常伴隨跳水撞擊或水中翻滾造成頸椎傷害之風險，依 258T／260T 課堂考點應一律視為創傷個案處理並優先考量保護頸椎。選項是站方依考點自編的。"
+    },
+    {
       "id": "EMT-274-06",
       "type": "multiple_choice",
       "category": "emt_laws",
@@ -1797,6 +1578,66 @@
       "review": "law",
       "explanation": "《緊急醫療救護法》第45條：有下列情形之一者，處新臺幣一萬元以上五萬元以下罰鍰：一、救護技術員違反第二十六條或第二十七條第一項規定。二、救護人員違反第二十九條或第三十三條規定。三、救護技術員及其他參與緊急醫療救護業務之機關（構）所屬人員違反第三十五條規定。四、醫院違反第三十六條第二項所定轉診辦法之轉診要件、方式及應辦理之醫院聯繫與協調事項或第三十七條第二項規定。\n選項是站方補寫的。",
       "confidence": "中"
+    },
+    {
+      "id": "EMT-255-06",
+      "type": "multiple_choice",
+      "category": "emt_trauma",
+      "category_name": "創傷評估止血固定搬運",
+      "question": "使用彈性繃帶為傷患包紮肢體時，纏繞方向應如何進行？",
+      "options": [
+        "由遠心端往近心端",
+        "由近心端往遠心端",
+        "由關節中央往兩側",
+        "由傷口正上方往復"
+      ],
+      "answer": 0,
+      "exam_tag": "【255T考】",
+      "reviewed_at": "2026-12-12",
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶的考點",
+        "source_id": "R04",
+        "source_item": "255T CH7：包紮方向",
+        "round": "255T（Scribd 846175658）",
+        "options_by": "site"
+      },
+      "review": "recalled",
+      "source_kind": "recalled",
+      "confidence": "中",
+      "source": "替代役新訓基本知識考古題（Scribd 846175658，255T CH7）",
+      "source_url": "https://www.scribd.com/document/846175658/%E5%8D%B0A4%E9%9B%99%E9%9D%A2-%E6%9B%BF%E4%BB%A3%E5%BD%B9%E6%96%B0%E8%A8%93%E5%9F%BA%E6%9C%AC%E7%9F%A5%E8%AD%98%E8%80%83%E5%8F%A4%E9%A1%8C",
+      "explanation": "依 255T 替代役 EMT-1 考前重點整理（CH7 包紮技術）：肢體包紮應由遠心端往近心端纏繞，以利靜脈血液回流並避免肢體末梢腫脹鬱血。選項是站方依考點自編的。"
+    },
+    {
+      "id": "EMT-277-03",
+      "type": "multiple_choice",
+      "category": "emt_trauma",
+      "category_name": "創傷評估止血固定搬運",
+      "question": "現場遇到意識清醒的鼻出血傷患，應採取何種姿勢與止血處置？",
+      "options": [
+        "頭部前傾並捏壓鼻翼",
+        "頭部後仰並捏壓鼻樑",
+        "平躺休息並冰敷後頸",
+        "側臥張口並填塞乾棉"
+      ],
+      "answer": 0,
+      "exam_tag": "【277T考】",
+      "reviewed_at": "2026-12-12",
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶的考點",
+        "source_id": "E08",
+        "source_item": "277T 第 7 點：鼻出血前傾捏鼻翼",
+        "round": "277T（Dcard 心得）",
+        "options_by": "site"
+      },
+      "review": "recalled",
+      "source_kind": "recalled",
+      "confidence": "高",
+      "source": "277T Dcard 替代役 EMT-1 考題分享",
+      "source_url": "https://www.dcard.tw/f/military/p/262248803",
+      "explanation": "鼻出血處置應請患者坐姿且頭部略微「前傾」（避免血液倒流嗆入呼吸道或吞入胃中引發嘔吐），同時以手指直接捏壓鼻翼軟骨處加壓止血。選項是站方依考點自編的。"
     },
     {
       "id": "EMT-274-12",
@@ -2015,10 +1856,10 @@
       "category_name": "創傷評估止血固定搬運",
       "question": "頸圈的大小怎麼量？",
       "options": [
-        "下顎到鎖骨的距離",
-        "耳垂到肩膀的距離",
-        "頸部一圈的長度",
-        "下顎到胸骨下緣的距離"
+        "下巴底平行線至肩膀",
+        "耳垂下方至肩膀頂端",
+        "頸部正中繞行一圈長",
+        "下顎骨至胸骨下緣長"
       ],
       "answer": 0,
       "exam_tag": "【274T考】",
@@ -2036,7 +1877,7 @@
       "confidence": "低",
       "source": "274T 考古題整理檔（使用者提供），274T 第 35 題",
       "source_url": "https://www.scribd.com/document/1057074543/",
-      "explanation": "選項是站方補寫的。\n依使用者指示直接匯入，答案照整理檔所記，沒有核實。"
+      "explanation": "依消防署初級救護技術員教材，硬式頸圈量測為下巴底部平行切線至肩膀（肩線）的垂直距離（原 274T 整理檔簡記為下顎到鎖骨，已依現行教材校準）。選項是站方補寫的。\n依使用者指示直接匯入，答案照整理檔所記，沒有核實。"
     },
     {
       "id": "EMT-274-39",
@@ -2069,66 +1910,34 @@
       "explanation": "選項是站方補寫的。\n依使用者指示直接匯入，答案照整理檔所記，沒有核實。"
     },
     {
-      "id": "EMT-2022-01",
+      "id": "EMT-277-05",
       "type": "multiple_choice",
-      "category": "emt_laws",
-      "category_name": "緊急醫療救護法規與倫理",
-      "question": "初級救護技術員得施行之救護項目，下列何者為非？",
+      "category": "emt_trauma",
+      "category_name": "創傷評估止血固定搬運",
+      "question": "依創傷危急個案判斷標準，單純肢體長骨骨折至少須達幾處以上才列入危急個案？",
       "options": [
-        "檢傷分類",
-        "急產接生",
-        "使用自動心臟電擊器",
-        "使用沖洗用生理食鹽水沖洗眼睛"
+        "一處以上",
+        "二處以上",
+        "三處以上",
+        "四處以上"
       ],
-      "answer": 3,
-      "exam_tag": "",
-      "reviewed_at": "2026-10-04",
+      "answer": 1,
+      "exam_tag": "【258T考】【260T考】【277T考】",
+      "reviewed_at": "2026-12-12",
       "provenance": {
-        "class": "uploaded",
-        "label": "2022 年考古題文件",
-        "source_id": "E01",
-        "source_item": "第 1 題",
-        "round": "2022 年（文件沒有標示考試單位或梯次）",
-        "options_by": "source"
+        "class": "recalled",
+        "label": "考生回憶的考點",
+        "source_id": "E08",
+        "source_item": "258T／260T／277T 危急個案長骨骨折標準",
+        "round": "258T／260T／277T（Dcard 心得）",
+        "options_by": "site"
       },
-      "review": "imported_conflict",
+      "review": "recalled",
       "source_kind": "recalled",
-      "confidence": "低",
-      "source": "2022 EMT-1 筆試考古題文件（使用者提供截圖），第 1 題",
-      "source_url": "https://www.scribd.com/document/846175657/",
-      "explanation": "題幹、選項與答案照文件轉錄，依使用者指示直接匯入，沒有核實。",
-      "caution": "文件的答案是「沖洗眼睛」。現行《救護技術員管理辦法》第 13 條已把沖洗眼睛列為初級救護技術員的救護項目，這個答案依的是舊規定。本題不列入模擬考。"
-    },
-    {
-      "id": "EMT-2022-02",
-      "type": "multiple_choice",
-      "category": "emt_laws",
-      "category_name": "緊急醫療救護法規與倫理",
-      "question": "初級救護技術員教育訓練 W 小時，證書有效期為 X 年，於 Y 年內需繼續教育 Z 小時，請問 W+X+Y+Z=？",
-      "options": [
-        "67",
-        "68",
-        "69",
-        "70"
-      ],
-      "answer": 3,
-      "exam_tag": "",
-      "reviewed_at": "2026-10-04",
-      "provenance": {
-        "class": "uploaded",
-        "label": "2022 年考古題文件",
-        "source_id": "E01",
-        "source_item": "第 2 題",
-        "round": "2022 年（文件沒有標示考試單位或梯次）",
-        "options_by": "source"
-      },
-      "review": "imported_conflict",
-      "source_kind": "recalled",
-      "confidence": "低",
-      "source": "2022 EMT-1 筆試考古題文件（使用者提供截圖），第 2 題",
-      "source_url": "https://www.scribd.com/document/846175657/",
-      "explanation": "題幹、選項與答案照文件轉錄，依使用者指示直接匯入，沒有核實。",
-      "caution": "文件的答案是 70（40+3+3+24）。現行附表一的訓練時數是 56 小時，這個答案依的是舊制。本題不列入模擬考。"
+      "confidence": "高",
+      "source": "258T／260T／277T Dcard 替代役 EMT-1 考題分享",
+      "source_url": "https://www.dcard.tw/f/military/p/256736230",
+      "explanation": "依創傷危急個案評估條件，須「兩處以上長骨骨折」才屬於危急個案；單純一處長骨骨折不屬危急個案。選項是站方依考點自編的。"
     },
     {
       "id": "EMT-2022-03",
@@ -2153,12 +1962,12 @@
         "round": "2022 年（文件沒有標示考試單位或梯次）",
         "options_by": "source"
       },
-      "review": "imported",
-      "source_kind": "recalled",
-      "confidence": "低",
-      "source": "2022 EMT-1 筆試考古題文件（使用者提供截圖），第 3 題",
-      "source_url": "https://www.scribd.com/document/846175657/",
-      "explanation": "題幹、選項與答案照文件轉錄，依使用者指示直接匯入，沒有核實。"
+      "source_kind": "law",
+      "source": "緊急醫療救護法 第45條",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020045&flno=45",
+      "review": "law",
+      "explanation": "《緊急醫療救護法》第45條：有下列情形之一者，處新臺幣一萬元以上五萬元以下罰鍰：一、救護技術員違反第二十六條或第二十七條第一項規定。二、救護人員違反第二十九條或第三十三條規定。三、救護技術員及其他參與緊急醫療救護業務之機關（構）所屬人員違反第三十五條規定。四、醫院違反第三十六條第二項所定轉診辦法之轉診要件、方式及應辦理之醫院聯繫與協調事項或第三十七條第二項規定。",
+      "confidence": "高"
     },
     {
       "id": "EMT-2022-04",
@@ -2183,12 +1992,12 @@
         "round": "2022 年（文件沒有標示考試單位或梯次）",
         "options_by": "source"
       },
-      "review": "imported",
-      "source_kind": "recalled",
-      "confidence": "低",
-      "source": "2022 EMT-1 筆試考古題文件（使用者提供截圖），第 4 題",
-      "source_url": "https://www.scribd.com/document/846175657/",
-      "explanation": "題幹、選項與答案照文件轉錄，依使用者指示直接匯入，沒有核實。"
+      "source_kind": "law",
+      "source": "緊急醫療救護法 第18條",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020045&flno=18",
+      "review": "law",
+      "explanation": "《緊急醫療救護法》第18條：救護車於救護傷病患及運送病人時，應有救護人員二名以上出勤；加護救護車出勤之救護人員，至少應有一名為醫師、護理人員或中級以上救護技術員。",
+      "confidence": "高"
     },
     {
       "id": "EMT-2022-05",
@@ -2213,12 +2022,12 @@
         "round": "2022 年（文件沒有標示考試單位或梯次）",
         "options_by": "source"
       },
-      "review": "imported",
-      "source_kind": "recalled",
-      "confidence": "低",
-      "source": "2022 EMT-1 筆試考古題文件（使用者提供截圖），第 5 題",
-      "source_url": "https://www.scribd.com/document/846175657/",
-      "explanation": "題幹、選項與答案照文件轉錄，依使用者指示直接匯入，沒有核實。"
+      "source_kind": "law",
+      "source": "緊急醫療救護法 第34條",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020045&flno=34",
+      "review": "law",
+      "explanation": "《緊急醫療救護法》第34條：救護人員施行救護，應填具救護紀錄表，分別交由該救護車設置機關（構）及應診之醫療機構保存至少七年。",
+      "confidence": "高"
     },
     {
       "id": "EMT-2022-06",
@@ -2791,37 +2600,6 @@
       "explanation": "題幹、選項與答案照文件轉錄，依使用者指示直接匯入，沒有核實。"
     },
     {
-      "id": "EMT-2022-25",
-      "type": "multiple_choice",
-      "category": "emt_medical",
-      "category_name": "急症評估處置與休克",
-      "question": "下列危急個案判斷的敘述何者錯誤？",
-      "options": [
-        "生命徵象-急性意識不清",
-        "GCS-14 分",
-        "特殊情況-持續抽搐",
-        "創傷機轉-成人高度 5 公尺墜落",
-        "創傷部位-嚴重撕裂傷"
-      ],
-      "answer": 2,
-      "exam_tag": "",
-      "reviewed_at": "2026-10-04",
-      "provenance": {
-        "class": "uploaded",
-        "label": "2022 年考古題文件",
-        "source_id": "E01",
-        "source_item": "第 25 題",
-        "round": "2022 年（文件沒有標示考試單位或梯次）",
-        "options_by": "source"
-      },
-      "review": "imported",
-      "source_kind": "recalled",
-      "confidence": "低",
-      "source": "2022 EMT-1 筆試考古題文件（使用者提供截圖），第 25 題",
-      "source_url": "https://www.scribd.com/document/846175657/",
-      "explanation": "文件上這一題有五個選項。\n題幹、選項與答案照文件轉錄，依使用者指示直接匯入，沒有核實。"
-    },
-    {
       "id": "EMT-2022-26",
       "type": "multiple_choice",
       "category": "emt_trauma",
@@ -2938,36 +2716,6 @@
       "source_kind": "recalled",
       "confidence": "低",
       "source": "2022 EMT-1 筆試考古題文件（使用者提供截圖），第 29 題",
-      "source_url": "https://www.scribd.com/document/846175657/",
-      "explanation": "題幹、選項與答案照文件轉錄，依使用者指示直接匯入，沒有核實。"
-    },
-    {
-      "id": "EMT-2022-30",
-      "type": "multiple_choice",
-      "category": "emt_medical",
-      "category_name": "急症評估處置與休克",
-      "question": "中風的黃金治療時間？",
-      "options": [
-        "1 小時",
-        "2 小時",
-        "3 小時",
-        "30 分鐘"
-      ],
-      "answer": 2,
-      "exam_tag": "",
-      "reviewed_at": "2026-10-04",
-      "provenance": {
-        "class": "uploaded",
-        "label": "2022 年考古題文件",
-        "source_id": "E01",
-        "source_item": "第 30 題",
-        "round": "2022 年（文件沒有標示考試單位或梯次）",
-        "options_by": "source"
-      },
-      "review": "imported",
-      "source_kind": "recalled",
-      "confidence": "低",
-      "source": "2022 EMT-1 筆試考古題文件（使用者提供截圖），第 30 題",
       "source_url": "https://www.scribd.com/document/846175657/",
       "explanation": "題幹、選項與答案照文件轉錄，依使用者指示直接匯入，沒有核實。"
     },
@@ -3384,12 +3132,12 @@
         "round": "2022 年（文件沒有標示考試單位或梯次）",
         "options_by": "source"
       },
-      "review": "imported",
-      "source_kind": "recalled",
-      "confidence": "低",
-      "source": "2022 EMT-1 筆試考古題文件（使用者提供截圖），第 44 題",
-      "source_url": "https://www.scribd.com/document/846175657/",
-      "explanation": "題幹、選項與答案照文件轉錄，依使用者指示直接匯入，沒有核實。"
+      "review": "textbook114",
+      "source_kind": "textbook",
+      "confidence": "高",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 11 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page11.html",
+      "explanation": "《緊急醫療救護法》於民國 84 年 8 月 9 日總統令公布施行（消防署 114 年版教材電子書第 11 頁）。"
     },
     {
       "id": "EMT-2022-45",
@@ -3570,6 +3318,456 @@
       "source": "2022 EMT-1 筆試考古題文件（使用者提供截圖），第 50 題",
       "source_url": "https://www.scribd.com/document/846175657/",
       "explanation": "題幹、選項與答案照文件轉錄，依使用者指示直接匯入，沒有核實。"
+    },
+    {
+      "id": "EMT-P1-03",
+      "type": "multiple_choice",
+      "category": "emt_laws",
+      "category_name": "緊急醫療救護法規與倫理",
+      "question": "救護紀錄表依法至少要保存幾年？",
+      "options": [
+        "3 年",
+        "5 年",
+        "7 年",
+        "10 年"
+      ],
+      "answer": 2,
+      "exam_tag": "",
+      "reviewed_at": "2026-10-04",
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶的考點",
+        "source_id": "E02",
+        "source_item": "Part 1 第 3 題",
+        "round": "梯次不明（講師提供的舊考古題）",
+        "options_by": "site"
+      },
+      "source_kind": "law",
+      "source": "緊急醫療救護法 第34條",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020045&flno=34",
+      "review": "law",
+      "explanation": "《緊急醫療救護法》第34條：救護人員施行救護，應填具救護紀錄表，分別交由該救護車設置機關（構）及應診之醫療機構保存至少七年。",
+      "confidence": "高"
+    },
+    {
+      "id": "EMT-P1-06",
+      "type": "multiple_choice",
+      "category": "emt_laws",
+      "category_name": "緊急醫療救護法規與倫理",
+      "question": "初級救護技術員在證書效期三年內，要完成多少小時的繼續教育才能申請展延？",
+      "options": [
+        "12 小時",
+        "24 小時",
+        "36 小時",
+        "72 小時"
+      ],
+      "answer": 1,
+      "exam_tag": "",
+      "reviewed_at": "2026-10-04",
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶的考點",
+        "source_id": "E02",
+        "source_item": "Part 1 第 6 題",
+        "round": "梯次不明（講師提供的舊考古題）",
+        "options_by": "site"
+      },
+      "source_kind": "law",
+      "source": "救護技術員管理辦法 第10條",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020141&flno=10",
+      "review": "law",
+      "explanation": "《救護技術員管理辦法》第10條：各級救護技術員於證書效期三年內，完成下列繼續教育課程者，得申請證書效期之展延：一、初級救護技術員：完成附表一所列科目達二十四小時以上，且其中十二小時以上為模組二、四及六之科目。",
+      "confidence": "高"
+    },
+    {
+      "id": "EMT-P1-07",
+      "type": "multiple_choice",
+      "category": "emt_laws",
+      "category_name": "緊急醫療救護法規與倫理",
+      "question": "依《緊急醫療救護法》第 18 條，救護車出勤至少要有幾名救護人員？",
+      "options": [
+        "1 名",
+        "2 名",
+        "3 名",
+        "4 名"
+      ],
+      "answer": 1,
+      "exam_tag": "",
+      "reviewed_at": "2026-10-04",
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶的考點",
+        "source_id": "E02",
+        "source_item": "Part 1 第 7 題",
+        "round": "梯次不明（講師提供的舊考古題）",
+        "options_by": "site"
+      },
+      "source_kind": "law",
+      "source": "緊急醫療救護法 第18條",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020045&flno=18",
+      "review": "law",
+      "explanation": "《緊急醫療救護法》第18條：救護車於救護傷病患及運送病人時，應有救護人員二名以上出勤；加護救護車出勤之救護人員，至少應有一名為醫師、護理人員或中級以上救護技術員。",
+      "confidence": "高"
+    },
+    {
+      "id": "EMT-P1-12",
+      "type": "multiple_choice",
+      "category": "emt_anatomy",
+      "category_name": "基礎解剖與八大生命徵象",
+      "question": "評估昏迷指數時，病人能回答問題但答錯了，語言反應是幾分？",
+      "options": [
+        "V2",
+        "V3",
+        "V4",
+        "V5"
+      ],
+      "answer": 2,
+      "exam_tag": "",
+      "reviewed_at": "2026-10-04",
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶的考點",
+        "source_id": "E02",
+        "source_item": "Part 1 第 12 題",
+        "round": "梯次不明（講師提供的舊考古題）",
+        "options_by": "site"
+      },
+      "review": "textbook114",
+      "source_kind": "textbook",
+      "confidence": "中",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 54 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page54.html",
+      "explanation": "消防署 114 年版教材（電子書第 54 頁）：昏迷指數表中，言語反應 4 分是言語混亂。\n答案與回憶者所記相同。選項是站方依考點自編的。",
+      "textbook": {
+        "page": 54,
+        "verdict": "supported",
+        "summary": "昏迷指數表中，言語反應 4 分是言語混亂。",
+        "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page54.html"
+      }
+    },
+    {
+      "id": "EMT-P1-18",
+      "type": "multiple_choice",
+      "category": "emt_cpr",
+      "category_name": "心肺復甦術與 AED",
+      "question": "為嬰兒做 CPR 時，壓胸的深度約幾公分？",
+      "options": [
+        "2 公分",
+        "4 公分",
+        "5 公分",
+        "6 公分"
+      ],
+      "answer": 1,
+      "exam_tag": "",
+      "reviewed_at": "2026-10-04",
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶的考點",
+        "source_id": "E02",
+        "source_item": "Part 1 第 18 題",
+        "round": "梯次不明（講師提供的舊考古題）",
+        "options_by": "site"
+      },
+      "review": "textbook114",
+      "source_kind": "textbook",
+      "confidence": "中",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 125 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page125.html",
+      "explanation": "消防署 114 年版教材（電子書第 125 頁）：各年齡層 CPR 對照表：嬰兒壓胸深度約 4 公分或胸部前後徑的三分之一。\n答案與回憶者所記相同。選項是站方依考點自編的。",
+      "textbook": {
+        "page": 125,
+        "verdict": "supported",
+        "summary": "各年齡層 CPR 對照表：嬰兒壓胸深度約 4 公分或胸部前後徑的三分之一。",
+        "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page125.html"
+      }
+    },
+    {
+      "id": "EMT-P1-19",
+      "type": "multiple_choice",
+      "category": "emt_cpr",
+      "category_name": "心肺復甦術與 AED",
+      "question": "到院前心肺功能停止的病人當中，心室纖維顫動約占多少？",
+      "options": [
+        "10%",
+        "20%",
+        "40%",
+        "80%"
+      ],
+      "answer": 2,
+      "exam_tag": "",
+      "reviewed_at": "2026-10-04",
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶的考點",
+        "source_id": "E02",
+        "source_item": "Part 1 第 19 題",
+        "round": "梯次不明（講師提供的舊考古題）",
+        "options_by": "site"
+      },
+      "review": "textbook114",
+      "source_kind": "textbook",
+      "confidence": "中",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 118 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page118.html",
+      "explanation": "消防署 114 年版教材（電子書第 118 頁）：成人到院前心跳停止約四成最初心律是心室纖維顫動。\n答案與回憶者所記相同。選項是站方依考點自編的。",
+      "textbook": {
+        "page": 118,
+        "verdict": "supported",
+        "summary": "成人到院前心跳停止約四成最初心律是心室纖維顫動。",
+        "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page118.html"
+      }
+    },
+    {
+      "id": "EMT-P1-20",
+      "type": "multiple_choice",
+      "category": "emt_cpr",
+      "category_name": "心肺復甦術與 AED",
+      "question": "成人嚴重異物哽塞後失去意識、倒在地上，第一步要做什麼？",
+      "options": [
+        "打開呼吸道",
+        "吹氣一次",
+        "壓胸 30 次",
+        "目視有無適當呼吸"
+      ],
+      "answer": 2,
+      "exam_tag": "",
+      "reviewed_at": "2026-10-04",
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶的考點",
+        "source_id": "E02",
+        "source_item": "Part 1 第 20 題",
+        "round": "梯次不明（講師提供的舊考古題）",
+        "options_by": "source"
+      },
+      "review": "textbook114",
+      "source_kind": "textbook",
+      "confidence": "高",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 129 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page129.html",
+      "explanation": "消防署 114 年版教材（電子書第 129 頁）：異物哽塞病人失去意識後，讓病人仰躺並立即開始胸部按壓。\n答案與回憶者所記相同。選項依回憶者所記。",
+      "textbook": {
+        "page": 129,
+        "verdict": "supported",
+        "summary": "異物哽塞病人失去意識後，讓病人仰躺並立即開始胸部按壓。",
+        "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page129.html"
+      }
+    },
+    {
+      "id": "EMT-P1-27",
+      "type": "multiple_choice",
+      "category": "emt_anatomy",
+      "category_name": "基礎解剖與八大生命徵象",
+      "question": "成人清醒、有呼吸，要評估脈搏時摸哪裡？",
+      "options": [
+        "頸動脈",
+        "橈動脈",
+        "肱動脈",
+        "股動脈"
+      ],
+      "answer": 1,
+      "exam_tag": "",
+      "reviewed_at": "2026-10-04",
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶的考點",
+        "source_id": "E02",
+        "source_item": "Part 1 第 27 題",
+        "round": "梯次不明（講師提供的舊考古題）",
+        "options_by": "site"
+      },
+      "review": "textbook114",
+      "source_kind": "textbook",
+      "confidence": "中",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 199 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page199.html",
+      "explanation": "消防署 114 年版教材（電子書第 199 頁）：評估循環時檢查兩側橈動脈；對痛刺激沒有反應的病人才檢查頸動脈（第 208 頁）。\n答案與回憶者所記相同。選項是站方依考點自編的。",
+      "textbook": {
+        "page": 199,
+        "verdict": "supported",
+        "summary": "評估循環時檢查兩側橈動脈；對痛刺激沒有反應的病人才檢查頸動脈（第 208 頁）。",
+        "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page199.html"
+      }
+    },
+    {
+      "id": "EMT-P1-31",
+      "type": "multiple_choice",
+      "category": "emt_anatomy",
+      "category_name": "基礎解剖與八大生命徵象",
+      "question": "全身血液約占體重的多少？",
+      "options": [
+        "五分之一",
+        "十分之一",
+        "十三分之一",
+        "二十分之一"
+      ],
+      "answer": 2,
+      "exam_tag": "",
+      "reviewed_at": "2026-10-04",
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶的考點",
+        "source_id": "E02",
+        "source_item": "Part 1 第 31 題",
+        "round": "梯次不明（講師提供的舊考古題）",
+        "options_by": "site"
+      },
+      "review": "recalled",
+      "source_kind": "recalled",
+      "confidence": "中",
+      "source": "Dcard 文章舊考點（梯次不明），Part 1 第 31 題",
+      "source_url": "https://www.dcard.tw/f/military/p/260454013",
+      "explanation": "全書文字層找不到血液約占體重十三分之一的敘述。答案照回憶者所記。選項是站方依考點自編的。",
+      "textbook": {
+        "page": 0,
+        "verdict": "not_found",
+        "summary": "全書文字層找不到血液約占體重十三分之一的敘述。",
+        "url": ""
+      }
+    },
+    {
+      "id": "EMT-P1-32",
+      "type": "multiple_choice",
+      "category": "emt_airway",
+      "category_name": "呼吸道處置與氧氣治療",
+      "question": "關於抽吸，下列何者錯誤？",
+      "options": [
+        "抽吸前先給予氧氣",
+        "抽吸管的長度量鼻尖到耳垂",
+        "抽吸管放入口腔做口咽部抽吸",
+        "抽吸時間少於 15 秒"
+      ],
+      "answer": 1,
+      "exam_tag": "",
+      "reviewed_at": "2026-10-04",
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶的考點",
+        "source_id": "E02",
+        "source_item": "Part 1 第 32 題",
+        "round": "梯次不明（講師提供的舊考古題）",
+        "options_by": "source"
+      },
+      "review": "textbook114",
+      "source_kind": "textbook",
+      "confidence": "高",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 135 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page135.html",
+      "explanation": "抽吸管的長度應該量嘴角到耳垂。\n消防署 114 年版教材（電子書第 135 頁）：抽吸導管的長度量嘴角到耳垂；成人抽吸時間少於 15 秒。\n答案與回憶者所記相同。選項依回憶者所記。",
+      "textbook": {
+        "page": 135,
+        "verdict": "supported",
+        "summary": "抽吸導管的長度量嘴角到耳垂；成人抽吸時間少於 15 秒。",
+        "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page135.html"
+      }
+    },
+    {
+      "id": "EMT-P1-35",
+      "type": "multiple_choice",
+      "category": "emt_medical",
+      "category_name": "急症評估處置與休克",
+      "question": "非創傷病人的循環評估，不包含下列哪一項？",
+      "options": [
+        "脈搏",
+        "微血管充填時間",
+        "四肢膚色與溫度",
+        "血糖"
+      ],
+      "answer": 3,
+      "exam_tag": "",
+      "reviewed_at": "2026-10-04",
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶的考點",
+        "source_id": "E02",
+        "source_item": "Part 1 第 35 題",
+        "round": "梯次不明（講師提供的舊考古題）",
+        "options_by": "site"
+      },
+      "review": "textbook114",
+      "source_kind": "textbook",
+      "confidence": "中",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 199 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page199.html",
+      "explanation": "回憶者不記得原本的選項，只記得循環評估包含脈搏、微血管充填時間、四肢膚色、四肢是否濕冷。\n消防署 114 年版教材（電子書第 199 頁）：循環評估看橈動脈、膚色、肢體是否濕冷、微血管充填時間，不含血糖。\n答案與回憶者所記相同。選項是站方依考點自編的。",
+      "textbook": {
+        "page": 199,
+        "verdict": "supported",
+        "summary": "循環評估看橈動脈、膚色、肢體是否濕冷、微血管充填時間，不含血糖。",
+        "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page199.html"
+      }
+    },
+    {
+      "id": "EMT-P1-37",
+      "type": "multiple_choice",
+      "category": "emt_medical",
+      "category_name": "急症評估處置與休克",
+      "question": "慢性阻塞性肺病的病人，血氧濃度低於多少算危急？",
+      "options": [
+        "85%",
+        "88%",
+        "90%",
+        "94%"
+      ],
+      "answer": 2,
+      "exam_tag": "",
+      "reviewed_at": "2026-10-04",
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶的考點",
+        "source_id": "E02",
+        "source_item": "Part 1 第 37 題",
+        "round": "梯次不明（講師提供的舊考古題）",
+        "options_by": "site"
+      },
+      "review": "textbook114",
+      "source_kind": "textbook",
+      "confidence": "中",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 228 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page228.html",
+      "explanation": "回憶者補充：這類病人 92% 可以接受，低於 90% 為危急。\n消防署 114 年版教材（電子書第 228 頁）：給氧流程的註記：慢性阻塞性肺病病人以血氧低於 90% 為準。\n答案與回憶者所記相同。選項是站方依考點自編的。",
+      "textbook": {
+        "page": 228,
+        "verdict": "supported",
+        "summary": "給氧流程的註記：慢性阻塞性肺病病人以血氧低於 90% 為準。",
+        "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page228.html"
+      }
+    },
+    {
+      "id": "EMT-P1-38",
+      "type": "multiple_choice",
+      "category": "emt_trauma",
+      "category_name": "創傷評估止血固定搬運",
+      "question": "創傷評估 XABCDE 的 X 代表什麼？",
+      "options": [
+        "大量出血",
+        "呼吸道",
+        "頸椎",
+        "暴露檢查"
+      ],
+      "answer": 0,
+      "exam_tag": "",
+      "reviewed_at": "2026-10-04",
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶的考點",
+        "source_id": "E02",
+        "source_item": "Part 1 第 38 題",
+        "round": "梯次不明（講師提供的舊考古題）",
+        "options_by": "site"
+      },
+      "review": "textbook114",
+      "source_kind": "textbook",
+      "confidence": "中",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 206 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page206.html",
+      "explanation": "消防署 114 年版教材（電子書第 206 頁）：外傷初級評估的第一項是評估有無大量出血（X）。\n答案與回憶者所記相同。選項是站方依考點自編的。",
+      "textbook": {
+        "page": 206,
+        "verdict": "supported",
+        "summary": "外傷初級評估的第一項是評估有無大量出血（X）。",
+        "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page206.html"
+      }
     }
   ],
   "updatedAt": "2026-10-04"

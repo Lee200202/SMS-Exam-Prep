@@ -1,11 +1,15 @@
-"""Print four compact question books; answers are only in the final section."""
+"""Print four compact question books with a rightmost coverable answer column."""
 import html
 import json
 import os
 import re
+import sys
 from pathlib import Path
 
 from playwright.sync_api import sync_playwright
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import source_order
 
 ROOT = Path(__file__).resolve().parent.parent
 PDF = ROOT / "pdf"
@@ -27,79 +31,131 @@ def option_text(value):
     return OPTION_PREFIX.sub("", str(value)).strip()
 
 
-def booklet(title, questions):
+def booklet(bank, title, questions):
     tf = [q for q in questions if q["type"] == "true_false"]
     mc = [q for q in questions if q["type"] != "true_false"]
-    ordered = tf + mc
-    sections, answers = [], []
-    for heading, group, start in (("是非題", tf, 1), ("選擇題", mc, len(tf) + 1)):
+    sections = []
+    number = 1
+    total_tf, total_mc = 0, 0
+    has_uncertain = False
+
+    for heading, group in (("是非題", tf), ("選擇題", mc)):
         if not group:
             continue
-        cards = []
-        for number, q in enumerate(group, start):
-            old = q.get("status") == "outdated" or q.get("review", "").endswith("_conflict")
-            badges = ""
-            if old:
-                badges = '<span class="tag warning">不計分</span>'
-            if q["type"] == "true_false":
-                opts = '<div class="choices">□ 正確（O）　　□ 錯誤（X）</div>'
-                answer = q["answer"]
-            else:
-                short = all(len(option_text(o)) <= 19 for o in q["options"])
-                opts = '<div class="choices ' + ('short' if short else '') + '">' + "".join(
-                    f'<div>（{ABC[i] if i < len(ABC) else i + 1}）{e(option_text(opt))}</div>'
-                    for i, opt in enumerate(q["options"])
-                ) + '</div>'
-                answer = ABC[q["answer"]]
-            cards.append(
-                f'<article class="question" data-qid="{e(q["id"])}">'
-                f'<div class="stem"><b>{number:03d}.</b>'
-                f'<span>{e(q["question"])}{badges}</span></div>'
-                f'{opts}</article>'
+        subgroups = source_order.group_questions(group, bank)
+        blocks = []
+        section_count = 0
+        is_tf = heading == "是非題"
+        col_title = "是非題目" if is_tf else "選擇題目與選項"
+
+        for grp_title, items in subgroups:
+            if not items:
+                continue
+            start_no = number
+            rows = []
+            for q in items:
+                if q["type"] == "true_false":
+                    # 是非題不印「正確／錯誤」行，大幅縮減版面頁數
+                    opts = ""
+                    answer = q["answer"]
+                else:
+                    short = all(len(option_text(o)) <= 16 for o in q["options"])
+                    opts = '<div class="choices ' + ('short' if short else '') + '">' + "".join(
+                        f'<div>（{ABC[i] if i < len(ABC) else i + 1}）{e(option_text(opt))}</div>'
+                        for i, opt in enumerate(q["options"])
+                    ) + '</div>'
+                    answer = f"({ABC[q['answer']]})"
+                uncertain = q.get("review") not in ("law", "textbook114")
+                if uncertain:
+                    has_uncertain = True
+                key = answer + ("†" if uncertain else "")
+                rows.append(
+                    f'<tr data-qid="{e(q["id"])}">'
+                    f'<td class="q-col">'
+                    f'<div class="stem"><b>{number:03d}.</b><span>{e(q["question"])}</span></div>'
+                    f'{opts}'
+                    f'</td>'
+                    f'<td class="ans-col">{e(key)}</td>'
+                    f'</tr>'
+                )
+                number += 1
+            end_no = number - 1
+            section_count += len(items)
+            group_box = ""
+            if grp_title:
+                group_box = (
+                    f'<div class="group-box">'
+                    f'<span class="group-title">{e(grp_title)}</span>'
+                    f'<span class="group-range">第 {start_no:03d}–{end_no:03d} 題 · 共 {len(items)} 題</span>'
+                    f'</div>'
+                )
+            blocks.append(
+                f'{group_box}'
+                f'<table class="q-table {"tf-table" if is_tf else "mc-table"}">'
+                f'<thead><tr><th class="q-col">{col_title}</th><th class="ans-col">答案</th></tr></thead>'
+                f'<tbody>{"".join(rows)}</tbody>'
+                f'</table>'
             )
-            uncertain = q.get("review") not in ("law", "textbook114") and not old
-            key = "—" if old else answer + ("†" if uncertain else "")
-            answers.append(f'<div class="key-item"><span>{number:03d}</span><b>{e(key)}</b></div>')
-        sections.append(f'<section><h2>{heading} <small>{len(group)} 題</small></h2>{"".join(cards)}</section>')
-    css = """
-@page { size: A4; margin: 10mm 10mm 13mm;
-  @bottom-center { content: "第 " counter(page) " 頁"; font: 9pt "DFKai-SB","標楷體",serif; color:#59606b; } }
-* { box-sizing: border-box; }
-body { margin:0; color:#171c26; font:10pt/1.38 "DFKai-SB","標楷體","BiauKai","KaiTi",serif; }
-h1,h2,p { margin:0; }
-h1 { font-size:19pt; letter-spacing:1px; line-height:1.35; }
-h2 { font-size:12pt; color:#203f60; border-bottom:1px solid #c3cfda; padding-bottom:2mm; margin:5mm 0 3mm; break-after:avoid; }
-h2 small { font-size:9pt; font-weight:normal; color:#64748b; }
-.cover { border-bottom:2px solid #284869; padding-bottom:4mm; margin-bottom:4mm; }
-.subtitle { color:#365876; font-size:11pt; margin-top:2mm; }
-.meta { color:#59606b; font-size:9pt; margin-top:2mm; }
-.question { border:1px solid #d5dde5; border-radius:1.5mm; padding:1.7mm 2.3mm; margin-bottom:1.5mm; break-inside:avoid; }
-.stem { display:grid; grid-template-columns:max-content minmax(0,1fr); font-size:10.3pt; margin-bottom:.5mm; }
-.stem b { color:#17466b; }
-.stem span { min-width:0; overflow-wrap:anywhere; }
-.tag { font-size:8pt; color:#385d77; border:1px solid #bccbd5; border-radius:2mm; padding:0 .9mm; margin-left:2mm; }
-.tag.warning { color:#874327; border-color:#c9a58f; }
-.choices { margin-left:6mm; }
-.choices.short { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:3mm; }
-.choices div { min-width:0; overflow-wrap:anywhere; }
-.key { break-before:page; }
-.key h2 { font-size:16pt; }
-.key p { color:#4f5f70; font-size:9pt; margin-bottom:5mm; }
-.key-grid { display:grid; grid-template-columns:repeat(10,1fr); gap:.8mm 1mm; }
-.key-item { display:flex; justify-content:space-between; border-bottom:1px solid #dce3e9; padding:.5mm .4mm; font-size:8.5pt; }
+
+        if is_tf:
+            total_tf = section_count
+        else:
+            total_mc = section_count
+        sections.append(f'<section><h2>{heading} <small>{section_count} 題</small></h2>{"".join(blocks)}</section>')
+
+    total_all = total_tf + total_mc
+    accent = "#065f46" if bank.startswith("emt") else "#203f60"
+    accent_bg = "#ecfdf5" if bank.startswith("emt") else "#edf3f8"
+    accent_th = "#e4f5ee" if bank.startswith("emt") else "#e6edf5"
+    accent_muted = "#0f766e" if bank.startswith("emt") else "#365876"
+
+    css = f"""
+@page {{ size: A4 portrait; margin: 8mm 8mm 10mm 8mm;
+  @bottom-center {{ content: "第 " counter(page) " 頁，共 " counter(pages) " 頁"; font: 9.5pt "DFKai-SB","標楷體",serif; color:#59606b; }} }}
+* {{ box-sizing: border-box; }}
+body {{ margin:0; color:#171c26; font:12pt/1.38 "DFKai-SB","標楷體","BiauKai","KaiTi",serif; }}
+strong, b, th {{ font-weight: normal; }}
+h1,h2,p {{ margin:0; }}
+h1 {{ font-size:18pt; letter-spacing:1px; line-height:1.3; font-weight:normal; color:{accent}; }}
+h2 {{ font-size:13pt; color:{accent}; border-bottom:1.5px solid {accent}; padding-bottom:1mm; margin:3.5mm 0 2mm; break-after:avoid; page-break-after:avoid; font-weight:normal; }}
+h2 small {{ font-size:10pt; font-weight:normal; color:#64748b; }}
+.cover {{ border-bottom:1.8px solid {accent}; padding-bottom:2mm; margin-bottom:2.5mm; }}
+.meta {{ color:#59606b; font-size:9.5pt; margin-top:1mm; }}
+.group-box {{ display:flex; justify-content:space-between; align-items:baseline; gap:3mm;
+  border:1.2px solid {accent}; background:{accent_bg}; color:{accent}; border-radius:1.2mm;
+  padding:1.4mm 2.5mm; margin:2.5mm 0 1.2mm; break-after:avoid; page-break-after:avoid; }}
+.group-title {{ font-size:11pt; }}
+.group-range {{ font-size:9.5pt; color:{accent_muted}; white-space:nowrap; }}
+.q-table {{ width:100%; border-collapse:collapse; table-layout:fixed; margin-bottom:2.5mm; page-break-inside:auto; }}
+.q-table thead {{ display:table-header-group; }}
+.q-table tr {{ break-inside:avoid; page-break-inside:avoid; }}
+.q-table th {{ background:{accent_th}; color:{accent}; border:1px solid #8a9bb0; padding:1.3mm 2mm; font-size:10.5pt; text-align:center; }}
+.q-table th.q-col {{ text-align:left; }}
+.q-table td {{ border:1px solid #b8c4d0; vertical-align:top; word-break:break-word; }}
+.q-table tr:nth-child(even) {{ background:#fafcfe; }}
+.q-col {{ width:90%; padding:1.4mm 2.2mm; }}
+.tf-table .q-col {{ padding:1.2mm 2.2mm; }}
+.ans-col {{ width:10%; text-align:center; vertical-align:middle !important; color:#0f172a; font-size:11.5pt;
+  border-left:1.3px solid #64748b !important; padding:1mm 1mm; white-space:nowrap; }}
+.stem {{ display:grid; grid-template-columns:max-content minmax(0,1fr); column-gap:1.4mm; font-size:12pt; }}
+.mc-table .stem {{ margin-bottom:.6mm; }}
+.stem b {{ color:{accent}; }}
+.stem span {{ min-width:0; overflow-wrap:anywhere; }}
+.choices {{ margin-left:6.5mm; font-size:12pt; color:#1e293b; }}
+.choices.short {{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:2.5mm; }}
+.choices div {{ min-width:0; overflow-wrap:anywhere; }}
 """
+    dagger_note = " · † 待核實" if has_uncertain else ""
+    type_summary = f"是非 {total_tf} · 選擇 {total_mc}" if total_tf else f"選擇 {total_mc}"
     return (
         '<!doctype html><html lang="zh-TW"><head><meta charset="utf-8">'
         f'<title>{e(title)}｜無解析版</title><style>{css}</style></head><body>'
         '<header class="cover">'
-        f'<h1>{e(title)}</h1><p class="subtitle">無解析版 · 答案在末頁</p>'
-        f'<p class="meta">共 {len(ordered)} 題 · 是非 {len(tf)} 題 · 選擇 {len(mc)} 題</p>'
+        f'<h1>{e(title)}（無解析版）</h1>'
+        f'<p class="meta">共 {total_all} 題（{type_summary}）{dagger_note}</p>'
         '</header>'
         f'<main id="questions">{"".join(sections)}</main>'
-        '<section class="key"><h2>答案速查</h2>'
-        '<p>「—」表示舊制或條件衝突，不作現行計分；'
-        '「†」表示答案尚待完整核實，請以當梯授課與現行法規為準。</p>'
-        f'<div class="key-grid">{"".join(answers)}</div></section></body></html>'
+        '</body></html>'
     )
 
 
@@ -116,7 +172,7 @@ def main():
                              (q.get("provenance", {}).get("class") == "site_authored") == authored]
             else:
                 questions = [q for q in questions if q.get("status") != "outdated"]
-            markup = booklet(title, questions)
+            markup = booklet(bank, title, questions)
             html_path, pdf_path = PDF / html_name, PDF / pdf_name
             html_path.write_text(markup, encoding="utf-8", newline="\n")
             page = browser.new_page()
@@ -126,13 +182,14 @@ def main():
             try:
                 import fitz
                 doc = fitz.open(pdf_path)
+                pages = len(doc)
                 optimized = pdf_path.with_suffix(".pdf.opt")
                 doc.save(optimized, garbage=4, deflate=True, clean=True)
                 doc.close()
                 os.replace(optimized, pdf_path)
             except ImportError:
-                pass
-            print(f"{pdf_path.name}: {len(questions)} 題，{pdf_path.stat().st_size // 1024} KB")
+                pages = 0
+            print(f"{pdf_path.name}: {len(questions)} 題，{pages} 頁，{pdf_path.stat().st_size // 1024} KB")
         browser.close()
 
 

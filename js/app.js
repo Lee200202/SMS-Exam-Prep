@@ -650,12 +650,11 @@
       </section>
       <section class="card" aria-labelledby="home-pdf">
         <h2 id="home-pdf">下載 PDF</h2>
-        <p class="muted">無解析版的題目頁不顯示答案，答案集中在最後；列印時可只印題目頁，方便帶進營區練習。</p>
         <div class="pdf-grid">
-          ${pdfCard('recruit', '新訓歷屆來源題', '含 205T A 卷來源；與自編題分開。')}
-          ${pdfCard('recruitPractice', '新訓自編概念練習', '自編題沒有考過的證據。')}
-          ${pdfCard('emt', 'EMT-1 來源題', '收錄回憶考點與來源文件題。')}
-          ${pdfCard('emtPractice', 'EMT-1 自編概念練習', '請搭配當梯教材複習。')}
+          ${pdfCard('recruit', '新訓歷屆來源題', '歷屆考古題 → 205T A 卷 → 其他網路來源')}
+          ${pdfCard('recruitPractice', '新訓自編概念練習', '站方自編練習題')}
+          ${pdfCard('emt', 'EMT-1 來源題', '270T／274T 考古題 → 2022 試卷 → 其他考點')}
+          ${pdfCard('emtPractice', 'EMT-1 自編概念練習', '教材概念練習題')}
         </div>
         <div class="row" style="margin-top:16px">${pdfLink('checklist')}</div>
       </section>

@@ -95,10 +95,10 @@ main:focus { outline: none; }
 .row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 .row-between { justify-content: space-between; }
 .pdf-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 16px; }
-.pdf-card { min-width: 0; border: 1px solid var(--border); border-radius: 10px; padding: 16px; background: var(--surface-2); }
+.pdf-card { min-width: 0; display: flex; flex-direction: column; border: 1px solid var(--border); border-radius: 10px; padding: 16px; background: var(--surface-2); }
 .pdf-card h3 { margin: 0 0 6px; font-size: 1.0625rem; }
 .pdf-card p { margin: 0 0 12px; }
-.pdf-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.pdf-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
 .pdf-actions .btn { flex: 1 1 150px; padding-inline: 10px; text-align: center; }
 /* 文字一律排到容器全寬才換行；容器寬度由 .wrap 控制 */
 .read { max-width: none; }

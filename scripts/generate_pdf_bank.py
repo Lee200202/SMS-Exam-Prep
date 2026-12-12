@@ -2,8 +2,12 @@ import os
 import sys
 import json
 import re
+from pathlib import Path
 sys.stdout.reconfigure(encoding='utf-8')
 from playwright.sync_api import sync_playwright
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import source_order
 
 # 1. Load questions
 with open('data/questions.json', 'r', encoding='utf-8') as f:
@@ -11,15 +15,6 @@ with open('data/questions.json', 'r', encoding='utf-8') as f:
 
 authored = '--authored' in sys.argv
 questions = [q for q in data['questions'] if (q.get('provenance', {}).get('class') == 'site_authored') == authored]
-stats = data.get('stats', {})
-
-category_names = {
-    'regulations': '替代役條例',
-    'volunteer': '志願服務',
-    'rights': '役男權益',
-    'management': '服勤管理',
-    'shooting': '打靶射擊'
-}
 
 # Separate questions into True/False and Multiple Choice
 tf_questions = [q for q in questions if q['type'] == 'true_false']
@@ -28,26 +23,35 @@ mc_questions = [q for q in questions if q['type'] == 'multiple_choice']
 labels = ['(A)', '(B)', '(C)', '(D)']
 option_prefix = re.compile(r'^\s*[（(][A-Ea-e][）)]\s*')
 
+def table_header_html(is_tf_section=False):
+    mid_label = "法規解析" if is_tf_section else "選項與法規解析"
+    return f"""
+    <thead>
+      <tr>
+        <th class="col-q">題目</th>
+        <th class="col-opt">{mid_label}</th>
+        <th class="col-ans">答案</th>
+      </tr>
+    </thead>
+"""
+
+
 def build_rows(q_list, start_num, is_tf_section=False):
     rows = []
     for idx, q in enumerate(q_list):
         q_num = start_num + idx
-        
-        # Source link (compact sub-part under explanation)
-        source_name = q.get('source', '全國法規資料庫')
-        source_url = q.get('source_url', 'https://law.moj.gov.tw/')
-        if source_url:
-            source_link_html = f'<a href="{source_url}" target="_blank" class="source-link">參考：{source_name}</a>'
-        else:
-            source_link_html = f'<span class="source-link">來源：{source_name}</span>'
-        p10 = [e['source_item'] for e in q.get('exam_evidence', []) if e.get('source_id') == 'P10']
-        if p10:
-            source_link_html += ' <span class="source-link">205T A 卷：' + '、'.join(p10) + '</span>'
-        
-        # Options & Explanation (neutral text colors, NO green spoiler)
+
+        # Only display official law/article link when applicable (source provenance is declared in the group banner box above)
+        source_name = q.get('source', '')
+        source_url = q.get('source_url', '')
+        source_sub_html = ''
+        if source_url and 'law.moj.gov.tw' in source_url:
+            source_sub_html = f'<div class="source-sub"><a href="{source_url}" target="_blank" class="source-link">法條：{source_name}</a></div>'
+
+        # Options & Explanation (neutral text colors; TF omits 正確/錯誤 line to reduce page count)
         if is_tf_section:
-            opt_ans_html = '<div class="tf-line">⭕ 正確 (O) &nbsp;｜&nbsp; ❌ 錯誤 (X)</div>'
-            ans_str = '⭕ (O)' if q['answer'] == 'O' else '❌ (X)'
+            opt_ans_html = ''
+            ans_str = 'O' if q['answer'] == 'O' else 'X'
         else:
             opts = []
             for o_idx, opt in enumerate(q.get('options', [])):
@@ -56,17 +60,13 @@ def build_rows(q_list, start_num, is_tf_section=False):
             opt_ans_html = '<div class="opt-list">' + ''.join(opts) + '</div>'
             ans_str = labels[q['answer']] if q['answer'] < len(labels) else f'({q["answer"]+1})'
 
-        if q.get('status') == 'outdated':
-            # 舊法題不提供答案，只保留說明供對照
-            ans_str = '舊法題'
-            opt_ans_html += f'<div class="expl-box"><strong>【舊法題】</strong>{q.get("status_note", "")}<div class="source-sub">{source_link_html}</div></div>'
-        elif q.get('explanation'):
-            revised = f'<br><strong>【改寫說明】</strong>{q["revised"]}' if q.get('revised') else ''
-            opt_ans_html += f'<div class="expl-box"><strong>【解析】</strong>{q["explanation"]}{revised}<div class="source-sub">{source_link_html}</div></div>'
-        else:
-            opt_ans_html += f'<div class="source-sub">{source_link_html}</div>'
+        expl_cls = 'expl-box expl-only' if is_tf_section else 'expl-box'
+        if q.get('explanation'):
+            revised = f'<br><strong>【修訂】</strong>{q["revised"]}' if q.get('revised') else ''
+            opt_ans_html += f'<div class="{expl_cls}"><strong>【解析】</strong>{q["explanation"]}{revised}{source_sub_html}</div>'
+        elif source_sub_html:
+            opt_ans_html += source_sub_html
 
-        # Answer cell (in right column, ready for cover/slide self-testing)
         ans_html = f'<div class="ans-cell"><strong>{ans_str}</strong></div>'
 
         row = f"""
@@ -79,18 +79,40 @@ def build_rows(q_list, start_num, is_tf_section=False):
         rows.append(row)
     return ''.join(rows)
 
-tf_rows_html = build_rows(tf_questions, 1, is_tf_section=True)
-mc_rows_html = build_rows(mc_questions, len(tf_questions) + 1, is_tf_section=False)
 
-table_header_html = """
-    <thead>
-      <tr>
-        <th class="col-q">題目</th>
-        <th class="col-opt">選項與法規解析</th>
-        <th class="col-ans">答案</th>
-      </tr>
-    </thead>
-"""
+def build_section_blocks(q_list, start_num, is_tf_section):
+    bank = 'recruit_authored' if authored else 'recruit'
+    groups = source_order.group_questions(q_list, bank)
+    blocks = []
+    cur = start_num
+    for grp_title, items in groups:
+        if not items:
+            continue
+        end_no = cur + len(items) - 1
+        rows_html = build_rows(items, cur, is_tf_section=is_tf_section)
+        group_box = ''
+        if grp_title:
+            group_box = (
+                f'<div class="group-box">'
+                f'<span class="group-title">{grp_title}</span>'
+                f'<span class="group-range">第 {cur:03d}–{end_no:03d} 題 · 共 {len(items)} 題</span>'
+                f'</div>'
+            )
+        blocks.append(f"""
+  {group_box}
+  <table>
+    {table_header_html(is_tf_section)}
+    <tbody>
+      {rows_html}
+    </tbody>
+  </table>
+""")
+        cur = end_no + 1
+    return ''.join(blocks), cur
+
+
+tf_blocks_html, next_num = build_section_blocks(tf_questions, 1, is_tf_section=True)
+mc_blocks_html, _ = build_section_blocks(mc_questions, next_num, is_tf_section=False)
 
 # Complete HTML document
 html_content = f"""<!DOCTYPE html>
@@ -111,7 +133,7 @@ html_content = f"""<!DOCTYPE html>
       color: #555;
     }}
     @bottom-left {{
-      content: "{'新訓自編概念練習 ｜ 非考古題' if authored else '新訓歷屆來源題 ｜ 非官方原卷'}";
+      content: "{'新訓自編概念練習 ｜ 非考古題' if authored else '新訓歷屆來源題 ｜ 依考古題來源分區排列'}";
       font-family: "DFKai-SB", "標楷體", "BiauKai", "KaiTi", serif;
       font-size: 8pt;
       color: #555;
@@ -120,8 +142,8 @@ html_content = f"""<!DOCTYPE html>
 
   body {{
     font-family: "DFKai-SB", "標楷體", "BiauKai", "KaiTi", "Times New Roman", serif;
-    font-size: 9.3pt;
-    line-height: 1.34;
+    font-size: 12pt;
+    line-height: 1.36;
     color: #111;
     margin: 0;
     padding: 0;
@@ -146,10 +168,6 @@ html_content = f"""<!DOCTYPE html>
     color: #2b4c7e;
     margin: 0 0 2px 0;
   }}
-  .doc-meta {{
-    font-size: 8pt;
-    color: #444;
-  }}
 
   /* Section Banners */
   .section-banner {{
@@ -171,13 +189,31 @@ html_content = f"""<!DOCTYPE html>
     color: #ffffff;
   }}
 
+  /* Source Group Box Header */
+  .group-box {{
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+    border: 1.5px solid #284869;
+    background-color: #edf3f8;
+    color: #16324f;
+    border-radius: 3px;
+    padding: 4px 8px;
+    margin: 6px 0 3px 0;
+    page-break-after: avoid;
+    break-after: avoid;
+  }}
+  .group-title {{ font-size: 11pt; }}
+  .group-range {{ font-size: 9.5pt; color: #365876; white-space: nowrap; }}
+
   /* Table Style */
   table {{
     width: 100%;
     border-collapse: collapse;
     table-layout: fixed;
     page-break-inside: auto;
-    margin-bottom: 8px;
+    margin-bottom: 6px;
   }}
   thead {{
     display: table-header-group;
@@ -190,16 +226,16 @@ html_content = f"""<!DOCTYPE html>
     background-color: #e6edf5;
     color: #1a2a3a;
     border: 1px solid #4a6b82;
-    padding: 3px 4px;
-    font-size: 8.8pt;
+    padding: 4px 5px;
+    font-size: 10.5pt;
     font-weight: normal;
     text-align: center;
   }}
   td {{
     border: 1px solid #888;
-    padding: 3px 4px;
+    padding: 4px 5px;
     vertical-align: top;
-    font-size: 9pt;
+    font-size: 12pt;
     word-break: break-word;
   }}
   tr:nth-child(even) {{
@@ -207,70 +243,54 @@ html_content = f"""<!DOCTYPE html>
   }}
 
   /* 題號與題幹共用一欄；解析獲得較多橫向空間，減少換行。 */
-  .col-q {{ width: 42%; }}
+  .col-q {{ width: 41%; }}
   .col-opt {{ width: 50%; }}
-  .col-ans {{ width: 8%; }}
-  .qprompt {{ display: grid; grid-template-columns: max-content minmax(0,1fr); }}
+  .col-ans {{ width: 9%; }}
+  .qprompt {{ display: grid; grid-template-columns: max-content minmax(0,1fr); column-gap: 3px; }}
   .qnum {{ color: #17466b; white-space: nowrap; }}
   .qtext {{ min-width: 0; overflow-wrap: anywhere; }}
 
   .text-center {{ text-align: center; }}
 
-  /* Badges & Tags */
-  .badge {{
-    display: inline-block;
-    padding: 0 3px;
-    border-radius: 2px;
-    font-size: 7.8pt;
-    font-weight: normal;
-    margin-right: 2px;
-    vertical-align: baseline;
-    line-height: 1.25;
-  }}
-  .badge-tf {{ background-color: #dbeafe; color: #1e40af; border: 1px solid #93c5fd; }}
-  .badge-mc {{ background-color: #f3e8ff; color: #6b21a8; border: 1px solid #d8b4fe; }}
-  .badge-exam {{
-    background-color: #fef3c7;
-    color: #92400e;
-    border: 1px solid #fcd34d;
-    font-size: 7.2pt;
-    font-weight: normal;
-  }}
-
   /* Options list (clean neutral text color, NO green spoilers) */
-  .opt-list {{ font-size: 8.8pt; line-height: 1.34; margin-bottom: 1px; }}
-  .opt-item {{ margin-bottom: 1px; color: #1e293b; }}
+  .opt-list {{ font-size: 12pt; line-height: 1.36; margin-bottom: 2px; }}
+  .opt-item {{ margin-bottom: 1.5px; color: #1e293b; }}
   .tf-line {{
-    font-size: 8.8pt;
+    font-size: 12pt;
     margin-bottom: 1px;
     color: #1e293b;
   }}
 
-  /* Legal explanation & compact source citation */
+  /* Legal explanation & compact law citation */
   .expl-box {{
-    font-size: 8.2pt;
+    font-size: 10.5pt;
     color: #334155;
-    line-height: 1.38;
+    line-height: 1.36;
     border-top: 1px dashed #cbd5e1;
     padding-top: 2px;
     margin-top: 2px;
   }}
+  .expl-box.expl-only {{
+    border-top: none;
+    padding-top: 0;
+    margin-top: 0;
+  }}
   .source-sub {{
-    font-size: 7.8pt;
+    font-size: 9pt;
     margin-top: 2px;
     color: #2563eb;
   }}
   .source-link {{
-    font-size: 7.8pt;
+    font-size: 9pt;
     color: #1d4ed8;
     text-decoration: underline;
-    line-height: 1.2;
+    line-height: 1.25;
     word-break: break-all;
   }}
 
   /* Rightmost Answer Column (easy to cover with a bookmark/ruler) */
   .ans-cell {{
-    font-size: 9pt;
+    font-size: 11.5pt;
     font-weight: normal;
     color: #0f172a;
     padding-top: 2px;
@@ -281,27 +301,17 @@ html_content = f"""<!DOCTYPE html>
 
   <!-- Header -->
   <div class="doc-header">
-    <div class="doc-title">{'新訓自編概念練習（非考古題）' if authored else '新訓歷屆來源題（非官方原卷）'}</div>
+    <div class="doc-title">{'新訓自編概念練習' if authored else '新訓歷屆來源題'}</div>
     <div class="doc-subtitle">有解析版 ｜ 共 {len(questions)} 題（是非 {len(tf_questions)} · 選擇 {len(mc_questions)}）</div>
   </div>
 
   <!-- Part 1: True / False -->
   <div class="section-banner tf-banner">第一部分：是非題（共 {len(tf_questions)} 題 ｜ 題號：1 ～ {len(tf_questions)}）</div>
-  <table>
-    {table_header_html}
-    <tbody>
-      {tf_rows_html}
-    </tbody>
-  </table>
+  {tf_blocks_html}
 
   <!-- Part 2: Multiple Choice -->
   <div class="section-banner mc-banner">第二部分：單選選擇題（共 {len(mc_questions)} 題 ｜ 題號：{len(tf_questions) + 1} ～ {len(questions)}）</div>
-  <table>
-    {table_header_html}
-    <tbody>
-      {mc_rows_html}
-    </tbody>
-  </table>
+  {mc_blocks_html}
 
 </body>
 </html>
@@ -323,7 +333,7 @@ with sync_playwright() as p:
     browser = p.chromium.launch(headless=True)
     page = browser.new_page()
     page.goto('file:///' + os.path.abspath(html_file_path).replace('\\', '/'))
-    page.wait_for_timeout(2000)
+    page.wait_for_timeout(1500)
     page.pdf(
         path=pdf_file_path,
         format='A4',
@@ -341,11 +351,12 @@ with sync_playwright() as p:
 try:
     import fitz
     doc = fitz.open(pdf_file_path)
+    pages = len(doc)
     tmp_opt = pdf_file_path + '.opt'
     doc.save(tmp_opt, garbage=4, deflate=True, clean=True)
     doc.close()
     os.replace(tmp_opt, pdf_file_path)
-    print(f"Optimized with PyMuPDF to {os.path.getsize(pdf_file_path)/1024:.1f} KB")
+    print(f"Optimized with PyMuPDF to {os.path.getsize(pdf_file_path)/1024:.1f} KB ({pages} pages)")
 except Exception as e:
     print("PyMuPDF optimization skipped:", e)
 

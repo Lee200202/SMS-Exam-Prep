@@ -194,11 +194,11 @@ def main():
             return False
         return (cls.startswith(("compiled", "paper_")) and q.get("review") == "law") if name == "新訓" else cls in ("recalled", "uploaded") and q.get("review") not in ("recalled_conflict", "imported_conflict")
 
-    # 205T A 卷 50 題各對應一筆站內題，不製造重複題；展示標籤不再使用「回憶」。
+    # 205T A 卷扣除已移除的 2 題舊法衝突題（TF-081、MC-012），其餘 48 題各對應一筆站內題；展示標籤不再使用「回憶」。
     p10 = [(q, e["source_item"]) for q in recruit["questions"]
            for e in q.get("exam_evidence", []) if e.get("source_id") == "P10"]
-    if len(p10) != 50 or len({item for _, item in p10}) != 50 or len({q["id"] for q, _ in p10}) != 50:
-        errors.append("205T A 卷應逐題對應 50 個不同卷內題號及 50 個不同站內題 ID")
+    if len(p10) != 48 or len({item for _, item in p10}) != 48 or len({q["id"] for q, _ in p10}) != 48:
+        errors.append("205T A 卷應逐題對應 48 個不同卷內題號及 48 個不同站內題 ID（實際 %d）" % len(p10))
     if any("回憶" in q.get("exam_tag", "") or "回憶" in q.get("provenance", {}).get("label", "")
            for q, _ in p10):
         errors.append("205T A 卷題仍顯示回憶標籤")
@@ -278,14 +278,14 @@ def main():
         unexpected = [q["id"] for q in data["questions"] if q not in subset and ('data-qid="%s"' % q["id"]) in page]
         if unexpected:
             errors.append("%s 混入另一冊的題目：%s" % (html_name, unexpected[:5]))
-        if html_name.endswith("_plain.html") and ("【解析】" in page or 'class="key"' not in page):
-            errors.append("%s 必須隱藏逐題解析，並把答案集中於末節" % html_name)
-        if html_name.endswith("_plain.html") and 'class="key-item"' in page.split('<main id="questions">', 1)[-1].split('</main>', 1)[0]:
-            errors.append("%s 題目頁混入答案速查" % html_name)
+        if html_name.endswith("_plain.html") and "【解析】" in page:
+            errors.append("%s 必須隱藏逐題解析" % html_name)
+        if html_name.endswith("_plain.html") and ("正確（O）" in page or "錯誤（X）" in page):
+            errors.append("%s 是非題不應再印出「正確／錯誤」佔用版面" % html_name)
         if html_name.endswith("_plain.html"):
             expected = sum(not skip(q) for q in subset)
-            if page.count('data-qid="') != expected or page.count('class="key-item"') != expected:
-                errors.append("%s 題目與末頁答案筆數不一致" % html_name)
+            if page.count('data-qid="') != expected or page.count('<td class="ans-col">') != expected:
+                errors.append("%s 題目與最右欄答案筆數不一致" % html_name)
 
     dups = near_duplicates(recruit["questions"])
     print("新訓 %d 題（是非 %d、選擇 %d），EMT %d 題，法規 %d 部" % (
