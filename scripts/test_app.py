@@ -268,9 +268,9 @@ def run(base):
         page.fill("#bank-search", "TF-001")
         page.wait_for_timeout(300)
         check("有條文依據的題目標示已對照法條", "已對照法條" in page.inner_text("#bank-list") and "第2條" in page.inner_text("#bank-list"))
-        page.fill("#bank-search", "TF-117")
+        page.fill("#bank-search", "MC-057")
         page.wait_for_timeout(300)
-        check("TF-117 依現行條文更正為「正確」", "正確" in page.inner_text("#bank-list .is-answer"))
+        check("MC-057 依現行條文正解為「內政部」", "內政部" in page.inner_text("#bank-list .is-answer"))
         page.fill("#bank-search", "TF-OL-05")
         page.wait_for_timeout(400)
         check("線上考試系統題庫新增題正常收錄並標示來源", "一般替代役由需用機關辦理專業訓練" in page.inner_text("#bank-list")
@@ -356,7 +356,7 @@ def run(base):
         go("emt")
         recalled = {q["id"] for q in emt.values() if q["provenance"]["class"] in ("recalled", "uploaded") and q.get("status") != "outdated"
                     and q.get("review") not in ("recalled_conflict", "imported_conflict")}
-        check("EMT 模擬考說明標示考生回憶考點", str(len(recalled)) in page.inner_text("#mock-scope") and "270T" in page.inner_text("#mock-scope"))
+        check("EMT 模擬考說明標示考生回憶考點", str(len(recalled)) in page.inner_text("#mock-scope") and "回憶考點" in page.inner_text("#mock-scope"))
         drawn = set()
         for _ in range(3):
             page.click('[data-mode="mock"]')
@@ -400,7 +400,7 @@ def run(base):
         print("直接匯入的 274T 與 2022 年題目")
         go("emt-bank")
         page.locator('.toolbar [data-action="bank-reset"]').click()
-        page.fill("#bank-search", "EMT-2022-03")
+        page.fill("#bank-search", "EMT-2022-04")
         page.wait_for_timeout(300)
         card = page.inner_text("#bank-list")
         check("2022 年文件法規題已核實並顯示條文", "2022 年考古題文件" in card and "緊急醫療救護法" in card)

@@ -194,11 +194,11 @@ def main():
             return False
         return (cls.startswith(("compiled", "paper_")) and q.get("review") == "law") if name == "新訓" else cls in ("recalled", "uploaded") and q.get("review") not in ("recalled_conflict", "imported_conflict")
 
-    # 205T A 卷扣除已移除的 2 題舊法衝突題（TF-081、MC-012），其餘 48 題各對應一筆站內題；展示標籤不再使用「回憶」。
+    # 205T A 卷扣除已移除的舊法衝突題與重複於第一區歷屆考古題的題目，其餘 33 題各對應一筆站內題；展示標籤不再使用「回憶」。
     p10 = [(q, e["source_item"]) for q in recruit["questions"]
            for e in q.get("exam_evidence", []) if e.get("source_id") == "P10"]
-    if len(p10) != 48 or len({item for _, item in p10}) != 48 or len({q["id"] for q, _ in p10}) != 48:
-        errors.append("205T A 卷應逐題對應 48 個不同卷內題號及 48 個不同站內題 ID（實際 %d）" % len(p10))
+    if len(p10) != 33 or len({item for _, item in p10}) != 33 or len({q["id"] for q, _ in p10}) != 33:
+        errors.append("205T A 卷應逐題對應 33 個不同卷內題號及 33 個不同站內題 ID（實際 %d）" % len(p10))
     if any("回憶" in q.get("exam_tag", "") or "回憶" in q.get("provenance", {}).get("label", "")
            for q, _ in p10):
         errors.append("205T A 卷題仍顯示回憶標籤")

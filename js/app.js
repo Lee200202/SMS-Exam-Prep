@@ -635,7 +635,7 @@
         <a class="btn btn-primary btn-lg" href="#emt">開始 EMT-1 測驗</a>
       </div>
       <p class="small muted" id="home-stats">新訓學科 ${r.questions.length} 題（是非 ${tf}、選擇 ${r.questions.length - tf}）・EMT-1 有來源題 ${e.questions.filter(q => q.provenance !== 'site_authored').length} 題（回憶考點 ${e.questions.filter(q => q.provenance === 'recalled').length}、2022 年考古題文件 ${e.questions.filter(q => q.provenance === 'uploaded').length}）、自編練習 ${e.questions.filter(q => q.provenance === 'site_authored').length} 題・資料整理日 ${esc(state.meta.updatedAt)}</p>
-      <p class="small muted" id="home-origin">模擬考只出指定來源的題目：新訓 ${r.verified.length} 題（民間彙編或 205T A 卷來源文件，並已對照現行法條）、EMT-1 ${e.verified.length} 題（Dcard 270T 文章的回憶考點、274T 考古題整理檔、2022 年考古題文件；後兩者為直接匯入，未核實）。自編題須在練習時自行勾選。</p>
+      <p class="small muted" id="home-origin">模擬考只出指定來源的題目：新訓 ${r.verified.length} 題（歷屆考古題或 205T A 卷來源文件，並已對照現行法條）、EMT-1 ${e.verified.length} 題（歷屆 255T–277T 回憶考點與 2022 年考古題文件）。自編題須在練習時自行勾選。</p>
     </section>
     <div class="stack">
       ${resumeBanner(r)}${resumeBanner(e)}
@@ -703,7 +703,7 @@
     const others = bank.pool.length - bank.verified.length - authored;
     const scope = cfg.id === 'recruit'
       ? `只從歷屆來源（民間彙編及 205T A 卷來源文件）收錄、而且答案已對照現行法條的 ${bank.verified.length} 題出題。205T 來源文件未附答案。`
-      : `從 ${bank.verified.length} 題出題：Dcard 270T 文章的回憶考點、274T 考古題整理檔，以及〈2022 EMT-1 筆試考古題〉文件。後兩者是依使用者提供的資料直接匯入，沒有核實。`;
+      : `從 ${bank.verified.length} 題出題：歷屆 255T–277T 考生回憶考點，以及〈2022 EMT-1 筆試考古題〉文件。`;
     return `
     <div class="stack">
       ${resumeBanner(bank)}

@@ -1550,6 +1550,36 @@
       "explanation": "野外水域溺水患者常伴隨跳水撞擊或水中翻滾造成頸椎傷害之風險，依 258T／260T 課堂考點應一律視為創傷個案處理並優先考量保護頸椎。選項是站方依考點自編的。"
     },
     {
+      "id": "EMT-274-06",
+      "type": "multiple_choice",
+      "category": "emt_laws",
+      "category_name": "緊急醫療救護法規與倫理",
+      "question": "依《緊急醫療救護法》第 45 條，救護技術員未依規定施救，罰鍰是多少？",
+      "options": [
+        "新臺幣 5 千元以上 2 萬 5 千元以下",
+        "新臺幣 1 萬元以上 5 萬元以下",
+        "新臺幣 6 萬元以上 30 萬元以下",
+        "新臺幣 10 萬元以上 50 萬元以下"
+      ],
+      "answer": 1,
+      "exam_tag": "【274T考】",
+      "reviewed_at": "2026-10-04",
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶的考點",
+        "source_id": "E05",
+        "source_item": "274T 第 6 題",
+        "round": "274T（使用者提供的整理檔）",
+        "options_by": "site"
+      },
+      "source_kind": "law",
+      "source": "緊急醫療救護法 第45條",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020045&flno=45",
+      "review": "law",
+      "explanation": "《緊急醫療救護法》第45條：有下列情形之一者，處新臺幣一萬元以上五萬元以下罰鍰：一、救護技術員違反第二十六條或第二十七條第一項規定。二、救護人員違反第二十九條或第三十三條規定。三、救護技術員及其他參與緊急醫療救護業務之機關（構）所屬人員違反第三十五條規定。四、醫院違反第三十六條第二項所定轉診辦法之轉診要件、方式及應辦理之醫院聯繫與協調事項或第三十七條第二項規定。\n選項是站方補寫的。",
+      "confidence": "中"
+    },
+    {
       "id": "EMT-255-06",
       "type": "multiple_choice",
       "category": "emt_trauma",
@@ -1908,36 +1938,6 @@
       "source": "258T／260T／277T Dcard 替代役 EMT-1 考題分享",
       "source_url": "https://www.dcard.tw/f/military/p/256736230",
       "explanation": "依創傷危急個案評估條件，須「兩處以上長骨骨折」才屬於危急個案；單純一處長骨骨折不屬危急個案。選項是站方依考點自編的。"
-    },
-    {
-      "id": "EMT-2022-03",
-      "type": "multiple_choice",
-      "category": "emt_laws",
-      "category_name": "緊急醫療救護法規與倫理",
-      "question": "未依緊急傷病患作業救護程序施行救護者，依緊急醫療救護法第 45 條，處多少罰鍰？",
-      "options": [
-        "處新台幣 5 千元以上 2 萬 5 千元以下罰鍰",
-        "處新台幣 1 萬元以上 5 萬元以下罰鍰",
-        "處新台幣 6 萬元以上 30 萬元以下罰鍰",
-        "處新台幣 10 萬元以上 50 萬元以下罰鍰"
-      ],
-      "answer": 1,
-      "exam_tag": "",
-      "reviewed_at": "2026-10-04",
-      "provenance": {
-        "class": "uploaded",
-        "label": "2022 年考古題文件",
-        "source_id": "E01",
-        "source_item": "第 3 題",
-        "round": "2022 年（文件沒有標示考試單位或梯次）",
-        "options_by": "source"
-      },
-      "source_kind": "law",
-      "source": "緊急醫療救護法 第45條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020045&flno=45",
-      "review": "law",
-      "explanation": "《緊急醫療救護法》第45條：有下列情形之一者，處新臺幣一萬元以上五萬元以下罰鍰：一、救護技術員違反第二十六條或第二十七條第一項規定。二、救護人員違反第二十九條或第三十三條規定。三、救護技術員及其他參與緊急醫療救護業務之機關（構）所屬人員違反第三十五條規定。四、醫院違反第三十六條第二項所定轉診辦法之轉診要件、方式及應辦理之醫院聯繫與協調事項或第三十七條第二項規定。（274T 筆試第 6 題亦考同條文罰鍰。）",
-      "confidence": "高"
     },
     {
       "id": "EMT-2022-04",
