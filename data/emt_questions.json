@@ -152,7 +152,7 @@
         "急產的孕婦"
       ],
       "answer": 1,
-      "exam_tag": "【274T考】",
+      "exam_tag": "【274T考】【279T】",
       "reviewed_at": "2026-10-04",
       "provenance": {
         "class": "recalled",
@@ -162,7 +162,8 @@
         "round": "梯次不明（講師提供的舊考古題）",
         "options_by": "site",
         "also": [
-          "274T 整理檔第 2 題"
+          "274T 整理檔第 2 題",
+          "279T EMT 學科第 8 題"
         ]
       },
       "source_kind": "law",
@@ -299,7 +300,7 @@
         "常出現在心跳停止後一分鐘內"
       ],
       "answer": 0,
-      "exam_tag": "【270T考】【274T考】",
+      "exam_tag": "【270T考】【274T考】【279T】",
       "reviewed_at": "2026-10-04",
       "provenance": {
         "class": "recalled",
@@ -309,7 +310,8 @@
         "round": "270T",
         "options_by": "source",
         "also": [
-          "274T 整理檔第 9 題"
+          "274T 整理檔第 9 題",
+          "279T EMT 學科第 34 題"
         ]
       },
       "review": "textbook114",
@@ -338,7 +340,7 @@
         "使用聲門上呼吸道"
       ],
       "answer": 3,
-      "exam_tag": "【274T考】",
+      "exam_tag": "【274T考】【279T】",
       "reviewed_at": "2026-10-04",
       "provenance": {
         "class": "recalled",
@@ -348,14 +350,15 @@
         "round": "梯次不明（講師提供的舊考古題）",
         "options_by": "site",
         "also": [
-          "274T 整理檔第 4 題"
+          "274T 整理檔第 4 題",
+          "279T EMT 學科第 17 題（給予注射用葡萄糖亦屬第 14 條中級項目）"
         ]
       },
       "source_kind": "law",
       "source": "救護技術員管理辦法 第14條",
       "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020141&flno=14",
       "review": "law",
-      "explanation": "《救護技術員管理辦法》第14條：中級救護技術員得施行之救護項目如下：四、使用聲門上呼吸道。\n使用聲門上呼吸道列在第 14 條，是中級救護技術員的救護項目。\n消防署 114 年版教材（電子書第 20 頁）：教材依管理辦法列出各級救護項目，使用聲門上呼吸道列在中級項目。",
+      "explanation": "《救護技術員管理辦法》第14條：中級救護技術員得施行之救護項目如下：四、使用聲門上呼吸道。\n使用聲門上呼吸道列在第 14 條，是中級救護技術員的救護項目。\n消防署 114 年版教材（電子書第 20 頁）：教材依管理辦法列出各級救護項目，使用聲門上呼吸道列在中級項目。（279T 亦曾考「給予注射用葡萄糖」，同樣屬於第 14 條中級救護技術員項目，初級僅得給予口服葡萄糖。）",
       "confidence": "高",
       "textbook": {
         "page": 20,
@@ -453,7 +456,7 @@
         "水平切面"
       ],
       "answer": 1,
-      "exam_tag": "【274T考】",
+      "exam_tag": "【274T考】【279T】",
       "reviewed_at": "2026-10-04",
       "provenance": {
         "class": "recalled",
@@ -463,7 +466,8 @@
         "round": "梯次不明（講師提供的舊考古題）",
         "options_by": "source",
         "also": [
-          "274T 整理檔第 7 題"
+          "274T 整理檔第 7 題",
+          "279T EMT 學科第 21 題"
         ]
       },
       "review": "textbook114",
@@ -570,7 +574,7 @@
         "按人中"
       ],
       "answer": 0,
-      "exam_tag": "【274T考】",
+      "exam_tag": "【274T考】【279T】",
       "reviewed_at": "2026-10-04",
       "provenance": {
         "class": "recalled",
@@ -580,7 +584,8 @@
         "round": "梯次不明（講師提供的舊考古題）",
         "options_by": "source",
         "also": [
-          "274T 整理檔第 13 題"
+          "274T 整理檔第 13 題",
+          "279T EMT 學科第 19 題"
         ]
       },
       "review": "textbook114",
@@ -687,7 +692,7 @@
         "96%"
       ],
       "answer": 2,
-      "exam_tag": "【274T考】",
+      "exam_tag": "【274T考】【279T】",
       "reviewed_at": "2026-10-04",
       "provenance": {
         "class": "recalled",
@@ -697,7 +702,8 @@
         "round": "梯次不明（講師提供的舊考古題）",
         "options_by": "site",
         "also": [
-          "274T 整理檔第 17 題"
+          "274T 整理檔第 17 題",
+          "279T EMT 學科第 9 題"
         ]
       },
       "review": "textbook114",
@@ -843,7 +849,7 @@
         "高級心肺復甦"
       ],
       "answer": 0,
-      "exam_tag": "【274T考】",
+      "exam_tag": "【274T考】【279T】",
       "reviewed_at": "2026-10-04",
       "provenance": {
         "class": "recalled",
@@ -853,7 +859,8 @@
         "round": "梯次不明（講師提供的舊考古題）",
         "options_by": "site",
         "also": [
-          "274T 整理檔第 24 題"
+          "274T 整理檔第 24 題",
+          "279T EMT 學科第 29 題"
         ]
       },
       "review": "textbook114",
@@ -921,7 +928,7 @@
         "微血管充填時間超過 2 秒"
       ],
       "answer": 1,
-      "exam_tag": "【274T考】",
+      "exam_tag": "【274T考】【279T】",
       "reviewed_at": "2026-10-04",
       "provenance": {
         "class": "recalled",
@@ -931,7 +938,8 @@
         "round": "梯次不明（講師提供的舊考古題）",
         "options_by": "source",
         "also": [
-          "274T 整理檔第 27 題"
+          "274T 整理檔第 27 題",
+          "279T EMT 學科第 30 題"
         ]
       },
       "review": "textbook114",
@@ -1038,7 +1046,7 @@
         "止血帶止血"
       ],
       "answer": 0,
-      "exam_tag": "【274T考】",
+      "exam_tag": "【274T考】【279T】",
       "reviewed_at": "2026-10-04",
       "provenance": {
         "class": "recalled",
@@ -1048,7 +1056,8 @@
         "round": "梯次不明（講師提供的舊考古題）",
         "options_by": "site",
         "also": [
-          "274T 整理檔第 30 題"
+          "274T 整理檔第 30 題",
+          "279T EMT 學科第 27 題"
         ]
       },
       "review": "textbook114",
@@ -1116,7 +1125,7 @@
         "血糖"
       ],
       "answer": 3,
-      "exam_tag": "【274T考】",
+      "exam_tag": "【274T考】【279T】",
       "reviewed_at": "2026-10-04",
       "provenance": {
         "class": "recalled",
@@ -1126,7 +1135,8 @@
         "round": "梯次不明（講師提供的舊考古題）",
         "options_by": "site",
         "also": [
-          "274T 整理檔第 36 題"
+          "274T 整理檔第 36 題",
+          "279T EMT 學科第 25 題"
         ]
       },
       "review": "textbook114",
@@ -1757,7 +1767,7 @@
         "倒提雙腳拍打"
       ],
       "answer": 1,
-      "exam_tag": "【274T考】",
+      "exam_tag": "【274T考】【279T】",
       "reviewed_at": "2026-10-04",
       "provenance": {
         "class": "recalled",
@@ -1765,7 +1775,10 @@
         "source_id": "E05",
         "source_item": "274T 第 21 題",
         "round": "274T（使用者提供的整理檔）",
-        "options_by": "site"
+        "options_by": "site",
+        "also": [
+          "279T EMT 學科第 10 題（拍背與壓胸比例 5：5）"
+        ]
       },
       "review": "textbook114",
       "source_kind": "textbook",
@@ -1819,7 +1832,7 @@
         "30：2"
       ],
       "answer": 0,
-      "exam_tag": "【274T考】",
+      "exam_tag": "【274T考】【279T】",
       "reviewed_at": "2026-10-04",
       "provenance": {
         "class": "recalled",
@@ -1827,7 +1840,10 @@
         "source_id": "E05",
         "source_item": "274T 第 25 題",
         "round": "274T（使用者提供的整理檔）",
-        "options_by": "site"
+        "options_by": "site",
+        "also": [
+          "279T EMT 學科第 4 題"
+        ]
       },
       "review": "textbook114",
       "source_kind": "textbook",
@@ -1850,7 +1866,7 @@
         "20～25 公升"
       ],
       "answer": 2,
-      "exam_tag": "【274T考】",
+      "exam_tag": "【274T考】【279T】",
       "reviewed_at": "2026-10-04",
       "provenance": {
         "class": "recalled",
@@ -1858,7 +1874,10 @@
         "source_id": "E05",
         "source_item": "274T 第 28 題",
         "round": "274T（使用者提供的整理檔）",
-        "options_by": "site"
+        "options_by": "site",
+        "also": [
+          "279T EMT 學科第 14 題"
+        ]
       },
       "review": "textbook114",
       "source_kind": "textbook",
@@ -1912,7 +1931,7 @@
         "瞳孔、膚色、血氧濃度"
       ],
       "answer": 0,
-      "exam_tag": "【274T考】",
+      "exam_tag": "【274T考】【279T】",
       "reviewed_at": "2026-10-04",
       "provenance": {
         "class": "recalled",
@@ -1920,7 +1939,10 @@
         "source_id": "E05",
         "source_item": "274T 第 39 題",
         "round": "274T（使用者提供的整理檔）",
-        "options_by": "site"
+        "options_by": "site",
+        "also": [
+          "279T EMT 學科第 20 題"
+        ]
       },
       "review": "textbook114",
       "source_kind": "textbook",
@@ -2004,7 +2026,7 @@
         "8"
       ],
       "answer": 2,
-      "exam_tag": "",
+      "exam_tag": "【279T】",
       "reviewed_at": "2026-10-04",
       "provenance": {
         "class": "uploaded",
@@ -2012,7 +2034,10 @@
         "source_id": "E01",
         "source_item": "第 5 題",
         "round": "2022 年（文件沒有標示考試單位或梯次）",
-        "options_by": "source"
+        "options_by": "source",
+        "also": [
+          "279T EMT 學科第 31 題"
+        ]
       },
       "source_kind": "law",
       "source": "緊急醫療救護法 第34條",
@@ -3119,7 +3144,7 @@
         "72 小時"
       ],
       "answer": 1,
-      "exam_tag": "",
+      "exam_tag": "【279T】",
       "reviewed_at": "2026-10-04",
       "provenance": {
         "class": "recalled",
@@ -3127,7 +3152,10 @@
         "source_id": "E02",
         "source_item": "Part 1 第 6 題",
         "round": "梯次不明（講師提供的舊考古題）",
-        "options_by": "site"
+        "options_by": "site",
+        "also": [
+          "279T EMT 學科第 16 題"
+        ]
       },
       "source_kind": "law",
       "source": "救護技術員管理辦法 第10條",
@@ -3495,6 +3523,559 @@
         "verdict": "supported",
         "summary": "外傷初級評估的第一項是評估有無大量出血（X）。",
         "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page206.html"
+      }
+    },
+    {
+      "id": "EMT-279-01",
+      "type": "multiple_choice",
+      "category": "emt_medical",
+      "category_name": "內科與環境急症",
+      "question": "救護人員發生針扎或血液體液暴觸，經醫師評估須接受人類免疫缺乏病毒預防性治療時，最晚不得超過幾小時投藥？",
+      "options": [
+        "12 小時",
+        "24 小時",
+        "48 小時",
+        "72 小時"
+      ],
+      "answer": 3,
+      "explanation": "消防署 114 年《救護技術員教科書》電子書第 249 頁（圖 7-20 註 5）：經醫師評估如需人類免疫缺乏病毒（HIV）預防性治療，勿超過 72 小時投藥。選項是站方依考點自編的。",
+      "exam_tag": "【279T】",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 249 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page249.html",
+      "source_kind": "textbook",
+      "review": "textbook114",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點（279T）",
+        "source_id": "E09",
+        "source_item": "EMT 學科第 1 題",
+        "round": "279T",
+        "options_by": "site"
+      }
+    },
+    {
+      "id": "EMT-279-02",
+      "type": "multiple_choice",
+      "category": "emt_airway",
+      "category_name": "呼吸道與給氧",
+      "question": "病患意識不清但仍有反應，呼吸出現鼾聲且檢查口腔無異物阻塞時，應優先置放哪一種人工呼吸道？",
+      "options": [
+        "鼻咽呼吸道",
+        "口咽呼吸道",
+        "喉罩呼吸道",
+        "氣管內插管"
+      ],
+      "answer": 0,
+      "explanation": "消防署 114 年《救護技術員教科書》電子書第 138–139 頁：口咽呼吸道僅適用於對呼喚、輕拍與痛刺激皆無反應之意識昏迷病人；病患意識不清但仍有反應（通常保留咳嗽與嘔吐反射）時，應置放「鼻咽呼吸道」。選項是站方依考點自編的。",
+      "exam_tag": "【279T】",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 139 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page139.html",
+      "source_kind": "textbook",
+      "review": "textbook114",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點（279T）",
+        "source_id": "E09",
+        "source_item": "EMT 學科第 2 題",
+        "round": "279T",
+        "options_by": "site"
+      }
+    },
+    {
+      "id": "EMT-279-03",
+      "type": "multiple_choice",
+      "category": "emt_cpr",
+      "category_name": "心肺復甦與電擊去顫",
+      "question": "依消防署 114 年版教材，為 1 歲至青春期兒童施行心肺復甦術時，胸部按壓深度應為多少？",
+      "options": [
+        "約 3 公分或胸前後徑五分之一",
+        "約 5 公分或胸前後徑三分之一",
+        "約 4 公分或胸前後徑四分之一",
+        "約 7 公分或胸前後徑二分之一"
+      ],
+      "answer": 1,
+      "explanation": "消防署 114 年《救護技術員教科書》電子書第 125 頁（表 5-1）：1 歲至青春期兒童胸部按壓深度為「約 5 公分或至少胸部前後徑的三分之一」（嬰兒為約 4 公分或至少胸部前後徑三分之一）。原 279T 回憶文誤記為四分之一至二分之一，已依現行教材校準。選項是站方依考點自編的。",
+      "exam_tag": "【279T】",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 125 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page125.html",
+      "source_kind": "textbook",
+      "review": "textbook114",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點（279T）",
+        "source_id": "E09",
+        "source_item": "EMT 學科第 3 題",
+        "round": "279T",
+        "options_by": "site"
+      },
+      "revised": "279T 回憶文記為「胸廓前後徑 1/4 至 1/2」，已依消防署 114 年版教材第 125 頁表 5-1 校準為「約 5 公分或至少胸部前後徑的三分之一」。"
+    },
+    {
+      "id": "EMT-279-04",
+      "type": "multiple_choice",
+      "category": "emt_anatomy",
+      "category_name": "人體解剖與生命徵象",
+      "question": "依消防署 114 年版教材，傷病患格拉斯哥昏迷指數總分達下列何種範圍即稱為「意識昏迷」？",
+      "options": [
+        "6 分以下含 6 分",
+        "10 分以下含 10 分",
+        "8 分以下含 8 分",
+        "12 分以下含 12 分"
+      ],
+      "answer": 2,
+      "explanation": "消防署 114 年《救護技術員教科書》電子書第 54 頁：昏迷指數最低 3 分、滿分 15 分，≦ 8 分（即 8 分以下含 8 分）稱為意識昏迷（重度頭部外傷為 3～8 分）。原 279T 回憶文記為 < 8 分，已依教材原文校準為 ≦ 8 分。選項是站方依考點自編的。",
+      "exam_tag": "【279T】",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 54 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page54.html",
+      "source_kind": "textbook",
+      "review": "textbook114",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點（279T）",
+        "source_id": "E09",
+        "source_item": "EMT 學科第 5 題",
+        "round": "279T",
+        "options_by": "site"
+      },
+      "revised": "279T 回憶文記為「GCS < 8」，已依消防署 114 年版教材第 54 頁原文校準為「≦ 8 分（8 分以下含 8 分）」。"
+    },
+    {
+      "id": "EMT-279-05",
+      "type": "multiple_choice",
+      "category": "emt_trauma",
+      "category_name": "創傷處置與搬運",
+      "question": "胸部穿刺傷造成開放性氣胸時，現場使用不透氣敷料覆蓋傷口應如何固定？",
+      "options": [
+        "貼一邊留三邊",
+        "貼兩邊留兩邊",
+        "四邊完全貼緊",
+        "貼三邊留一邊"
+      ],
+      "answer": 3,
+      "explanation": "消防署 114 年《救護技術員教科書》電子書第 282 頁：發現開放性氣胸時，應使用不透氣敷料進行「貼三邊留一邊」之單向閥處置（或使用具導氣孔之商品化胸封貼片），避免演變為張力性氣胸。選項是站方依考點自編的。",
+      "exam_tag": "【279T】",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 282 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page282.html",
+      "source_kind": "textbook",
+      "review": "textbook114",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點（279T）",
+        "source_id": "E09",
+        "source_item": "EMT 學科第 6 題",
+        "round": "279T",
+        "options_by": "site"
+      }
+    },
+    {
+      "id": "EMT-279-06",
+      "type": "multiple_choice",
+      "category": "emt_laws",
+      "category_name": "緊急醫療救護法規",
+      "question": "救護技術員無故洩漏因業務知悉或持有的他人秘密，依《緊急醫療救護法》第 35 條及第 45 條的罰則為何？",
+      "options": [
+        "處新臺幣一萬元以上五萬元以下罰鍰",
+        "處新臺幣六萬元以上三十萬元以下罰鍰",
+        "處新臺幣五千元以上二萬元以下罰鍰",
+        "處新臺幣十萬元以上五十萬元以下罰鍰"
+      ],
+      "answer": 0,
+      "explanation": "《緊急醫療救護法》第35條規定救護人員因業務知悉或持有他人秘密不得無故洩漏；違反者依第45條處新臺幣一萬元以上五萬元以下罰鍰（亦見消防署 114 年版教材第 20–21、31 頁）。",
+      "exam_tag": "【279T】",
+      "source": "緊急醫療救護法 第45條",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020045&flno=45",
+      "source_kind": "law",
+      "review": "law",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點（279T）",
+        "source_id": "E09",
+        "source_item": "EMT 學科第 7 題",
+        "round": "279T",
+        "options_by": "site"
+      }
+    },
+    {
+      "id": "EMT-279-07",
+      "type": "multiple_choice",
+      "category": "emt_medical",
+      "category_name": "內科與環境急症",
+      "question": "臺灣六大常見毒蛇中，下列哪一組蛇種皆屬於「神經性蛇毒」？",
+      "options": [
+        "百步蛇與龜殼花",
+        "雨傘節與眼鏡蛇",
+        "龜殼花與青竹絲",
+        "百步蛇與鎖鏈蛇"
+      ],
+      "answer": 1,
+      "explanation": "消防署 114 年《救護技術員教科書》電子書第 367 頁：百步蛇、龜殼花與赤尾青竹絲屬出血性蛇毒；雨傘節及眼鏡蛇（飯匙倩）屬「神經性蛇毒」；鎖鏈蛇屬出血性為主並含神經性之混合毒性。選項是站方依考點自編的。",
+      "exam_tag": "【279T】",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 367 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page367.html",
+      "source_kind": "textbook",
+      "review": "textbook114",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點（279T）",
+        "source_id": "E09",
+        "source_item": "EMT 學科第 11 題",
+        "round": "279T",
+        "options_by": "site"
+      }
+    },
+    {
+      "id": "EMT-279-08",
+      "type": "multiple_choice",
+      "category": "emt_medical",
+      "category_name": "內科與環境急症",
+      "question": "懷孕後期孕婦發生到院前心跳停止時，除施行心肺復甦術外，現場人力充足應將其腹部如何處置？",
+      "options": [
+        "向右側推移減壓主動脈",
+        "向上方托高助橫膈上升",
+        "向左側推移免壓腔靜脈",
+        "向下方按壓促胎兒娩出"
+      ],
+      "answer": 2,
+      "explanation": "消防署 114 年《救護技術員教科書》電子書第 300–301 頁：懷孕後期孕婦發生到院前心跳停止，除進行心肺復甦術外，人力充足時應指派一人徒手將平躺孕婦之腹部「向左側推移」，避免子宮壓迫下腔靜脈影響下肢血液回流心臟。選項是站方依考點自編的。",
+      "exam_tag": "【279T】",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 300 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page300.html",
+      "source_kind": "textbook",
+      "review": "textbook114",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點（279T）",
+        "source_id": "E09",
+        "source_item": "EMT 學科第 12 題",
+        "round": "279T",
+        "options_by": "site"
+      }
+    },
+    {
+      "id": "EMT-279-09",
+      "type": "multiple_choice",
+      "category": "emt_trauma",
+      "category_name": "創傷處置與搬運",
+      "question": "傷患頭戴安全帽無法使用肩部頸椎減移，或脫除安全帽後由副手將頭部移回正中軸線時，應採哪一種頸椎減移法？",
+      "options": [
+        "肩部頸椎減移",
+        "雙膝頸椎減移",
+        "頭肩頸椎減移",
+        "頭部頸椎減移"
+      ],
+      "answer": 3,
+      "explanation": "消防署 114 年《救護技術員教科書》電子書第 152 頁及第 159 頁：「頭部頸椎減移」適用於病人頭部與身體未成一直線或頭戴安全帽無法使用肩部頸椎減移之暫時性處置，亦用於脫除安全帽後由副手將頭部移回正中軸線（脫帽過程中主手則以胸骨脊椎或胸骨枕骨頸椎減移固定）。選項是站方依考點自編的。",
+      "exam_tag": "【279T】",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 152 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page152.html",
+      "source_kind": "textbook",
+      "review": "textbook114",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點（279T）",
+        "source_id": "E09",
+        "source_item": "EMT 學科第 13 題",
+        "round": "279T",
+        "options_by": "site"
+      }
+    },
+    {
+      "id": "EMT-279-10",
+      "type": "multiple_choice",
+      "category": "emt_laws",
+      "category_name": "緊急醫療救護法規",
+      "question": "依現行《救護技術員管理辦法》（民國 114 年 1 月 1 日施行）附表一，初級救護技術員訓練課程總時數是幾小時？",
+      "options": [
+        "56 小時",
+        "40 小時",
+        "60 小時",
+        "72 小時"
+      ],
+      "answer": 0,
+      "explanation": "《救護技術員管理辦法》附表一（113 年 5 月 15 日修正發布、114 年 1 月 1 日施行）：初級救護技術員訓練課程總時數為 56 小時（舊制 40 小時已廢止；亦見消防署 114 年教材第 21 頁）。",
+      "exam_tag": "【279T】",
+      "source": "救護技術員管理辦法 第4條（附表一）",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020141&flno=4",
+      "source_kind": "law",
+      "review": "law",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點（279T）",
+        "source_id": "E09",
+        "source_item": "EMT 學科第 15 題",
+        "round": "279T",
+        "options_by": "site"
+      }
+    },
+    {
+      "id": "EMT-279-12",
+      "type": "multiple_choice",
+      "category": "emt_anatomy",
+      "category_name": "人體解剖與生命徵象",
+      "question": "依人體中樞神經解剖構造，下列哪一個部位不屬於「腦幹」的組成部分？",
+      "options": [
+        "中腦",
+        "橋腦",
+        "小腦",
+        "延腦"
+      ],
+      "answer": 2,
+      "explanation": "消防署 114 年《救護技術員教科書》電子書第 40 頁：成年人的腦分為大腦、小腦、間腦、中腦、橋腦和延腦六個區域，其中「中腦、橋腦和延腦」三個區域合稱為腦幹，不含小腦。選項是站方依考點自編的。",
+      "exam_tag": "【279T】",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 40 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page40.html",
+      "source_kind": "textbook",
+      "review": "textbook114",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點（279T）",
+        "source_id": "E09",
+        "source_item": "EMT 學科第 18 題",
+        "round": "279T",
+        "options_by": "site"
+      }
+    },
+    {
+      "id": "EMT-279-13",
+      "type": "multiple_choice",
+      "category": "emt_medical",
+      "category_name": "內科與環境急症",
+      "question": "依消防署 114 年版教材，下列哪一類族群未被明列為容易出現「非典型缺血性胸痛」之常見對象？",
+      "options": [
+        "高齡老年病人",
+        "女性成年病人",
+        "糖尿病史病人",
+        "一般洗腎病人"
+      ],
+      "answer": 3,
+      "explanation": "消防署 114 年《救護技術員教科書》電子書第 233 頁（胸痛的評估）：「但老年人、糖尿病病人及婦女也可能沒有典型之胸痛症狀，僅表現出含糊的不適，如呼吸困難或消化不良等」，未將洗腎病人列入該句三大族群。選項是站方依考點自編的。",
+      "exam_tag": "【279T】",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 233 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page233.html",
+      "source_kind": "textbook",
+      "review": "textbook114",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點（279T）",
+        "source_id": "E09",
+        "source_item": "EMT 學科第 22 題",
+        "round": "279T",
+        "options_by": "site"
+      }
+    },
+    {
+      "id": "EMT-279-14",
+      "type": "multiple_choice",
+      "category": "emt_medical",
+      "category_name": "內科與環境急症",
+      "question": "到院前評估疑似大血管阻塞腦中風的 G-FAST 指標中，不包含下列哪一項檢查？",
+      "options": [
+        "量測指尖血糖",
+        "觀察眼球偏向",
+        "確認嘴角對稱",
+        "測試雙臂平舉"
+      ],
+      "answer": 0,
+      "explanation": "消防署 114 年《救護技術員教科書》電子書第 188 頁及第 225 頁：G-FAST 為辛辛那提到院前腦中風指標（嘴角歪斜、雙臂平舉、言語不清）加上眼球偏向測試及記錄最後正常時間，不包含量測血糖（血糖屬輔助檢查項目）。選項是站方依考點自編的。",
+      "exam_tag": "【279T】",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 188 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page188.html",
+      "source_kind": "textbook",
+      "review": "textbook114",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點（279T）",
+        "source_id": "E09",
+        "source_item": "EMT 學科第 23 題",
+        "round": "279T",
+        "options_by": "site"
+      }
+    },
+    {
+      "id": "EMT-279-15",
+      "type": "multiple_choice",
+      "category": "emt_anatomy",
+      "category_name": "人體解剖與生命徵象",
+      "question": "依消防署 114 年版教材，非外傷初級評估的循環步驟中，下列何者不屬於「評估周邊循環」的三項內容？",
+      "options": [
+        "目視膚色蒼白發紺",
+        "檢查二側橈動脈搏",
+        "觸摸末端肢體濕冷",
+        "確認微血管充填時"
+      ],
+      "answer": 1,
+      "explanation": "消防署 114 年《救護技術員教科書》電子書第 199 頁：評估循環包含「檢查二側橈動脈搏」以及「評估周邊循環」兩部分，其中周邊循環明確定義為三項：目視膚色是否蒼白／發紺、觸摸末端肢體是否濕冷、檢查微血管充填時間是否大於 2 秒。選項是站方依考點自編的。",
+      "exam_tag": "【279T】",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 199 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page199.html",
+      "source_kind": "textbook",
+      "review": "textbook114",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點（279T）",
+        "source_id": "E09",
+        "source_item": "EMT 學科第 24 題",
+        "round": "279T",
+        "options_by": "site"
+      }
+    },
+    {
+      "id": "EMT-279-16",
+      "type": "multiple_choice",
+      "category": "emt_anatomy",
+      "category_name": "人體解剖與生命徵象",
+      "question": "評估傷病患雙側瞳孔大小時，兩眼瞳孔直徑相差達多少以上即判定為「瞳孔不等大」？",
+      "options": [
+        "0.2 毫米以上",
+        "0.5 毫米以上",
+        "1 毫米以上",
+        "3 毫米以上"
+      ],
+      "answer": 2,
+      "explanation": "消防署 114 年《救護技術員教科書》電子書第 60 頁：兩眼瞳孔大小相差 1 mm（1 毫米）以上時即為瞳孔不等大，可能代表嚴重眼疾或顱內病變（如腦出血、顱內壓上升）。選項是站方依考點自編的。",
+      "exam_tag": "【279T】",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 60 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page60.html",
+      "source_kind": "textbook",
+      "review": "textbook114",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點（279T）",
+        "source_id": "E09",
+        "source_item": "EMT 學科第 26 題",
+        "round": "279T",
+        "options_by": "site"
+      }
+    },
+    {
+      "id": "EMT-279-17",
+      "type": "multiple_choice",
+      "category": "emt_laws",
+      "category_name": "緊急醫療救護法規",
+      "question": "依消防署 114 年版教材，救護技術員執行勤務時最常見的職業傷害類型為何？",
+      "options": [
+        "針扎血體暴露",
+        "現場暴力攻擊",
+        "交通事故撞擊",
+        "肌肉骨骼傷害"
+      ],
+      "answer": 3,
+      "explanation": "消防署 114 年《救護技術員教科書》電子書第 69 頁：工作相關肌肉骨骼疾病（傷害）是救護技術員最常見的職業傷害（調查顯示扭傷與拉傷占所有 EMS 人員職業傷害的 67%，其中 43% 涉及背部受傷）。選項是站方依考點自編的。",
+      "exam_tag": "【279T】",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 69 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page69.html",
+      "source_kind": "textbook",
+      "review": "textbook114",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點（279T）",
+        "source_id": "E09",
+        "source_item": "EMT 學科第 28 題",
+        "round": "279T",
+        "options_by": "site"
+      }
+    },
+    {
+      "id": "EMT-279-18",
+      "type": "multiple_choice",
+      "category": "emt_medical",
+      "category_name": "內科與環境急症",
+      "question": "針對燒燙傷傷患之到院前現場處置，下列哪一項做法正確？",
+      "options": [
+        "移除衣物但不撕黏著皮膚者",
+        "用乾淨針頭刺破水泡助散熱",
+        "塗抹藥膏或牙膏隔絕空氣",
+        "直接用冰塊敷貼傷口降溫"
+      ],
+      "answer": 0,
+      "explanation": "消防署 114 年《救護技術員教科書》電子書第 267 頁：燒燙傷處置應終止熱源並移除燒灼衣物，但「切勿撕開黏著在皮膚上之衣物」，亦不可刺破水泡、塗抹偏方或直接冰敷造成組織凍傷。選項是站方依考點自編的。",
+      "exam_tag": "【279T】",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 267 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page267.html",
+      "source_kind": "textbook",
+      "review": "textbook114",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點（279T）",
+        "source_id": "E09",
+        "source_item": "EMT 學科第 32 題",
+        "round": "279T",
+        "options_by": "site"
+      }
+    },
+    {
+      "id": "EMT-279-19",
+      "type": "multiple_choice",
+      "category": "emt_mci",
+      "category_name": "大量傷病患與檢傷",
+      "question": "依消防署 114 年版教材對 START 檢傷法的定義，不能走動的傷患出現下列哪一項數值即歸為重傷（紅色）？",
+      "options": [
+        "呼吸達二十次或充填達一秒",
+        "呼吸逾三十次或充填達兩秒",
+        "呼吸達十五次或充填達半秒",
+        "呼吸達二十五次或充填一秒"
+      ],
+      "answer": 1,
+      "explanation": "消防署 114 年《救護技術員教科書》電子書第 426 頁原文：START 系統依能否行走、有無呼吸及呼吸速率是否「每分鐘大於 30 次」、橈動脈搏是否摸得到或微血管充填時間是否「大於等於 2 秒」（特別留意含等號），以及能否遵從簡單指令來分類。選項是站方依考點自編的。",
+      "exam_tag": "【279T】",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 426 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page426.html",
+      "source_kind": "textbook",
+      "review": "textbook114",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點（279T）",
+        "source_id": "E09",
+        "source_item": "EMT 學科第 33 題",
+        "round": "279T",
+        "options_by": "site"
+      }
+    },
+    {
+      "id": "EMT-279-20",
+      "type": "multiple_choice",
+      "category": "emt_anatomy",
+      "category_name": "人體解剖與生命徵象",
+      "question": "非外傷病史詢問口訣「主訴、之前、吃、過、藥、敏、感」中，其中的「吃」代表詢問哪一項資訊？",
+      "options": [
+        "平日三餐飲食習慣",
+        "過去食物中毒紀錄",
+        "最近一次進食時間",
+        "近日飲酒抽菸頻率"
+      ],
+      "answer": 2,
+      "explanation": "消防署 114 年《救護技術員教科書》電子書第 201 頁：病史詢問口訣「之前、吃、過、藥、敏、感」中，「吃」指的是「最近一次進食（用餐）時間」，並非詢問吃過什麼料理。選項是站方依考點自編的。",
+      "exam_tag": "【279T】",
+      "source": "消防署《救護技術員教科書》114 年版，電子書第 201 頁",
+      "source_url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page201.html",
+      "source_kind": "textbook",
+      "review": "textbook114",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點（279T）",
+        "source_id": "E09",
+        "source_item": "EMT 學科第 35 題",
+        "round": "279T",
+        "options_by": "site"
       }
     }
   ],

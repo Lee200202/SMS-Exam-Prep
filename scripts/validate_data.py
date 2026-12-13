@@ -117,8 +117,8 @@ def main():
     check_bank("新訓", recruit, {"regulations", "rights", "management", "volunteer", "shooting"}, law_names)
     check_bank("EMT", emt, None, law_names)
     check_bank("EMT 自編練習", practice, None, law_names)
-    if len(practice["questions"]) != 67:
-        errors.append("EMT 自編練習應有 67 題")
+    if len(practice["questions"]) != 63:
+        errors.append("EMT 自編練習應有 63 題")
     if set(q["id"] for q in emt["questions"]) & set(q["id"] for q in practice["questions"]):
         errors.append("EMT 回憶考點與自編練習題號重複")
     if any(q.get("provenance", {}).get("class") != "site_authored" for q in practice["questions"]):

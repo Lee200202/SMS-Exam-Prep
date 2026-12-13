@@ -11,13 +11,13 @@
 import re
 
 RECRUIT_GROUPS = [
-    ("tier1_exam", "一、歷屆替代役考古題（203T–278T）"),
+    ("tier1_exam", "一、歷屆替代役考古題（203T–279T）"),
     ("tier2_205t", "二、205T A 卷來源題（Word 檔）"),
     ("tier3_other", "三、其他網路題庫來源"),
 ]
 
 EMT_GROUPS = [
-    ("emt_tier1_exam", "一、歷屆替代役 EMT-1 考古題（255T–277T）"),
+    ("emt_tier1_exam", "一、歷屆替代役 EMT-1 考古題（255T–279T）"),
     ("emt_tier2_2022", "二、2022 年 EMT-1 筆試考古題"),
     ("emt_tier3_other", "三、其他網路考點補充"),
 ]
@@ -29,6 +29,8 @@ def _first_int(text):
 
 
 def _recruit_id_rank(qid):
+    if qid.startswith(("TF-279-", "MC-279-")):
+        return (4, _first_int(qid))
     if qid.startswith(("TF-278-", "MC-278-")):
         return (3, _first_int(qid))
     if qid.startswith(("TF-257-", "MC-257-", "MC-255-", "MC-219-")):

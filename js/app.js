@@ -579,6 +579,7 @@
     if (q.provenance === 'recalled') {
       const emtSrcMap = {
         R04: '替代役新訓基本知識考古題（Scribd 846175658）',
+        E09: 'Dcard 279T 經驗分享文章',
         E08: 'Dcard 277T 心得文章',
         E06: 'Dcard 258T 考題更新文章',
         E03: 'Dcard 260T 重點整理文章',
@@ -589,6 +590,7 @@
     }
     if (q.fromSource) {
       const recSrcMap = {
+        E09: 'Dcard 279T 經驗分享文章',
         R05: '278T 期末抽考題庫',
         R04: '替代役新訓基本知識考古題（Scribd 846175658）',
         P07: 'PTT SMSlife 219T 回憶文',
@@ -640,7 +642,7 @@
         <a class="btn btn-primary btn-lg" href="#emt">開始 EMT-1 測驗</a>
       </div>
       <p class="small muted" id="home-stats">新訓學科 ${r.questions.length} 題（是非 ${tf}、選擇 ${r.questions.length - tf}）・EMT-1 有來源題 ${e.questions.filter(q => q.provenance !== 'site_authored').length} 題（回憶考點 ${e.questions.filter(q => q.provenance === 'recalled').length}、2022 年考古題文件 ${e.questions.filter(q => q.provenance === 'uploaded').length}）、自編練習 ${e.questions.filter(q => q.provenance === 'site_authored').length} 題・資料整理日 ${esc(state.meta.updatedAt)}</p>
-      <p class="small muted" id="home-origin">模擬考只出指定來源的題目：新訓 ${r.verified.length} 題（歷屆考古題或 205T A 卷來源文件，並已對照現行法條）、EMT-1 ${e.verified.length} 題（歷屆 255T–277T 回憶考點與 2022 年考古題文件）。自編題須在練習時自行勾選。</p>
+      <p class="small muted" id="home-origin">模擬考只出指定來源的題目：新訓 ${r.verified.length} 題（歷屆考古題或 205T A 卷來源文件，並已對照現行法條）、EMT-1 ${e.verified.length} 題（歷屆 255T–279T 回憶考點與 2022 年考古題文件）。自編題須在練習時自行勾選。</p>
     </section>
     <div class="stack">
       ${resumeBanner(r)}${resumeBanner(e)}
@@ -677,7 +679,7 @@
         <div class="pdf-grid">
           ${pdfCard('recruit', '新訓歷屆來源題', '歷屆考古題 → 205T A 卷 → 其他網路來源')}
           ${pdfCard('recruitPractice', '新訓自編概念練習', '站方自編練習題')}
-          ${pdfCard('emt', 'EMT-1 來源題', '255T–277T 考古題 → 2022 試卷 → 其他考點')}
+          ${pdfCard('emt', 'EMT-1 來源題', '255T–279T 考古題 → 2022 試卷 → 其他考點')}
           ${pdfCard('emtPractice', 'EMT-1 自編概念練習', '教材概念練習題')}
         </div>
         <div class="row" style="margin-top:16px">${pdfLink('checklist')}</div>
@@ -687,7 +689,7 @@
         <div class="details-body read">
           <p>「有沒有考過」和「答案對不對」是分開標示的。</p>
           <p>新訓題庫對照的是〈成功嶺新訓考古題〉彙編（增補至 257T）。每一題會標示「彙編原題」「彙編題，已依現行法改寫」或「站方自編，非考古題」；彙編是役男整理的民間資料，不是考試單位的原卷。答案另外對照全國法規資料庫的現行條文。</p>
-          <p>EMT-1 來源題包含歷屆 255T–277T 考生回憶考點（題幹由本站重寫、多數選項由本站補寫）與〈2022 EMT-1 筆試考古題〉文件，均已對照消防署 114 年版教材與現行法規核實。另有 ${e.questions.filter((q) => q.provenance === 'site_authored').length} 題站方自編教材練習題，已排除與來源題重複題目，獨立放在自編練習區，模擬考預設不出題。</p>
+          <p>EMT-1 來源題包含歷屆 255T–279T 考生回憶考點（題幹由本站重寫、多數選項由本站補寫）與〈2022 EMT-1 筆試考古題〉文件，均已對照消防署 114 年版教材與現行法規核實。另有 ${e.questions.filter((q) => q.provenance === 'site_authored').length} 題站方自編教材練習題，已排除與來源題重複題目，獨立放在自編練習區，模擬考預設不出題。</p>
           <p>所有選擇題均已統一為 4 個選項；醫學與急救處置仍請以訓練單位現行實務教學為準，不適合作為現場急救的依據。</p>
           <p>用品清單、成績配分與薪給等內容屬於歷屆經驗，實際以徵集令、當梯次營區通知與主管機關公告為準。</p>
         </div>
@@ -707,7 +709,7 @@
     const others = bank.pool.length - bank.verified.length - authored;
     const scope = cfg.id === 'recruit'
       ? `只從歷屆來源（民間彙編及 205T A 卷來源文件）收錄、而且答案已對照現行法條的 ${bank.verified.length} 題出題。205T 來源文件未附答案。`
-      : `從 ${bank.verified.length} 題出題：歷屆 255T–277T 考生回憶考點，以及〈2022 EMT-1 筆試考古題〉文件。`;
+      : `從 ${bank.verified.length} 題出題：歷屆 255T–279T 考生回憶考點，以及〈2022 EMT-1 筆試考古題〉文件。`;
     return `
     <div class="stack">
       ${resumeBanner(bank)}

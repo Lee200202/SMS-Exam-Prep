@@ -4,32 +4,6 @@
   "source_notice": "96 題由 AI 依舊教材編寫，尚未逐題核對 114 年版教材；不是考古題，答案與選項須再複核。",
   "questions": [
     {
-      "id": "EMT-LAW-01",
-      "type": "multiple_choice",
-      "category": "emt_laws",
-      "category_name": "緊急醫療救護法規與倫理",
-      "question": "依現行《救護技術員管理辦法》（民國 114 年 1 月 1 日施行）附表一，初級救護技術員訓練課程的總時數是幾小時？",
-      "options": [
-        "24 小時",
-        "40 小時",
-        "48 小時",
-        "56 小時"
-      ],
-      "answer": 3,
-      "explanation": "《救護技術員管理辦法》第3條：各級救護技術員之訓練課程模組別、科目別、內容及時數如附表一至附表三。附表一「初級救護技術員訓練課程基準」共七個模組，總時數 56 小時。修正前為 40 小時，舊教材與歷屆考古題多以 40 小時作答。",
-      "source": "救護技術員管理辦法 第3條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020141&flno=3",
-      "reviewed_at": "2026-10-04",
-      "revised": "原考古題答案為 40 小時（修正前規定），已依現行附表一改為 56 小時。",
-      "source_kind": "law",
-      "review": "law",
-      "confidence": "高",
-      "provenance": {
-        "class": "site_authored",
-        "label": "站方自編，無考古題來源"
-      }
-    },
-    {
       "id": "EMT-LAW-02",
       "type": "multiple_choice",
       "category": "emt_laws",
@@ -97,32 +71,6 @@
       "source": "緊急醫療救護法 第14-2條",
       "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020045&flno=14-2",
       "reviewed_at": "2026-10-04",
-      "source_kind": "law",
-      "review": "law",
-      "confidence": "高",
-      "provenance": {
-        "class": "site_authored",
-        "label": "站方自編，無考古題來源"
-      }
-    },
-    {
-      "id": "EMT-LAW-07",
-      "type": "multiple_choice",
-      "category": "emt_laws",
-      "category_name": "緊急醫療救護法規與倫理",
-      "question": "救護技術員無故洩漏因業務知悉或持有的他人秘密，依《緊急醫療救護法》第35條及第45條的罰則為何？",
-      "options": [
-        "處新臺幣五千元以上二萬五千元以下罰鍰",
-        "處新臺幣一萬元以上五萬元以下罰鍰",
-        "處新臺幣二萬元以上十萬元以下罰鍰",
-        "處新臺幣六萬元以上三十萬元以下罰鍰"
-      ],
-      "answer": 1,
-      "explanation": "《緊急醫療救護法》第35條：救護技術員及其他參與緊急醫療救護業務之機關（構）所屬人員，因業務而知悉或持有他人之秘密，不得無故洩漏。違反者依第45條第3款處新臺幣一萬元以上五萬元以下罰鍰。",
-      "source": "緊急醫療救護法 第35條",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020045&flno=35",
-      "reviewed_at": "2026-10-04",
-      "revised": "原考古題答案為二萬元以上十萬元以下，且引用第37、44條；依現行第35、45條應為一萬元以上五萬元以下。",
       "source_kind": "law",
       "review": "law",
       "confidence": "高",
@@ -992,32 +940,6 @@
       "verified": true
     },
     {
-      "id": "EMT-TRM-05",
-      "type": "multiple_choice",
-      "category": "emt_trauma",
-      "category_name": "創傷評估止血固定",
-      "question": "胸部穿刺傷造成開放性氣胸時，敷料應如何固定？",
-      "options": [
-        "三邊貼緊，留一邊不貼",
-        "只貼一邊，其餘不貼",
-        "兩邊貼緊，留兩邊不貼",
-        "四邊貼緊，完全密封"
-      ],
-      "answer": 0,
-      "explanation": "開放性氣胸會隨呼吸吸入空氣進入胸膜腔。現場應使用不透氣敷料製作「三邊封閉單向閥」：吸氣時敷料貼緊阻止外界空氣吸入；呼氣時開放的一邊可讓胸膜腔內多餘氣體逸出，防止演變為致命的張力性氣胸。",
-      "source": "消防署初級救護技術員訓練教材 - 胸部創傷處置",
-      "source_url": "http://ebook.nfa.gov.tw/1080503/",
-      "reviewed_at": "2026-10-04",
-      "review": "textbook",
-      "source_kind": "textbook",
-      "confidence": "中",
-      "provenance": {
-        "class": "site_authored",
-        "label": "站方自編，無考古題來源"
-      },
-      "verified": true
-    },
-    {
       "id": "EMT-TRM-06",
       "type": "multiple_choice",
       "category": "emt_trauma",
@@ -1578,32 +1500,6 @@
       "answer": 3,
       "explanation": "暢通呼吸道後立刻恢復自主呼吸，代表氣道可逆且急需維持，直接跳過後續評估，立即判定為「紅色（第一優先/極重傷）」，優先搶救運送！",
       "source": "消防署初級救護技術員訓練教材 - START評估流程圖",
-      "source_url": "http://ebook.nfa.gov.tw/1080503/",
-      "reviewed_at": "2026-10-04",
-      "review": "textbook",
-      "source_kind": "textbook",
-      "confidence": "中",
-      "provenance": {
-        "class": "site_authored",
-        "label": "站方自編，無考古題來源"
-      },
-      "verified": true
-    },
-    {
-      "id": "EMT-MCI-04",
-      "type": "multiple_choice",
-      "category": "emt_mci",
-      "category_name": "大量傷病患檢傷搬運",
-      "question": "START 檢傷分類中，不能走動的傷患呼吸速率每分鐘超過幾次，就直接歸為紅色？",
-      "options": [
-        "10 次",
-        "20 次",
-        "30 次",
-        "40 次"
-      ],
-      "answer": 2,
-      "explanation": "START 檢傷口訣「RPM」（Respiration 呼吸、Perfusion 灌流、Mental 意識）。呼吸速率 ＞ 30 次/分（或 ＜ 10 次/分）代表嚴重呼吸衰竭或換氣過度，直接判定為「紅色」。",
-      "source": "消防署初級救護技術員訓練教材 - START呼吸指標",
       "source_url": "http://ebook.nfa.gov.tw/1080503/",
       "reviewed_at": "2026-10-04",
       "review": "textbook",

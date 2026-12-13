@@ -2,9 +2,9 @@
   "version": "2026.10",
   "updatedAt": "2026-10-04",
   "stats": {
-    "total": 248,
+    "total": 249,
     "true_false": 135,
-    "multiple_choice": 113
+    "multiple_choice": 114
   },
   "questions": [
     {
@@ -124,7 +124,7 @@
       "question": "替代役實施條例所稱服勤單位，係指替代役男服勤單位中央各該主管機關。",
       "answer": "X",
       "explanation": "《替代役實施條例施行細則》第2條：本條例所稱需用機關，指一般替代役役男服勤單位之中央各該主管機關；所稱服勤單位，指一般替代役役男擔任輔助勤務處所之管理單位；所稱用人單位，指經主管機關認可之從事科技、產業研究發展或技術工作之政府機關、公立研究機關（構）、大學校院、行政法人或財團法人研究機構及民間產業機構。",
-      "exam_tag": "［227T考］【215T考】【219T考】",
+      "exam_tag": "［227T考］【215T考】【219T考】【279T】",
       "source": "替代役實施條例施行細則 第2條",
       "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040018&flno=2",
       "source_kind": "law",
@@ -136,7 +136,10 @@
         "label": "彙編逐字收錄",
         "source_id": "R01",
         "source_item": "是非 7",
-        "tags": "［227T考］【215T考】【219T考】【247T考】【257T考】"
+        "tags": "［227T考］【215T考】【219T考】【247T考】【257T考】",
+        "also": [
+          "279T 期末測驗第 10 題"
+        ]
       }
     },
     {
@@ -595,7 +598,7 @@
       "question": "替代役男於一般保險有效期間受傷，而於退役後鑑定傷殘等級者，仍得辦理一般保險保險給付。",
       "answer": "O",
       "explanation": "《替代役役男保險及醫療實施辦法》第9條：替代役役男於一般保險有效期間受傷而於退役後鑑定身心障礙等級者，仍應依前項規定辦理一般保險保險給付。",
-      "exam_tag": "【219T考】【247T考】【257T考】",
+      "exam_tag": "【219T考】【247T考】【257T考】【279T】",
       "source": "替代役役男保險及醫療實施辦法 第9條",
       "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040027&flno=9",
       "source_kind": "law",
@@ -607,7 +610,10 @@
         "label": "彙編收錄，依現行法規改寫",
         "source_id": "R01",
         "source_item": "是非 42",
-        "tags": "【247T考】【257T考】"
+        "tags": "【247T考】【257T考】",
+        "also": [
+          "279T 期末測驗第 1 題"
+        ]
       }
     },
     {
@@ -786,8 +792,8 @@
       "category": "management",
       "question": "未經請假擅離服勤、訓練或指定住宿場所四小時以上，未達一日，施以記過，並得罰勤。",
       "answer": "O",
-      "explanation": "《替代役役男獎懲辦法》第11條：替代役役男有下列情形之一者，得予記過；必要時，得併予罰勤或禁足：十三、未經准假，擅離服勤、訓練或指定住宿場所四小時以上，未達一日。",
-      "exam_tag": "【215T考】【219T考】【247T考】",
+      "explanation": "《替代役役男獎懲辦法》第11條：替代役役男有下列情形之一者，得予記過；必要時，得併予罰勤或禁足：十三、未經准假，擅離服勤、訓練或指定住宿場所四小時以上，未達一日。（另依第10條第15款，未達4小時則得予以罰勤、禁足或申誡，非記過。）",
+      "exam_tag": "【215T考】【219T考】【247T考】【279T】",
       "source": "替代役役男獎懲辦法 第11條",
       "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040028&flno=11",
       "source_kind": "law",
@@ -799,7 +805,10 @@
         "label": "彙編逐字收錄",
         "source_id": "R01",
         "source_item": "是非 51",
-        "tags": "【215T考】【219T考】【247T考】【257T考】"
+        "tags": "【215T考】【219T考】【247T考】【257T考】",
+        "also": [
+          "279T 期末測驗第 3 題（反考未達 4 小時為 X）"
+        ]
       }
     },
     {
@@ -1560,7 +1569,7 @@
       "question": "志工服務年資滿1年，服務時數達150小時以上者，得向志願服務運用單位申請認證服務績效及發給志願服務績效證明書。",
       "answer": "O",
       "explanation": "正確。依《志願服務法》第17條授權訂定之《志願服務績效證明書發給作業規定》，志工服務年資滿 1 年且服務時數達 150 小時以上者，得向志願服務運用單位申請認證服務績效及發給志願服務績效證明書。",
-      "exam_tag": "【257T考選擇】",
+      "exam_tag": "【257T考選擇】【279T】",
       "source": "歷屆考古題（未能以法規查核）",
       "source_url": "",
       "reviewed_at": "2026-10-04",
@@ -1572,7 +1581,10 @@
         "label": "彙編逐字收錄",
         "source_id": "R01",
         "source_item": "選擇 105",
-        "tags": "【257T考選擇】"
+        "tags": "【257T考選擇】",
+        "also": [
+          "279T 期末測驗（Dcard B4 留言補充）"
+        ]
       },
       "verified": true
     },
@@ -1583,7 +1595,7 @@
       "question": "目前長照專線為1966。",
       "answer": "O",
       "explanation": "正確。衛生福利部長照服務專線現行仍為「1966」（長照 3.0 延續使用 1966 專線）。",
-      "exam_tag": "【257T考是非】",
+      "exam_tag": "【257T考是非】【279T】",
       "source": "歷屆考古題（未能以法規查核）",
       "source_url": "",
       "reviewed_at": "2026-10-04",
@@ -1595,7 +1607,10 @@
         "label": "彙編逐字收錄",
         "source_id": "R01",
         "source_item": "選擇 103",
-        "tags": "【257T考是非】"
+        "tags": "【257T考是非】",
+        "also": [
+          "279T 期末測驗第 12 題"
+        ]
       },
       "verified": true
     },
@@ -1625,7 +1640,7 @@
       "id": "TF-257-01",
       "type": "true_false",
       "category": "shooting",
-      "exam_tag": "【257T考】",
+      "exam_tag": "【257T考】【279T】",
       "question": "T65K2步槍避火罩具有減音、滅光、減少後座力之功用。",
       "answer": "X",
       "explanation": "依國軍步槍教範，T65K2步槍槍口避火罩主要功用僅為「減光」，並無顯著減音或減少後座力之設計。",
@@ -1640,7 +1655,10 @@
         "label": "彙編 247T/257T 實考整理",
         "source_id": "R01",
         "source_item": "257T 實考整理",
-        "tags": "【257T考】"
+        "tags": "【257T考】",
+        "also": [
+          "279T 期末測驗第 14 題"
+        ]
       },
       "verified": true
     },
@@ -1648,7 +1666,7 @@
       "id": "TF-257-02",
       "type": "true_false",
       "category": "shooting",
-      "exam_tag": "【257T考】",
+      "exam_tag": "【257T考】【279T】",
       "question": "T65K2步槍覘孔可分為前覘孔與後覘孔，前覘孔為射擊0至300公尺目標，後覘孔為射擊300至800公尺目標。",
       "answer": "O",
       "explanation": "正確。0-3覘孔為近距離（0-300公尺不含），3-8覘孔為中遠距離（300-800公尺）瞄準使用。（另依 253T／255T 役男上課筆記 Scribd 846175658 第 5、7 頁，部分梯次課堂曾口頭補充前覘孔為 100–300 公尺、後覘孔為 300–800 公尺。）",
@@ -1663,7 +1681,10 @@
         "label": "彙編 247T/257T 實考整理",
         "source_id": "R01",
         "source_item": "257T 實考整理",
-        "tags": "【257T考】"
+        "tags": "【257T考】",
+        "also": [
+          "279T 期末測驗第 15 題"
+        ]
       },
       "verified": true
     },
@@ -1671,7 +1692,7 @@
       "id": "TF-257-03",
       "type": "true_false",
       "category": "shooting",
-      "exam_tag": "【257T考】",
+      "exam_tag": "【257T考】【279T】",
       "question": "為求訓練迅速與方便，T65K2步槍可在草地或砂地上直接實施槍枝分解與結合。",
       "answer": "X",
       "explanation": "嚴禁在草地、砂地上實施槍枝分解與結合，以避免砂石塵土進入機匣磨損零件，並防細小機件遺失。",
@@ -1686,7 +1707,10 @@
         "label": "彙編 247T/257T 實考整理",
         "source_id": "R01",
         "source_item": "257T 實考整理",
-        "tags": "【257T考】"
+        "tags": "【257T考】",
+        "also": [
+          "279T 期末測驗第 16 題"
+        ]
       },
       "verified": true
     },
@@ -2217,7 +2241,7 @@
       "question": "替代役實施條例所稱需用機關，係指替代役男擔任輔助務處所之管理單位。",
       "answer": "X",
       "explanation": "《替代役實施條例施行細則》第2條：本條例所稱需用機關，指一般替代役役男服勤單位之中央各該主管機關；所稱服勤單位，指一般替代役役男擔任輔助勤務處所之管理單位；所稱用人單位，指經主管機關認可之從事科技、產業研究發展或技術工作之政府機關、公立研究機關（構）、大學校院、行政法人或財團法人研究機構及民間產業機構。",
-      "exam_tag": "【215T考】［227T考］【257T考】",
+      "exam_tag": "【215T考】［227T考］【257T考】【279T】",
       "source": "替代役實施條例施行細則 第2條",
       "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0040018&flno=2",
       "source_kind": "law",
@@ -2229,7 +2253,10 @@
         "label": "彙編收錄（用字微調）",
         "source_id": "R01",
         "source_item": "是非 6",
-        "tags": "【215T考】［227T考］【247T考】【257T考】【205T考】"
+        "tags": "【215T考】［227T考］【247T考】【257T考】【205T考】",
+        "also": [
+          "279T 期末測驗第 9 題"
+        ]
       },
       "exam_evidence": [
         {
@@ -2691,7 +2718,7 @@
       "question": "性霸凌：指透過語言、肢體或其他暴力，對於他人之性別特徵、性別特質、性傾向或性別認同進行貶抑、攻擊或威脅之行為。",
       "answer": "O",
       "explanation": "正確。依現行《性別平等教育法》第2條第3款第3目原文，性霸凌指透過語言、肢體或其他暴力，對於他人之性別特徵、性別特質、性傾向或性別認同進行貶抑、攻擊或威脅之行為且非屬性騷擾者。",
-      "exam_tag": "",
+      "exam_tag": "【279T】",
       "source": "歷屆考古題（未能以法規查核）",
       "source_url": "",
       "reviewed_at": "2026-10-04",
@@ -2703,7 +2730,10 @@
         "label": "彙編逐字收錄",
         "source_id": "R01",
         "source_item": "選擇 112",
-        "tags": ""
+        "tags": "",
+        "also": [
+          "279T 期末測驗第 5 題（選擇題）"
+        ]
       },
       "verified": true
     },
@@ -2872,7 +2902,7 @@
       "question": "小高依規定完成志工的「基礎及特殊」訓練後，志願服務運用單位得幫小高申請「志願服務紀錄冊」。",
       "answer": "O",
       "explanation": "正確。依《志願服務法》第12條及《志願服務證及服務紀錄冊管理辦法》規定，志工完成基礎訓練及特殊訓練後，由志願服務運用單位造冊向主管機關申請核發志願服務紀錄冊。",
-      "exam_tag": "",
+      "exam_tag": "【279T】",
       "source": "志願服務法 第12條",
       "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050131&flno=12",
       "reviewed_at": "2026-10-28",
@@ -2884,7 +2914,10 @@
         "label": "替代役線上考試系統題庫",
         "source_id": "E06",
         "source_item": "",
-        "fetched_at": "2026-10-28"
+        "fetched_at": "2026-10-28",
+        "also": [
+          "279T 期末測驗第 2 題"
+        ]
       },
       "verified": true
     },
@@ -3827,7 +3860,7 @@
       "id": "MC-DOC2-04",
       "type": "multiple_choice",
       "category": "management",
-      "exam_tag": "【203T/215T考】",
+      "exam_tag": "【203T/215T考】【279T】",
       "question": "替代役役男之管理幹部由何機關甄選，並於實施在職訓練合格後，負責擔任領導及考核工作？",
       "options": [
         "需用機關",
@@ -3848,7 +3881,10 @@
         "label": "彙編收錄，依現行法規改寫",
         "source_id": "R01",
         "source_item": "選擇 89",
-        "tags": "【215T考】【215T考】【219T考】［227T考］"
+        "tags": "【215T考】【215T考】【219T考】［227T考］",
+        "also": [
+          "279T 期末測驗第 11 題"
+        ]
       }
     },
     {
@@ -3968,7 +4004,7 @@
       "id": "MC-257-01",
       "type": "multiple_choice",
       "category": "shooting",
-      "exam_tag": "【257T考】",
+      "exam_tag": "【257T考】【279T】",
       "question": "實彈射擊實施時，槍械到達靶場後應由何人統一指揮下達驗槍程序？",
       "options": [
         "分隊長",
@@ -3989,7 +4025,10 @@
         "label": "彙編 247T/257T 實考整理",
         "source_id": "R01",
         "source_item": "257T 實考整理",
-        "tags": "【257T考】"
+        "tags": "【257T考】",
+        "also": [
+          "279T 期末測驗第 13 題"
+        ]
       },
       "verified": true
     },
@@ -3997,7 +4036,7 @@
       "id": "MC-255-02",
       "type": "multiple_choice",
       "category": "volunteer",
-      "exam_tag": "【247T考】【255T考】【277T考】",
+      "exam_tag": "【247T考】【255T考】【277T考】【279T】",
       "question": "志願服務紀錄冊應由下列何一單位指定專人登記志工服務時數與內容？",
       "options": [
         "服勤處所",
@@ -4018,14 +4057,17 @@
         "label": "247T／255T／277T 考古題補充（Scribd 846175658）",
         "source_id": "R04",
         "source_item": "第 3、7 頁：志願紀錄服務冊由哪個單位專人登記",
-        "tags": "【247T考】【255T考】【277T考】"
+        "tags": "【247T考】【255T考】【277T考】",
+        "also": [
+          "279T 期末測驗第 7 題"
+        ]
       }
     },
     {
       "id": "MC-257-02",
       "type": "multiple_choice",
       "category": "shooting",
-      "exam_tag": "【247T考】【255T考】【257T考】【277T考】【278T考】",
+      "exam_tag": "【247T考】【255T考】【257T考】【277T考】【278T考】【279T】",
       "question": "步槍「箱上瞄準」訓練測驗，10 分鐘內須完成幾個三角形？",
       "options": [
         "2 個",
@@ -4046,7 +4088,10 @@
         "label": "彙編 247T/257T 實考整理",
         "source_id": "R01",
         "source_item": "257T 實考整理",
-        "tags": "【257T考】"
+        "tags": "【257T考】",
+        "also": [
+          "279T 期末測驗第 17 題"
+        ]
       },
       "verified": true
     },
@@ -4454,7 +4499,7 @@
       "id": "MC-278-13",
       "type": "multiple_choice",
       "category": "volunteer",
-      "exam_tag": "【277T考】【278T考】",
+      "exam_tag": "【277T考】【278T考】【279T】",
       "question": "民國 115 年（2026 年）起，臺灣目前推動的長期照顧政策為何？",
       "options": [
         "長照 1.0",
@@ -4475,7 +4520,10 @@
         "label": "277T／278T 期末新考題（R05）",
         "source_id": "R05",
         "source_item": "278T 第 162 題／277T 期末新題",
-        "tags": "【277T考】【278T考】"
+        "tags": "【277T考】【278T考】",
+        "also": [
+          "279T 期末測驗第 6 題"
+        ]
       },
       "verified": true
     },
@@ -4483,7 +4531,7 @@
       "id": "MC-278-14",
       "type": "multiple_choice",
       "category": "volunteer",
-      "exam_tag": "【278T考】",
+      "exam_tag": "【278T考】【279T】",
       "question": "長照 3.0 擴大服務對象後，下列哪一類人員已納入主要申請對象？",
       "options": [
         "全年齡失智且失能者與急性後期整合照護對象",
@@ -4504,7 +4552,10 @@
         "label": "278T 期末抽考題庫（R05）",
         "source_id": "R05",
         "source_item": "278T 第 164 題",
-        "tags": "【278T考】"
+        "tags": "【278T考】",
+        "also": [
+          "279T 期末測驗第 4 題（長照申請資格）"
+        ]
       },
       "verified": true
     },
@@ -6485,6 +6536,33 @@
         "label": "站方自編，無考古題來源"
       },
       "verified": true
+    },
+    {
+      "id": "MC-279-01",
+      "type": "multiple_choice",
+      "category": "regulations",
+      "question": "我國替代役實施前提係在國防軍事無妨礙時，以下列何者為原則？",
+      "options": [
+        "不影響兵員補充",
+        "不降低兵員素質",
+        "不違背兵役公平",
+        "以上皆是"
+      ],
+      "answer": 3,
+      "explanation": "依現行《兵役法》第24條第1項：在國防軍事無妨礙時，以「不影響兵員補充、不降低兵員素質、不違背兵役公平」前提下，得實施替代役。故為（D）以上皆是。",
+      "exam_tag": "【279T】",
+      "source": "兵役法 第24條（Dcard 279T 期末測驗第 8 題）",
+      "source_url": "https://www.dcard.tw/f/military/p/262583773",
+      "source_kind": "other",
+      "review": "experience",
+      "verified": true,
+      "provenance": {
+        "class": "compiled_verbatim",
+        "label": "歷屆考古題（Dcard 279T）",
+        "source_id": "E09",
+        "source_item": "期末測驗第 8 題",
+        "round": "279T"
+      }
     }
   ]
 }

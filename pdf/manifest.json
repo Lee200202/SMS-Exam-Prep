@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-12T18:06:03",
+  "generated_at": "2026-12-13T11:52:20",
   "sources": {
-    "questions.json": "638dced5340c7269f63dfabefba9954443dceebc",
-    "emt_questions.json": "84e47edcd62fa00e6e20281ddf94917f0c612519",
-    "emt_practice_questions.json": "82ab4b5ebbae137cba4a995979468701237c6a5c",
+    "questions.json": "a725eceba4449e0449b51c9e06b566a74f01c2ac",
+    "emt_questions.json": "f3c7572d0dea47c56e1066fe2e09fdb1c9a77365",
+    "emt_practice_questions.json": "9e8e53c37461648bf2bc15f4e93a80aec272fd4e",
     "study_data.json": "2ba45a2729272822ae4be70af852727eef665e26"
   }
 }
