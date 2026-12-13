@@ -18,6 +18,7 @@ CONFIGS = [
     ("recruit_authored", "data/questions.json", "新訓自編概念練習", "新訓_自編概念練習_無解析版.pdf", "questions_authored_plain.html"),
     ("emt", "data/emt_questions.json", "EMT-1 來源題", "EMT1_來源題_無解析版.pdf", "emt_questions_plain.html"),
     ("emt_authored", "data/emt_practice_questions.json", "EMT-1 自編教材概念練習", "EMT1_自編概念練習_無解析版.pdf", "emt_practice_plain.html"),
+    ("dp", "data/dp_questions.json", "防災士歷屆來源題", "防災士_歷屆來源題_無解析版.pdf", "dp_questions_plain.html"),
 ]
 ABC = "ABCDE"
 OPTION_PREFIX = re.compile(r"^\s*[（(][A-Ea-e][）)]\s*")
@@ -104,10 +105,10 @@ def booklet(bank, title, questions):
         sections.append(f'<section><h2>{heading} <small>{section_count} 題</small></h2>{"".join(blocks)}</section>')
 
     total_all = total_tf + total_mc
-    accent = "#065f46" if bank.startswith("emt") else "#203f60"
-    accent_bg = "#ecfdf5" if bank.startswith("emt") else "#edf3f8"
-    accent_th = "#e4f5ee" if bank.startswith("emt") else "#e6edf5"
-    accent_muted = "#0f766e" if bank.startswith("emt") else "#365876"
+    accent = "#065f46" if bank.startswith("emt") else ("#9a3412" if bank == "dp" else "#203f60")
+    accent_bg = "#ecfdf5" if bank.startswith("emt") else ("#fff7ed" if bank == "dp" else "#edf3f8")
+    accent_th = "#e4f5ee" if bank.startswith("emt") else ("#ffedd5" if bank == "dp" else "#e6edf5")
+    accent_muted = "#0f766e" if bank.startswith("emt") else ("#9a3412" if bank == "dp" else "#365876")
 
     css = f"""
 @page {{ size: A4 portrait; margin: 8mm 8mm 10mm 8mm;

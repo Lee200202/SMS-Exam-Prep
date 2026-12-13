@@ -118,8 +118,9 @@ main:focus { outline: none; }
 :root[data-theme="dark"] .icon-moon, :root:not([data-theme="dark"]) .icon-sun { display: none; }
 
 .icon-btn { order: 2; }
-.main-nav { order: 3; flex: 1 0 100%; display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
-.main-nav a { color: var(--header-muted); text-decoration: none; text-align: center; padding: 10px 4px; min-height: 44px; border-bottom: 3px solid transparent; font-weight: 600; white-space: nowrap; }
+.main-nav { order: 3; flex: 1 0 100%; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2px; }
+.main-nav a { color: var(--header-muted); text-decoration: none; text-align: center; padding: 10px 2px; min-height: 44px; border-bottom: 3px solid transparent; font-weight: 600; white-space: nowrap; font-size: .9375rem; }
+@media (max-width: 400px) { .main-nav a { font-size: .875rem; padding: 10px 1px; } }
 .main-nav a:hover { color: var(--header-text); }
 .main-nav a[aria-current="page"] { color: var(--header-text); border-bottom-color: #5eead4; }
 

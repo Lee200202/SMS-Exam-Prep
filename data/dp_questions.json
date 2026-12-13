@@ -1,0 +1,448 @@
+{
+  "updatedAt": "2026-12-13",
+  "stats": {
+    "total": 16,
+    "true_false": 7,
+    "multiple_choice": 9
+  },
+  "exam_info": {
+    "format": "10 題是非題 + 10 題選擇題（共 20 題，每題 5 分，60 分及格）",
+    "weight": "佔成功嶺基礎訓練關鍵職能 10%（總成績 8%），防災士術科以 EMT-1 術科成績採計",
+    "sources": [
+      "Dcard 軍旅板 277T（p/262248803）一般替代役防災士 11 項考點",
+      "Dcard 軍旅板 279T（p/262583773）一般替代役防災士 4 項考點",
+      "Dcard 軍旅板 270T／271T／265T 考試結構與配分佐證"
+    ]
+  },
+  "questions": [
+    {
+      "id": "DP-TF-01",
+      "type": "true_false",
+      "category": "core",
+      "category_name": "防災核心觀念",
+      "question": "推動防災工作與緊急應變時，最重要的基本原則是優先守護自己的性命，在確保自身安全的前提下再協助他人。",
+      "answer": "O",
+      "explanation": "依內政部《臺灣防災士教育訓練基本教材》，防災士執行自助與互助應變時，首要原則為「守護自己性命」，唯有先確保自身安全，才能進一步發揮互助能量協助家人與社區。",
+      "exam_tag": "【277T考】",
+      "source": "內政部防災士培訓教材（277T 考點）",
+      "source_url": "https://www.dcard.tw/f/military/p/262248803",
+      "review": "textbook",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點",
+        "source_id": "E08",
+        "source_item": "防災士考點 #2",
+        "round": "277T",
+        "also": []
+      }
+    },
+    {
+      "id": "DP-TF-02",
+      "type": "true_false",
+      "category": "core",
+      "category_name": "防災核心觀念",
+      "question": "在災害風險評估概念中，社區或環境的脆弱度越低，代表其面對災害時的耐災與調適能力越高。",
+      "answer": "O",
+      "explanation": "災害風險由危害源、暴露度與脆弱度共同構成；脆弱度反映人、物或系統受損害的程度及抗災調適能力，脆弱度越低表示耐災能力越高，越能減輕災害衝擊。",
+      "exam_tag": "【277T考】",
+      "source": "內政部防災士培訓教材（277T 考點）",
+      "source_url": "https://www.dcard.tw/f/military/p/262248803",
+      "review": "textbook",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點",
+        "source_id": "E08",
+        "source_item": "防災士考點 #10",
+        "round": "277T",
+        "also": []
+      }
+    },
+    {
+      "id": "DP-TF-03",
+      "type": "true_false",
+      "category": "agencies",
+      "category_name": "中央災害主管機關",
+      "question": "依現行《災害防救法》規定，毒性及關注化學物質災害與懸浮微粒物質災害之中央災害防救業務主管機關為環境部。",
+      "answer": "O",
+      "explanation": "依現行《災害防救法》第3條第1項第5款，毒性及關注化學物質災害、懸浮微粒物質災害之中央災害防救業務主管機關為環境部（原行政院環境保護署已改制為環境部）。",
+      "exam_tag": "【277T考】【279T考】",
+      "source": "災害防救法 第3條",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120014&flno=3",
+      "review": "law",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點",
+        "source_id": "E08",
+        "source_item": "防災士考點 #6",
+        "round": "277T",
+        "also": [
+          "Dcard 279T 防災士考點 #1"
+        ]
+      }
+    },
+    {
+      "id": "DP-TF-04",
+      "type": "true_false",
+      "category": "agencies",
+      "category_name": "中央災害主管機關",
+      "question": "依現行《災害防救法》規定，生物病原災害之中央災害防救業務主管機關為內政部。",
+      "answer": "X",
+      "explanation": "依現行《災害防救法》第3條第1項第6款，生物病原災害之中央災害防救業務主管機關為「衛生福利部」，並非內政部。",
+      "exam_tag": "【277T考】【279T考】",
+      "source": "災害防救法 第3條",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120014&flno=3",
+      "review": "law",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點",
+        "source_id": "E08",
+        "source_item": "防災士考點 #7",
+        "round": "277T",
+        "also": [
+          "Dcard 279T 防災士考點 #1"
+        ]
+      }
+    },
+    {
+      "id": "DP-TF-05",
+      "type": "true_false",
+      "category": "agencies",
+      "category_name": "中央災害主管機關",
+      "question": "依現行《災害防救法》規定，空難、海難與陸上交通事故之中央災害防救業務主管機關皆為交通部。",
+      "answer": "O",
+      "explanation": "依現行《災害防救法》第3條第1項第4款，空難、海難、陸上交通事故之中央災害防救業務主管機關均為交通部。",
+      "exam_tag": "【277T考】【279T考】",
+      "source": "災害防救法 第3條",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120014&flno=3",
+      "review": "law",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點",
+        "source_id": "E08",
+        "source_item": "防災士考點 #8",
+        "round": "277T",
+        "also": [
+          "Dcard 279T 防災士考點 #1"
+        ]
+      }
+    },
+    {
+      "id": "DP-TF-06",
+      "type": "true_false",
+      "category": "system",
+      "category_name": "災害防救體系與組織",
+      "question": "依現行《災害防救法》規定，「核定災害防救基本計畫」與「決定災害防救之基本方針」係中央災害防救委員會之職權。",
+      "answer": "X",
+      "explanation": "依現行《災害防救法》第6條，「決定災害防救之基本方針」與「核定災害防救基本計畫」屬於「中央災害防救會報」之任務；中央災害防救委員會（第7條及設置要點）負責的是「規劃」基本方針、「擬訂」基本計畫、「審查」業務計畫、「協調」、「督導考核」與「執行」會報核定之政策。",
+      "exam_tag": "【279T考】",
+      "source": "災害防救法 第6條",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120014&flno=6",
+      "review": "law",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點",
+        "source_id": "E09",
+        "source_item": "防災士考點 #3",
+        "round": "279T",
+        "also": []
+      }
+    },
+    {
+      "id": "DP-TF-07",
+      "type": "true_false",
+      "category": "system",
+      "category_name": "災害防救體系與組織",
+      "question": "依現行《災害防救法》規定，中央災害防救會報置召集人與副召集人各一人，分別由行政院院長及副院長兼任。",
+      "answer": "O",
+      "explanation": "依現行《災害防救法》第7條第1項，中央災害防救會報置召集人、副召集人各一人，分別由行政院院長、副院長兼任；同條第2項並明定中央災害防救委員會主任委員由行政院副院長兼任。",
+      "exam_tag": "【279T考】",
+      "source": "災害防救法 第7條",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120014&flno=7",
+      "review": "law",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點",
+        "source_id": "E09",
+        "source_item": "防災士考點 #4",
+        "round": "279T",
+        "also": []
+      }
+    },
+    {
+      "id": "DP-MC-01",
+      "type": "multiple_choice",
+      "category": "agencies",
+      "category_name": "中央災害主管機關",
+      "question": "依現行《災害防救法》第3條，風災、震災（含土壤液化）、火災、爆炸及火山災害之中央災害防救業務主管機關為何？",
+      "options": [
+        "內政部",
+        "經濟部",
+        "交通部",
+        "農業部"
+      ],
+      "answer": 0,
+      "explanation": "依現行《災害防救法》第3條第1項第1款，風災、震災（含土壤液化）、火災、爆炸、火山災害之中央災害防救業務主管機關為內政部（常記口訣「風震火爆」加火山災害）。",
+      "exam_tag": "【277T考】【279T考】",
+      "source": "災害防救法 第3條",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120014&flno=3",
+      "review": "law",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點",
+        "source_id": "E08",
+        "source_item": "防災士考點 #3",
+        "round": "277T",
+        "options_by": "site",
+        "also": [
+          "Dcard 279T 防災士考點 #1"
+        ]
+      }
+    },
+    {
+      "id": "DP-MC-02",
+      "type": "multiple_choice",
+      "category": "agencies",
+      "category_name": "中央災害主管機關",
+      "question": "依現行《災害防救法》第3條，水災、旱災、礦災、工業管線災害、公用氣體與油料管線及輸電線路災害之中央災害防救業務主管機關為何？",
+      "options": [
+        "內政部",
+        "經濟部",
+        "環境部",
+        "交通部"
+      ],
+      "answer": 1,
+      "explanation": "依現行《災害防救法》第3條第1項第2款，水災、旱災、礦災、工業管線災害、公用氣體與油料管線、輸電線路災害均由經濟部擔任中央災害防救業務主管機關。",
+      "exam_tag": "【277T考】【279T考】",
+      "source": "災害防救法 第3條",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120014&flno=3",
+      "review": "law",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點",
+        "source_id": "E08",
+        "source_item": "防災士考點 #4",
+        "round": "277T",
+        "options_by": "site",
+        "also": [
+          "Dcard 279T 防災士考點 #1"
+        ]
+      }
+    },
+    {
+      "id": "DP-MC-03",
+      "type": "multiple_choice",
+      "category": "agencies",
+      "category_name": "中央災害主管機關",
+      "question": "依現行《災害防救法》第3條，寒害、土石流及大規模崩塌災害、森林火災及動植物疫災之中央災害防救業務主管機關為何？",
+      "options": [
+        "經濟部",
+        "環境部",
+        "農業部",
+        "內政部"
+      ],
+      "answer": 2,
+      "explanation": "依現行《災害防救法》第3條第1項第3款，寒害、土石流及大規模崩塌災害、森林火災、動植物疫災之中央主管機關為農業部（原農委會已改制為農業部；277T 考生筆記簡記「水保署」，係農業部所屬農村發展及水土保持署，法定中央主管機關為農業部）。",
+      "exam_tag": "【277T考】【279T考】",
+      "source": "災害防救法 第3條",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120014&flno=3",
+      "review": "law",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點",
+        "source_id": "E08",
+        "source_item": "防災士考點 #5",
+        "round": "277T",
+        "options_by": "site",
+        "also": [
+          "Dcard 279T 防災士考點 #1"
+        ]
+      }
+    },
+    {
+      "id": "DP-MC-04",
+      "type": "multiple_choice",
+      "category": "agencies",
+      "category_name": "中央災害主管機關",
+      "question": "依現行《災害防救法》第3條，輻射災害之中央災害防救業務主管機關為何？",
+      "options": [
+        "國家發展委員會",
+        "海洋委員會",
+        "經濟部能源署",
+        "核能安全委員會"
+      ],
+      "answer": 3,
+      "explanation": "依現行《災害防救法》第3條第1項第7款，輻射災害之中央災害防救業務主管機關為「核能安全委員會」（原行政院原子能委員會已改制為核能安全委員會）。",
+      "exam_tag": "【277T考】【279T考】",
+      "source": "災害防救法 第3條",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120014&flno=3",
+      "review": "law",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點",
+        "source_id": "E08",
+        "source_item": "防災士考點 #9",
+        "round": "277T",
+        "options_by": "site",
+        "also": [
+          "Dcard 279T 防災士考點 #1"
+        ]
+      }
+    },
+    {
+      "id": "DP-MC-05",
+      "type": "multiple_choice",
+      "category": "core",
+      "category_name": "防災核心觀念",
+      "question": "防災體系強調「自助、互助、公助」三層次協力，下列何者依序對應最為適切？",
+      "options": [
+        "消防署、防災士、社區互助隊",
+        "防災士、社區互助隊、消防署",
+        "社區互助隊、消防署、防災士",
+        "防災士、消防署、社區互助隊"
+      ],
+      "answer": 1,
+      "explanation": "依內政部防災士培訓架構，「自助」係指個人與家庭自主減災避險（如防災士平日整備與災時自保）、「互助」係指鄰里與社區組織協力救援（如臺灣民間自主緊急應變隊 T-CERT 及社區互助隊）、「公助」係指政府公部門救援力量（如內政部消防署、警政及國軍）。",
+      "exam_tag": "【277T考】",
+      "source": "內政部防災士培訓教材（277T 考點）",
+      "source_url": "https://www.dcard.tw/f/military/p/262248803",
+      "review": "textbook",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點",
+        "source_id": "E08",
+        "source_item": "防災士考點 #1",
+        "round": "277T",
+        "options_by": "site",
+        "also": []
+      }
+    },
+    {
+      "id": "DP-MC-06",
+      "type": "multiple_choice",
+      "category": "core",
+      "category_name": "防災核心觀念",
+      "question": "防災士培訓教材引用大規模震災經驗，強調「自助：互助：公助」的獲救比例約為多少？",
+      "options": [
+        "5：3：2",
+        "6：3：1",
+        "7：2：1",
+        "8：1：1"
+      ],
+      "answer": 2,
+      "explanation": "依內政部防災士教育訓練教材（引用 1995 年日本阪神大地震受困者獲救統計），大規模災害初期民眾獲救比例約為自助 70%、互助 20%、公助 10%，即 7：2：1，凸顯自助與社區互助占九成之重要性。",
+      "exam_tag": "【279T考】",
+      "source": "內政部防災士培訓教材（279T 考點）",
+      "source_url": "https://www.dcard.tw/f/military/p/262583773",
+      "review": "textbook",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點",
+        "source_id": "E09",
+        "source_item": "防災士考點 #2",
+        "round": "279T",
+        "options_by": "site",
+        "also": []
+      }
+    },
+    {
+      "id": "DP-MC-07",
+      "type": "multiple_choice",
+      "category": "core",
+      "category_name": "防災核心觀念",
+      "question": "災害風險評估常以三個核心要素衡量，下列中文與英文術語的對應組合何者正確？",
+      "options": [
+        "危害源 Hazard、暴露度 Exposure、脆弱度 Vulnerability",
+        "危害源 Exposure、暴露度 Hazard、脆弱度 Vulnerability",
+        "危害源 Vulnerability、暴露度 Hazard、脆弱度 Exposure",
+        "危害源 Hazard、暴露度 Vulnerability、脆弱度 Exposure"
+      ],
+      "answer": 0,
+      "explanation": "依內政部防災士教育訓練基本教材與國家災害防救科技中心風險評估概念，災害風險三大要素分別為危害源（Hazard，外在天然或人為威脅）、暴露度（Exposure，身處影響範圍之人、物量體）與脆弱度（Vulnerability，受損程度與抗災調適能力）。",
+      "exam_tag": "【277T考】",
+      "source": "內政部防災士培訓教材（277T 考點）",
+      "source_url": "https://www.dcard.tw/f/military/p/262248803",
+      "review": "textbook",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點",
+        "source_id": "E08",
+        "source_item": "防災士考點 #11",
+        "round": "277T",
+        "options_by": "site",
+        "also": []
+      }
+    },
+    {
+      "id": "DP-MC-08",
+      "type": "multiple_choice",
+      "category": "system",
+      "category_name": "災害防救體系與組織",
+      "question": "依《災害防救法》及《行政院中央災害防救委員會設置要點》，下列何者不屬於中央災害防救委員會的法定或明定任務？",
+      "options": [
+        "規劃災害防救之基本方針",
+        "擬訂災害防救之基本計畫",
+        "審查各部會災害業務計畫",
+        "指定其他災害與主管機關"
+      ],
+      "answer": 3,
+      "explanation": "依《災害防救法》第6條第7款，「指定本法或其他法律未規定之其他災害及其中央災害防救業務主管機關」屬於「中央災害防救會報」之任務（會報職權動詞為決定、核定、指定、督導考核）。中央災害防救委員會依同法第7條及《行政院中央災害防救委員會設置要點》，職權在於「執行」會報核定政策、「規劃」基本方針、「擬訂」基本計畫、「審查」業務計畫、「協調」牴觸事項及「督導考核」。",
+      "exam_tag": "【279T考】",
+      "source": "災害防救法 第6條、第7條",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120014&flno=6",
+      "review": "law",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點",
+        "source_id": "E09",
+        "source_item": "防災士考點 #3",
+        "round": "279T",
+        "options_by": "site",
+        "also": []
+      }
+    },
+    {
+      "id": "DP-MC-09",
+      "type": "multiple_choice",
+      "category": "system",
+      "category_name": "災害防救體系與組織",
+      "question": "依現行《災害防救法》第7條第1項，行政院中央災害防救會報之委員由行政院院長派兼或聘兼，下列何者未列於法定委員組成中？",
+      "options": [
+        "行政院政務委員",
+        "公用事業之代表",
+        "有關機關之首長",
+        "災害防救專家學者"
+      ],
+      "answer": 1,
+      "explanation": "依現行《災害防救法》第7條第1項，中央災害防救會報置召集人、副召集人各一人（由行政院院長、副院長兼任），委員由行政院院長就「政務委員、秘書長、有關機關首長及具有災害防救學識經驗之專家、學者」派兼或聘兼，未包含公用事業代表。",
+      "exam_tag": "【279T考】",
+      "source": "災害防救法 第7條",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120014&flno=7",
+      "review": "law",
+      "verified": true,
+      "provenance": {
+        "class": "recalled",
+        "label": "考生回憶考點",
+        "source_id": "E09",
+        "source_item": "防災士考點 #4",
+        "round": "279T",
+        "options_by": "site",
+        "also": []
+      }
+    }
+  ]
+}

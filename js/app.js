@@ -114,6 +114,8 @@
     emtPlain: ['pdf/EMT1_來源題_無解析版.pdf', 'EMT-1 來源題無解析版 PDF'],
     emtPractice: ['pdf/EMT1_自編教材概念練習_非考古題.pdf', 'EMT-1 自編練習 PDF'],
     emtPracticePlain: ['pdf/EMT1_自編概念練習_無解析版.pdf', 'EMT-1 自編練習無解析版 PDF'],
+    dp: ['pdf/防災士_歷屆來源題_有解析版.pdf', '防災士歷屆來源題 PDF'],
+    dpPlain: ['pdf/防災士_歷屆來源題_無解析版.pdf', '防災士歷屆來源題無解析版 PDF'],
     checklist: ['pdf/成功嶺替代役新訓_必備用品建議檢核表_標楷體版.pdf', '用品清單 PDF'],
   };
   const pdfLink = (key, cls = 'btn', label = `下載${PDFS[key][1]}`) =>
@@ -147,6 +149,19 @@
       examLabel: '考生回憶考點',
       otherLabel: '站方依教材自編的練習題',
     },
+    dp: {
+      id: 'dp', label: '防災士', pass: 60, mockCount: 16, mockMinutes: 20, quickCount: 10,
+      mistakesKey: 'sms_dp_mistakes', bookmarksKey: 'sms_dp_bookmarks', sessionKey: 'sms_session_v2_dp',
+      quizRoute: 'dp', bankRoute: 'dp-bank',
+      cats: {
+        core: '防災核心觀念',
+        agencies: '中央災害主管機關',
+        system: '災害防救體系與組織',
+      },
+      inExam: (q) => q.provenance === 'recalled',
+      examLabel: '一般替代役歷屆考點',
+      otherLabel: '其他補充題',
+    },
   };
 
   const ROUTES = {
@@ -156,18 +171,21 @@
     laws: ['recruit', 'laws'],
     emt: ['emt', 'quiz'], 'emt-bank': ['emt', 'bank'], 'emt-study': ['emt', 'study'],
     'emt-laws': ['emt', 'laws'], 'emt-resources': ['emt', 'resources'],
+    dp: ['dp', 'quiz'], 'dp-bank': ['dp', 'bank'], 'dp-laws': ['dp', 'laws'],
     checklist: ['checklist'],
   };
-  const ALIASES = { '': 'home', recruit: 'quiz', 'emt-quiz': 'emt' };
+  const ALIASES = { '': 'home', recruit: 'quiz', 'emt-quiz': 'emt', 'dp-quiz': 'dp' };
   const SUBNAV = {
     recruit: [['quiz', '測驗'], ['bank', '題庫'], ['regulations', '條例重點'], ['volunteer', '志願服務'],
       ['rights', '權益服勤'], ['shooting', '射擊'], ['laws', '法規全文']],
     emt: [['emt', '測驗'], ['emt-bank', '題庫'], ['emt-study', '重點整理'], ['emt-laws', '法規全文'],
       ['emt-resources', '學習資源']],
+    dp: [['dp', '測驗'], ['dp-bank', '題庫'], ['dp-laws', '法規全文']],
   };
   const SECTION_HEAD = {
     recruit: ['新訓學科', '替代役基礎訓練學科測驗的題庫、重點整理與法規全文。'],
     emt: ['EMT-1 初級救護技術員', '學科題庫、重點整理與相關法規。模擬考以 70 分為及格標準。'],
+    dp: ['防災士', '僅收錄一般替代役成功嶺新訓梯次（277T–279T）歷屆防災士考點，正式測驗為 10 是非＋10 選擇、60 分及格。'],
   };
 
   const state = {
@@ -241,25 +259,26 @@
   }
 
   async function loadData() {
-    if (!(window.APP_QUESTIONS && window.APP_STUDY_DATA && window.APP_EMT_QUESTIONS && window.APP_EMT_PRACTICE_QUESTIONS && window.APP_EMT_STUDY_DATA)) {
+    if (!(window.APP_QUESTIONS && window.APP_STUDY_DATA && window.APP_EMT_QUESTIONS && window.APP_EMT_PRACTICE_QUESTIONS && window.APP_EMT_STUDY_DATA && window.APP_DP_QUESTIONS)) {
       // 資料包不存在時改抓個別 JSON（需以 http 伺服器開啟）
-      const names = ['questions', 'study_data', 'emt_questions', 'emt_practice_questions', 'emt_study_data'];
-      const [q, s, eq, ep, es] = await Promise.all(names.map((n) => fetch(`data/${n}.json`).then((r) => {
+      const names = ['questions', 'study_data', 'emt_questions', 'emt_practice_questions', 'emt_study_data', 'dp_questions'];
+      const [q, s, eq, ep, es, dp] = await Promise.all(names.map((n) => fetch(`data/${n}.json`).then((r) => {
         if (!r.ok) throw new Error(`${n}.json ${r.status}`);
         return r.json();
       })));
       window.APP_QUESTIONS = q; window.APP_STUDY_DATA = s; window.APP_EMT_QUESTIONS = eq;
-      window.APP_EMT_PRACTICE_QUESTIONS = ep; window.APP_EMT_STUDY_DATA = es;
+      window.APP_EMT_PRACTICE_QUESTIONS = ep; window.APP_EMT_STUDY_DATA = es; window.APP_DP_QUESTIONS = dp;
     }
     state.study = window.APP_STUDY_DATA;
     state.emtStudy = window.APP_EMT_STUDY_DATA;
     state.meta = { updatedAt: window.APP_QUESTIONS.updatedAt || '' };
     setupBank('recruit', window.APP_QUESTIONS);
     setupBank('emt', { questions: [...window.APP_EMT_QUESTIONS.questions, ...window.APP_EMT_PRACTICE_QUESTIONS.questions] });
+    setupBank('dp', window.APP_DP_QUESTIONS);
     state.checked = loadSet('sms_checklist');
   }
 
-  const ASSET_VERSION = '20261028b';
+  const ASSET_VERSION = '20261213b';
   function loadScript(src) {
     return new Promise((resolve, reject) => {
       const script = document.createElement('script');
@@ -631,29 +650,33 @@
   }
 
   function viewHome() {
-    const r = state.banks.recruit, e = state.banks.emt;
+    const r = state.banks.recruit, e = state.banks.emt, d = state.banks.dp;
     const tf = r.questions.filter((q) => q.type === 'tf').length;
+    const dpTf = d.questions.filter((q) => q.type === 'tf').length;
     return `
     <section class="hero stack-sm">
-      <h1>替代役新訓學科與 <span style="white-space:nowrap">EMT-1</span> 題庫練習</h1>
+      <h1>替代役新訓學科、<span style="white-space:nowrap">EMT-1</span> 與防災士題庫練習</h1>
       <p>歷屆役男整理的考古題，可以模擬考、快速練習、查題與複習錯題，並附官方法規全文。這不是官方網站。</p>
       <div class="row">
         <a class="btn btn-primary btn-lg" href="#quiz">開始新訓學科測驗</a>
         <a class="btn btn-primary btn-lg" href="#emt">開始 EMT-1 測驗</a>
+        <a class="btn btn-primary btn-lg" href="#dp">開始防災士測驗</a>
       </div>
-      <p class="small muted" id="home-stats">新訓學科 ${r.questions.length} 題（是非 ${tf}、選擇 ${r.questions.length - tf}）・EMT-1 有來源題 ${e.questions.filter(q => q.provenance !== 'site_authored').length} 題（回憶考點 ${e.questions.filter(q => q.provenance === 'recalled').length}、2022 年考古題文件 ${e.questions.filter(q => q.provenance === 'uploaded').length}）、自編練習 ${e.questions.filter(q => q.provenance === 'site_authored').length} 題・資料整理日 ${esc(state.meta.updatedAt)}</p>
-      <p class="small muted" id="home-origin">模擬考只出指定來源的題目：新訓 ${r.verified.length} 題（歷屆考古題或 205T A 卷來源文件，並已對照現行法條）、EMT-1 ${e.verified.length} 題（歷屆 255T–279T 回憶考點與 2022 年考古題文件）。自編題須在練習時自行勾選。</p>
+      <p class="small muted" id="home-stats">新訓學科 ${r.questions.length} 題（是非 ${tf}、選擇 ${r.questions.length - tf}）・EMT-1 有來源題 ${e.questions.filter(q => q.provenance !== 'site_authored').length} 題（回憶考點 ${e.questions.filter(q => q.provenance === 'recalled').length}、2022 年考古題文件 ${e.questions.filter(q => q.provenance === 'uploaded').length}）、自編練習 ${e.questions.filter(q => q.provenance === 'site_authored').length} 題・防災士歷屆來源 ${d.questions.length} 題（是非 ${dpTf}、選擇 ${d.questions.length - dpTf}）・資料整理日 ${esc(state.meta.updatedAt)}</p>
+      <p class="small muted" id="home-origin">模擬考只出指定來源的題目：新訓 ${r.verified.length} 題（歷屆考古題或 205T A 卷來源文件，並已對照現行法條）、EMT-1 ${e.verified.length} 題（歷屆 255T–279T 回憶考點與 2022 年考古題文件）、防災士 ${d.verified.length} 題（一般替代役 277T–279T 考點，不含民間題庫）。自編題須在練習時自行勾選。</p>
     </section>
     <div class="stack">
-      ${resumeBanner(r)}${resumeBanner(e)}
+      ${resumeBanner(r)}${resumeBanner(e)}${resumeBanner(d)}
       <section aria-labelledby="home-tasks">
         <h2 id="home-tasks">你想做什麼？</h2>
         <ul class="task-list">
           <li><a href="#bank"><b>查新訓題庫</b><span>用關鍵字、題型、章節找題目</span></a></li>
           <li><a href="#emt-bank"><b>查 EMT-1 題庫</b><span>依章節瀏覽，附解析</span></a></li>
+          <li><a href="#dp-bank"><b>查防災士題庫</b><span>一般替代役 277T–279T 歷屆考點</span></a></li>
           <li><a href="#regulations"><b>看重點整理</b><span>條例、志願服務、權益、射擊</span></a></li>
           <li><a href="#laws"><b>讀法規全文</b><span>全國法規資料庫的現行條文</span></a></li>
           <li><a href="#emt-study"><b>看 EMT-1 重點</b><span>生命徵象、CPR、檢傷分類</span></a></li>
+          <li><a href="#dp-laws"><b>讀災害防救法</b><span>防災士核心主管機關與會報條文</span></a></li>
           <li><a href="#checklist"><b>整理入營用品</b><span>可勾選的清單與管制提醒</span></a></li>
         </ul>
       </section>
@@ -664,6 +687,8 @@
           <div class="stat"><b>${r.bookmarks.size}</b><span>新訓收藏</span></div>
           <div class="stat"><b>${e.mistakes.size}</b><span>EMT-1 錯題</span></div>
           <div class="stat"><b>${e.bookmarks.size}</b><span>EMT-1 收藏</span></div>
+          <div class="stat"><b>${d.mistakes.size}</b><span>防災士錯題</span></div>
+          <div class="stat"><b>${d.bookmarks.size}</b><span>防災士收藏</span></div>
         </div>
         <p class="small muted" style="margin-top:16px">紀錄只存在這台裝置的瀏覽器裡，不會上傳。</p>
         <div class="row">
@@ -681,6 +706,7 @@
           ${pdfCard('recruitPractice', '新訓自編概念練習', '站方自編練習題')}
           ${pdfCard('emt', 'EMT-1 來源題', '255T–279T 考古題 → 2022 試卷 → 其他考點')}
           ${pdfCard('emtPractice', 'EMT-1 自編概念練習', '教材概念練習題')}
+          ${pdfCard('dp', '防災士歷屆來源題', '一般替代役 277T–279T 考點（是非＋選擇）')}
         </div>
         <div class="row" style="margin-top:16px">${pdfLink('checklist')}</div>
       </section>
@@ -690,6 +716,7 @@
           <p>「有沒有考過」和「答案對不對」是分開標示的。</p>
           <p>新訓題庫對照的是〈成功嶺新訓考古題〉彙編（增補至 257T）。每一題會標示「彙編原題」「彙編題，已依現行法改寫」或「站方自編，非考古題」；彙編是役男整理的民間資料，不是考試單位的原卷。答案另外對照全國法規資料庫的現行條文。</p>
           <p>EMT-1 來源題包含歷屆 255T–279T 考生回憶考點（題幹由本站重寫、多數選項由本站補寫）與〈2022 EMT-1 筆試考古題〉文件，均已對照消防署 114 年版教材與現行法規核實。另有 ${e.questions.filter((q) => q.provenance === 'site_authored').length} 題站方自編教材練習題，已排除與來源題重複題目，獨立放在自編練習區，模擬考預設不出題。</p>
+          <p>防災士題庫僅收錄一般替代役成功嶺新訓梯次（277T、279T）役男分享之考點（共 ${d.questions.length} 題，排除民間機構題庫），題幹與四選項經依現行《災害防救法》及內政部防災士培訓教材核實。</p>
           <p>所有選擇題均已統一為 4 個選項；醫學與急救處置仍請以訓練單位現行實務教學為準，不適合作為現場急救的依據。</p>
           <p>用品清單、成績配分與薪給等內容屬於歷屆經驗，實際以徵集令、當梯次營區通知與主管機關公告為準。</p>
         </div>
@@ -709,7 +736,9 @@
     const others = bank.pool.length - bank.verified.length - authored;
     const scope = cfg.id === 'recruit'
       ? `只從歷屆來源（民間彙編及 205T A 卷來源文件）收錄、而且答案已對照現行法條的 ${bank.verified.length} 題出題。205T 來源文件未附答案。`
-      : `從 ${bank.verified.length} 題出題：歷屆 255T–279T 考生回憶考點，以及〈2022 EMT-1 筆試考古題〉文件。`;
+      : cfg.id === 'dp'
+        ? `從一般替代役 277T–279T 歷屆防災士考點共 ${bank.verified.length} 題出題，已依現行《災害防救法》及內政部防災士培訓教材核實。`
+        : `從 ${bank.verified.length} 題出題：歷屆 255T–279T 考生回憶考點，以及〈2022 EMT-1 筆試考古題〉文件。`;
     return `
     <div class="stack">
       ${resumeBanner(bank)}
@@ -721,14 +750,14 @@
         </section>
         <section class="card mode">
           <h2>來源題隨機練習</h2>
-          <p>從${cfg.id === 'emt' ? '考生回憶考點' : '歷屆來源且已對照法條的題目'}隨機抽 ${cfg.quickCount} 題，不計時，即時看解析。</p>
+          <p>從${cfg.id === 'emt' ? '考生回憶考點' : cfg.id === 'dp' ? '一般替代役歷屆防災士考點' : '歷屆來源且已對照法條的題目'}隨機抽 ${cfg.quickCount} 題，不計時，即時看解析。</p>
           <button type="button" class="btn btn-primary" data-action="quiz-start" data-mode="quick">開始來源題練習</button>
         </section>
-        <section class="card mode">
+        ${authored ? `<section class="card mode">
           <h2>自編題隨機練習</h2>
           <p>單獨從自編概念題抽最多 ${cfg.quickCount} 題。${cfg.id === 'emt' ? '尚未逐題核對 114 年教材；非考古題。' : '不屬於 257T 彙編；非考古題。'}</p>
           <button type="button" class="btn" data-action="quiz-start" data-mode="authored">開始自編題練習</button>
-        </section>
+        </section>` : ''}
         <section class="card mode">
           <h2>章節練習</h2>
           <div class="field"><label for="opt-cat">章節</label><select id="opt-cat">${catOptions}</select></div>
@@ -755,7 +784,7 @@
         <p class="small muted">含「以上皆是」這類選項的題目不會打亂。未作答的題目不計分，也不會加入錯題本。模擬考計時以實際時間計算，切到其他 App 時不會停；離開測驗頁或重新整理會自動暫停，可以回來繼續。</p>
         <div class="pdf-grid">
           ${pdfCard(cfg.id, `${cfg.label}來源題`, '無解析版適合列印；有解析版可核對依據。')}
-          ${pdfCard(cfg.id === 'emt' ? 'emtPractice' : 'recruitPractice', `${cfg.label}自編練習`, '與來源題分開下載。')}
+          ${authored ? pdfCard(cfg.id === 'emt' ? 'emtPractice' : 'recruitPractice', `${cfg.label}自編練習`, '與來源題分開下載。') : ''}
         </div>
       </div>
     </div>`;
@@ -922,15 +951,15 @@
     const sourcedCount = bank.questions.filter((q) => q.provenance !== 'site_authored').length;
     const authoredCount = bank.questions.length - sourcedCount;
     return `
-    <div class="source-switch" role="group" aria-label="題庫來源分類">
+    ${authoredCount ? `<div class="source-switch" role="group" aria-label="題庫來源分類">
       <button type="button" class="source-choice ${f.scope === 'sourced' ? 'is-selected' : ''}" data-action="bank-scope" data-scope="sourced" aria-pressed="${f.scope === 'sourced'}"><b>有來源的題目</b><span>${sourcedCount} 題；部分為回憶或民間彙編，請看逐題標籤</span></button>
       <button type="button" class="source-choice ${f.scope === 'authored' ? 'is-selected' : ''}" data-action="bank-scope" data-scope="authored" aria-pressed="${f.scope === 'authored'}"><b>自編概念練習</b><span>${authoredCount} 題；沒有考過的證據，預設不納入測驗</span></button>
-    </div>
+    </div>` : ''}
     <div class="card">
       <div class="toolbar">
         <div class="field field-search ${hasTypes ? '' : 'field-wide'}">
           <label for="bank-search">搜尋題目、選項或解析</label>
-          <input type="search" id="bank-search" data-bank="${cfg.id}" value="${esc(f.q)}" placeholder="例如：${cfg.id === 'emt' ? 'GCS、止血帶' : '陪產假、撫卹'}" autocomplete="off" enterkeyhint="search">
+          <input type="search" id="bank-search" data-bank="${cfg.id}" value="${esc(f.q)}" placeholder="例如：${cfg.id === 'emt' ? 'GCS、止血帶' : cfg.id === 'dp' ? '災害防救會報、農業部、7：2：1' : '陪產假、撫卹'}" autocomplete="off" enterkeyhint="search">
         </div>
         ${hasTypes ? `<div class="field field-select"><label for="bank-type">題型</label>
           <select id="bank-type" data-filter="type"><option value="all" ${sel('all', f.type)}>全部題型</option><option value="tf" ${sel('tf', f.type)}>是非題</option><option value="mc" ${sel('mc', f.type)}>選擇題</option></select></div>` : ''}
@@ -940,7 +969,7 @@
         </div>
         <div class="field field-select">
           <label for="bank-scope">範圍</label>
-          <select id="bank-scope" data-filter="scope"><option value="sourced" ${sel('sourced', f.scope)}>有來源的題目</option><option value="authored" ${sel('authored', f.scope)}>自編概念練習</option><option value="bookmarks" ${sel('bookmarks', f.scope)}>我的收藏</option><option value="mistakes" ${sel('mistakes', f.scope)}>錯題本</option><option value="exam" ${sel('exam', f.scope)}>模擬考會考的題目</option></select>
+          <select id="bank-scope" data-filter="scope"><option value="sourced" ${sel('sourced', f.scope)}>有來源的題目</option>${authoredCount ? `<option value="authored" ${sel('authored', f.scope)}>自編概念練習</option>` : ''}<option value="bookmarks" ${sel('bookmarks', f.scope)}>我的收藏</option><option value="mistakes" ${sel('mistakes', f.scope)}>錯題本</option><option value="exam" ${sel('exam', f.scope)}>模擬考會考的題目</option></select>
         </div>
         <div class="toolbar-checks">
           <label class="check"><input type="checkbox" id="bank-hide" ${f.hide ? 'checked' : ''}> 背題模式（先隱藏答案）</label>
@@ -1147,7 +1176,7 @@
     return `<div class="stack-sm"><h2>法規全文</h2>
       <p class="muted read" id="law-meta">法規載入中…</p>
       <div class="card"><div class="field"><label for="law-search">搜尋條文與附件</label>
-        <input type="search" id="law-search" data-group="${group}" placeholder="輸入關鍵字，例如：${group === 'emt' ? '救護紀錄表' : '撫卹、請假'}" autocomplete="off"></div></div>
+        <input type="search" id="law-search" data-group="${group}" placeholder="輸入關鍵字，例如：${group === 'emt' ? '救護紀錄表' : group === 'dp' ? '災害防救會報、主管機關' : '撫卹、請假'}" autocomplete="off"></div></div>
       <p id="law-count" class="muted" role="status" aria-live="polite"></p>
       <div id="law-list"></div></div>`;
   }
@@ -1462,6 +1491,7 @@
         app: 'sms-exam-prep', version: 1, exported_at: new Date().toISOString(),
         recruit: { mistakes: [...state.banks.recruit.mistakes], bookmarks: [...state.banks.recruit.bookmarks] },
         emt: { mistakes: [...state.banks.emt.mistakes], bookmarks: [...state.banks.emt.bookmarks] },
+        dp: { mistakes: [...state.banks.dp.mistakes], bookmarks: [...state.banks.dp.bookmarks] },
         checklist: [...state.checked],
       };
       const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }));
@@ -1507,22 +1537,25 @@
     }
     const lists = data && data.app === 'sms-exam-prep' && data.version === 1 && data.recruit && data.emt ? {
       rm: ids(data.recruit.mistakes), rb: ids(data.recruit.bookmarks),
-      em: ids(data.emt.mistakes), eb: ids(data.emt.bookmarks), ck: ids(data.checklist),
+      em: ids(data.emt.mistakes), eb: ids(data.emt.bookmarks),
+      dm: data.dp ? ids(data.dp.mistakes) : [], db: data.dp ? ids(data.dp.bookmarks) : [],
+      ck: ids(data.checklist),
     } : null;
     if (!lists || Object.values(lists).some((v) => v === null)) {
       toast('這不是本站匯出的紀錄檔，沒有匯入任何資料。');
       return;
     }
-    const r = state.banks.recruit, e = state.banks.emt;
+    const r = state.banks.recruit, e = state.banks.emt, d = state.banks.dp;
     const valid = new Set(packItems().map((it) => it.id));
     const incoming = {
       rm: r.keep(lists.rm), rb: r.keep(lists.rb), em: e.keep(lists.em), eb: e.keep(lists.eb),
+      dm: d.keep(lists.dm), db: d.keep(lists.db),
       ck: new Set(lists.ck.filter((id) => valid.has(id))),
     };
     const total = Object.values(incoming).reduce((n, set) => n + set.size, 0);
     const ok = await ask({
       title: '匯入紀錄？',
-      body: `檔案裡有 ${incoming.rm.size + incoming.em.size} 題錯題、${incoming.rb.size + incoming.eb.size} 題收藏、${incoming.ck.size} 項清單勾選（共 ${total} 筆）。會合併到這台裝置現有的紀錄，不會刪除任何資料。`,
+      body: `檔案裡有 ${incoming.rm.size + incoming.em.size + incoming.dm.size} 題錯題、${incoming.rb.size + incoming.eb.size + incoming.db.size} 題收藏、${incoming.ck.size} 項清單勾選（共 ${total} 筆）。會合併到這台裝置現有的紀錄，不會刪除任何資料。`,
       actions: [{ label: '取消', value: false }, { label: '合併匯入', value: true, kind: 'primary' }],
     });
     if (!ok) return;
@@ -1530,8 +1563,10 @@
     incoming.rb.forEach((id) => r.bookmarks.add(id));
     incoming.em.forEach((id) => e.mistakes.add(id));
     incoming.eb.forEach((id) => e.bookmarks.add(id));
+    incoming.dm.forEach((id) => d.mistakes.add(id));
+    incoming.db.forEach((id) => d.bookmarks.add(id));
     incoming.ck.forEach((id) => state.checked.add(id));
-    [r, e].forEach((bank) => { saveSet(bank.cfg.mistakesKey, bank.mistakes); saveSet(bank.cfg.bookmarksKey, bank.bookmarks); });
+    [r, e, d].forEach((bank) => { saveSet(bank.cfg.mistakesKey, bank.mistakes); saveSet(bank.cfg.bookmarksKey, bank.bookmarks); });
     saveSet('sms_checklist', state.checked);
     render();
     toast('已合併匯入紀錄。');

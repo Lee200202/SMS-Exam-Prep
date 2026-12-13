@@ -18,7 +18,8 @@ from playwright.sync_api import sync_playwright
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ROUTES = ["home", "quiz", "bank", "regulations", "volunteer", "rights", "shooting", "laws",
-          "emt", "emt-bank", "emt-study", "emt-laws", "emt-resources", "checklist"]
+          "emt", "emt-bank", "emt-study", "emt-laws", "emt-resources",
+          "dp", "dp-bank", "dp-laws", "checklist"]
 MISTAKES = "JSON.parse(localStorage.getItem('sms_mistakes'))"
 results = []
 
@@ -58,6 +59,7 @@ def run(base):
     recruit = {q["id"]: q for q in load_json("questions.json")["questions"]}
     emt = {q["id"]: q for q in load_json("emt_questions.json")["questions"]}
     emt_practice = {q["id"]: q for q in load_json("emt_practice_questions.json")["questions"]}
+    dp = {q["id"]: q for q in load_json("dp_questions.json")["questions"]}
     tf = sum(q["type"] == "true_false" for q in recruit.values())
 
     with sync_playwright() as p:
@@ -93,7 +95,7 @@ def run(base):
         print("首頁與路由")
         go("home")
         stats = page.inner_text("#home-stats")
-        check("首頁題數分開顯示", all(str(n) in stats for n in (len(recruit), tf, len(recruit) - tf, len(emt), len(emt_practice))), stats)
+        check("首頁題數分開顯示", all(str(n) in stats for n in (len(recruit), tf, len(recruit) - tf, len(emt), len(emt_practice), len(dp))), stats)
         for route in ROUTES:
             go(route)
             check("深連結 #%s 可開啟" % route, page.locator("#app h1, #app h2").count() > 0)
@@ -188,6 +190,32 @@ def run(base):
         page.click('[data-action="quiz-discard"]')
         page.click('#dialog [data-dialog="1"]')
         check("放棄後不再顯示未完成測驗", page.locator('[data-action="quiz-resume"]').count() == 0)
+
+        print("防災士測驗、題庫與災害防救法")
+        go("dp")
+        check("防災士及格標準顯示 60 分且不含空白自編卡", "60 分及格" in page.inner_text("#app") and page.locator('[data-mode="authored"]').count() == 0)
+        page.click('[data-mode="quick"]')
+        ok = True
+        for i in range(10):
+            click_answer("dp", dp, right=True)
+            ok = ok and page.locator("#feedback.is-ok").count() == 1
+            if i < 9:
+                page.click('[data-action="quiz-next"]')
+        check("防災士 10 題選正解皆答對（含洗牌）", ok)
+        submit()
+        check("防災士全對得 100 分", page.inner_text(".score b") == "100")
+        page.click('[data-action="result-close"]')
+        go("dp-bank")
+        check("防災士題庫顯示全部歷屆來源題", "找到 %d 題" % len(dp) in page.inner_text("#bank-count"))
+        page.fill("#bank-search", "DP-MC-03")
+        page.wait_for_timeout(300)
+        check("防災士題庫可搜到農業部主管災害題", "農業部" in page.inner_text("#bank-list .is-answer"))
+        go("dp-laws")
+        page.wait_for_selector("#law-list details")
+        check("防災士法規頁顯示災害防救法", "災害防救法" in page.inner_text("#law-list"))
+        page.fill("#law-search", "中央災害防救會報")
+        page.wait_for_function("document.querySelector('#law-list mark') !== null")
+        check("災害防救法條文搜尋可找到第 6 條與第 7 條", "第 6 條" in page.inner_text("#law-list") and "第 7 條" in page.inner_text("#law-list"))
 
         print("題庫搜尋與篩選")
         go("emt-bank")
@@ -487,9 +515,9 @@ def run(base):
         page.reload()
         page.wait_for_selector("#app > *")
         check("localStorage 壞資料不影響載入", page.locator("#home-stats").count() == 1)
-        check("四類題庫各有有解析與無解析下載按鈕", page.locator(".pdf-card").count() == 4
-              and page.locator('.pdf-card a[download]').count() == 8
-              and page.locator('.pdf-card a:has-text("下載無解析版")').count() == 4)
+        check("五類題庫各有有解析與無解析下載按鈕", page.locator(".pdf-card").count() == 5
+              and page.locator('.pdf-card a[download]').count() == 10
+              and page.locator('.pdf-card a:has-text("下載無解析版")').count() == 5)
         for path in page.evaluate("Array.from(document.querySelectorAll('a[download]')).map(a => a.getAttribute('href'))"):
             check("PDF 可下載 …" + path[-16:], page.request.head(base + path).status == 200)
         check("沒有載入外部資源", not external, external[:3])

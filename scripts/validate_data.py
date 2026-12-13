@@ -111,12 +111,14 @@ def main():
     recruit = load("questions.json")
     emt = load("emt_questions.json")
     practice = load("emt_practice_questions.json")
+    dp = load("dp_questions.json")
     study = load("study_data.json")
     emt_study = load("emt_study_data.json")
 
     check_bank("新訓", recruit, {"regulations", "rights", "management", "volunteer", "shooting"}, law_names)
     check_bank("EMT", emt, None, law_names)
     check_bank("EMT 自編練習", practice, None, law_names)
+    check_bank("防災士", dp, {"core", "agencies", "system"}, law_names)
     if len(practice["questions"]) != 63:
         errors.append("EMT 自編練習應有 63 題")
     if set(q["id"] for q in emt["questions"]) & set(q["id"] for q in practice["questions"]):
@@ -134,7 +136,7 @@ def main():
         if stats.get(key) != value:
             errors.append("questions.json stats.%s=%s 與實際 %s 不符" % (key, stats.get(key), value))
 
-    for name, data in (("questions", recruit), ("emt_questions", emt), ("emt_practice_questions", practice), ("study_data", study), ("emt_study_data", emt_study)):
+    for name, data in (("questions", recruit), ("emt_questions", emt), ("emt_practice_questions", practice), ("dp_questions", dp), ("study_data", study), ("emt_study_data", emt_study)):
         for text in strings(data):
             for word in BANNED:
                 if word in text:
@@ -156,7 +158,7 @@ def main():
     bundle_path = os.path.join(ROOT, "data", "data_bundle.js")
     with open(bundle_path, encoding="utf-8") as f:
         bundle = f.read()
-    for var, data in (("APP_QUESTIONS", recruit), ("APP_STUDY_DATA", study), ("APP_EMT_QUESTIONS", emt), ("APP_EMT_PRACTICE_QUESTIONS", practice), ("APP_EMT_STUDY_DATA", emt_study)):
+    for var, data in (("APP_QUESTIONS", recruit), ("APP_STUDY_DATA", study), ("APP_EMT_QUESTIONS", emt), ("APP_EMT_PRACTICE_QUESTIONS", practice), ("APP_EMT_STUDY_DATA", emt_study), ("APP_DP_QUESTIONS", dp)):
         expected = "window.%s = %s;" % (var, json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
         if expected not in bundle:
             errors.append("data_bundle.js 的 %s 與 JSON 不一致，請重跑 generate_bundle.py" % var)
@@ -171,14 +173,14 @@ def main():
     else:
         with open(audits[-1], encoding="utf-8-sig", newline="") as f:
             rows = {row["題號"]: row for row in csv.DictReader(f)}
-        for q in recruit["questions"] + emt["questions"] + practice["questions"]:
+        for q in recruit["questions"] + emt["questions"] + practice["questions"] + dp["questions"]:
             row = rows.get(q["id"])
             answer = q["answer"] if q["type"] == "true_false" else q["options"][q["answer"]]
             if not row:
                 errors.append("逐題審核表缺少 %s" % q["id"])
             elif row["核定答案"] != str(answer) or row["題幹"] != q["question"]:
                 errors.append("逐題審核表的 %s 與題庫不一致，請重跑 apply_review" % q["id"])
-        if len(rows) != len(recruit["questions"]) + len(emt["questions"]) + len(practice["questions"]):
+        if len(rows) != len(recruit["questions"]) + len(emt["questions"]) + len(practice["questions"]) + len(dp["questions"]):
             errors.append("逐題審核表列數 %d 與題數不符" % len(rows))
 
     # 模擬考只抽已核實的題目：確認數量足夠，且沒有舊法題或待補證題混入
@@ -232,6 +234,8 @@ def main():
         ("EMT 回憶考點（站方補寫選項）", [q for q in emt["questions"] if q.get("provenance", {}).get("options_by") == "site"]),
         ("新訓站方自編選擇題", [q for q in recruit["questions"] if q["type"] == "multiple_choice"
                          and q.get("provenance", {}).get("class") == "site_authored"]),
+        ("防災士回憶考點（站方補寫選項）", [q for q in dp["questions"] if q["type"] == "multiple_choice"
+                              and q.get("provenance", {}).get("options_by") == "site"]),
     ):
         longest = english = 0
         position = [0, 0, 0, 0, 0]
@@ -259,13 +263,14 @@ def main():
         errors.append("找不到 pdf/manifest.json，請執行 scripts/build_all.py")
     else:
         manifest = json.load(open(manifest_path, encoding="utf-8"))
-        for name in ("questions.json", "emt_questions.json", "emt_practice_questions.json", "study_data.json"):
+        for name in ("questions.json", "emt_questions.json", "emt_practice_questions.json", "dp_questions.json", "study_data.json"):
             if manifest.get("sources", {}).get(name) != digest(name):
                 errors.append("PDF 不是用目前的 %s 產生的，請執行 scripts/build_all.py" % name)
     for html_name, data in (("questions_biaukai.html", recruit), ("questions_authored_biaukai.html", recruit),
                             ("questions_plain.html", recruit), ("questions_authored_plain.html", recruit),
                             ("emt_questions_biaukai.html", emt), ("emt_practice_biaukai.html", practice),
-                            ("emt_questions_plain.html", emt), ("emt_practice_plain.html", practice)):
+                            ("emt_questions_plain.html", emt), ("emt_practice_plain.html", practice),
+                            ("dp_questions_biaukai.html", dp), ("dp_questions_plain.html", dp)):
         page = open(os.path.join(ROOT, "pdf", html_name), encoding="utf-8").read()
         # EMT 的 PDF 不印回憶者註明已過時的題目
         skip = lambda q: html_name.startswith("emt") and q.get("status") == "outdated"

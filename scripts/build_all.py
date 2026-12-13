@@ -24,6 +24,7 @@ STEPS = [
     "generate_bundle.py",
     "generate_pdf_bank.py",
     "generate_emt_pdf.py",
+    "generate_dp_pdf.py",
     "generate_checklist_pdf.py",
     "generate_pdf_plain.py",
 ]
@@ -48,7 +49,7 @@ def main():
     run("generate_emt_pdf.py", "--practice")
     manifest = {
         "generated_at": datetime.datetime.now().isoformat(timespec="seconds"),
-        "sources": {name: digest(name) for name in ("questions.json", "emt_questions.json", "emt_practice_questions.json", "study_data.json")},
+        "sources": {name: digest(name) for name in ("questions.json", "emt_questions.json", "emt_practice_questions.json", "dp_questions.json", "study_data.json")},
     }
     with open(os.path.join(ROOT, "pdf", "manifest.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump(manifest, f, ensure_ascii=False, indent=2)

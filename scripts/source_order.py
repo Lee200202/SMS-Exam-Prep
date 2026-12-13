@@ -22,6 +22,10 @@ EMT_GROUPS = [
     ("emt_tier3_other", "三、其他網路考點補充"),
 ]
 
+DP_GROUPS = [
+    ("dp_tier1_exam", "一、歷屆一般替代役防災士考點（277T–279T）"),
+]
+
 
 def _first_int(text):
     nums = re.findall(r"\d+", str(text or ""))
@@ -125,4 +129,6 @@ def group_questions(questions, bank):
             if g in buckets:
                 buckets[g].append(q)
         return [(title, buckets[k]) for k, title in EMT_GROUPS if buckets[k]]
+    if bank == "dp":
+        return [(DP_GROUPS[0][1], list(questions))] if questions else []
     return [("", list(questions))]
